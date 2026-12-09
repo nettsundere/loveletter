@@ -1,0 +1,42 @@
+[package]
+name = "loveletter-ocr"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "Read the letters off a picture with the platform's own recogniser"
+
+[[bin]]
+name = "loveletter-ocr"
+path = "src/main.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+serde_json.workspace = true
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2.workspace = true
+objc2-foundation = { workspace = true, features = ["NSBundle", "NSString", "NSObject", "NSArray", "NSData", "NSDictionary"] }
+objc2-app-kit = { workspace = true, features = ["NSBitmapImageRep"] }
+objc2-core-foundation = { workspace = true, features = ["CFCGTypes", "CFDictionary", "CFNumber", "CFString"] }
+objc2-core-graphics = { workspace = true, features = ["CGImage", "CGSession"] }
+objc2-vision = { workspace = true, features = ["VNRequestHandler", "VNRecognizeTextRequest", "VNObservation", "VNRequest", "VNTypes", "VNUtils"] }
+libc.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+windows = { workspace = true, features = [
+  "Foundation",
+  "Foundation_Collections",
+  "Globalization",
+  "Graphics_Imaging",
+  "Media_Ocr",
+  "Storage_Streams",
+] }
+
+[lints]
+workspace = true

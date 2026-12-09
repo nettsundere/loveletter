@@ -1,0 +1,5197 @@
+{
+ "name": "kannada-basic",
+ "script": "kannada",
+ "frame": {
+  "upm": 1000,
+  "x_height": 560,
+  "cap_height": 740,
+  "ascender": 1000,
+  "descender": -580,
+  "pen_width": 78
+ },
+ "pen": {
+  "shape": "ellipse",
+  "width": 78,
+  "contrast": 0.1
+ },
+ "rules": {
+  "terminal_default": {
+   "kind": "round"
+  },
+  "stem_scale": 1.0,
+  "hairline_ratio": 1.0,
+  "overshoot": 10.0,
+  "join_thinning": 0.15
+ },
+ "glyphs": [
+  {
+   "name": "knd_candrabindu",
+   "unicodes": [
+    "ಁ"
+   ],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "eye",
+     "role": "bowl",
+     "skeleton": "M -170 890 C -203.138 890 -230 863.138 -230 830 C -230 796.862 -203.138 770 -170 770 C -136.862 770 -110 796.862 -110 830 C -110 863.138 -136.862 890 -170 890 Z"
+    },
+    {
+     "id": "cup",
+     "role": "bowl",
+     "skeleton": "M -300 660 C -250 610 -100 610 -50 660",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_top",
+     "x": 0.0,
+     "y": 640.0
+    }
+   ]
+  },
+  {
+   "name": "knd_anusvara",
+   "unicodes": [
+    "ಂ"
+   ],
+   "advance": 630,
+   "strokes": [
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M 322 524 C 183.925 524 72 414.313 72 279 C 72 143.686 183.925 34 322 34 C 460.075 34 572 143.686 572 279 C 572 414.313 460.075 524 322 524 Z"
+    }
+   ]
+  },
+  {
+   "name": "knd_visarga",
+   "unicodes": [
+    "ಃ"
+   ],
+   "advance": 310,
+   "strokes": [
+    {
+     "id": "upper",
+     "role": "bowl",
+     "skeleton": "M 157 527 C 106.741 527 66 486.259 66 436 C 66 385.741 106.741 345 157 345 C 207.259 345 248 385.741 248 436 C 248 486.259 207.259 527 157 527 Z"
+    },
+    {
+     "id": "lower",
+     "role": "bowl",
+     "skeleton": "M 157 213 C 106.741 213 66 172.259 66 122 C 66 71.7407 106.741 31 157 31 C 207.259 31 248 71.7407 248 122 C 248 172.259 207.259 213 157 213 Z"
+    }
+   ]
+  },
+  {
+   "name": "knd_nukta",
+   "unicodes": [
+    "಼"
+   ],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "dot",
+     "role": "stem",
+     "skeleton": "M 0 -110 L 0 -109",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_halant",
+   "unicodes": [
+    "್"
+   ],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "hook",
+     "role": "arm",
+     "skeleton": "M 0 640 C 40 700 60 760 20 790 C -20 820 -70 790 -60 750",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_top",
+     "x": 0.0,
+     "y": 640.0
+    }
+   ]
+  },
+  {
+   "name": "knd_i_matra",
+   "unicodes": [
+    "ಿ"
+   ],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "entry",
+     "role": "bowl",
+     "skeleton": "M 0 640 C 30 700 -20 760 -129 749",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "eye",
+     "role": "bowl",
+     "skeleton": "M -200 920 C -255.23 920 -300 875.23 -300 820 C -300 764.77 -255.23 720 -200 720 C -144.77 720 -100 764.77 -100 820 C -100 875.23 -144.77 920 -200 920 Z"
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_top",
+     "x": 0.0,
+     "y": 640.0
+    }
+   ]
+  },
+  {
+   "name": "knd_ii_matra",
+   "unicodes": [
+    "ೀ"
+   ],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "entry",
+     "role": "bowl",
+     "skeleton": "M 0 640 C 30 700 -20 760 -129 749",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "eye",
+     "role": "bowl",
+     "skeleton": "M -200 920 C -255.23 920 -300 875.23 -300 820 C -300 764.77 -255.23 720 -200 720 C -144.77 720 -100 764.77 -100 820 C -100 875.23 -144.77 920 -200 920 Z"
+    },
+    {
+     "id": "tail",
+     "role": "bowl",
+     "skeleton": "M -100 820 C 0 860 60 760 40 660 C 30 580 0 530 -20 500",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_top",
+     "x": 0.0,
+     "y": 640.0
+    }
+   ]
+  },
+  {
+   "name": "knd_u_matra",
+   "unicodes": [
+    "ು"
+   ],
+   "advance": 340,
+   "strokes": [
+    {
+     "id": "hook",
+     "role": "bowl",
+     "skeleton": "M -100 540 C -150 400 -140 150 -60 60 C 20 -20 160 0 230 100 C 300 200 290 400 230 560",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ]
+  },
+  {
+   "name": "knd_uu_matra",
+   "unicodes": [
+    "ೂ"
+   ],
+   "advance": 620,
+   "strokes": [
+    {
+     "id": "hook",
+     "role": "bowl",
+     "skeleton": "M -100 540 C -150 400 -140 150 -60 60 C 20 -20 160 0 230 100 C 300 200 290 400 230 520",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "arc",
+     "role": "bowl",
+     "skeleton": "M 230 520 C 340 600 520 560 560 400 C 580 320 570 260 550 230",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M 443 243 C 383.352 243 335 194.648 335 135 C 335 75.3516 383.352 27 443 27 C 502.648 27 551 75.3516 551 135 C 551 194.648 502.648 243 443 243 Z"
+    }
+   ]
+  },
+  {
+   "name": "knd_vocalic_r_matra",
+   "unicodes": [
+    "ೃ"
+   ],
+   "advance": 260,
+   "strokes": [
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M -59 -89 C -111.469 -89 -154 -131.531 -154 -184 C -154 -236.469 -111.469 -279 -59 -279 C -6.5315 -279 36 -236.469 36 -184 C 36 -131.531 -6.5315 -89 -59 -89 Z"
+    },
+    {
+     "id": "arc",
+     "role": "bowl",
+     "skeleton": "M 170 230 C 220 100 190 -60 100 -140 C 80 -160 60 -175 36 -184",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ]
+  },
+  {
+   "name": "knd_e_matra",
+   "unicodes": [
+    "ೆ"
+   ],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "curl",
+     "role": "bowl",
+     "skeleton": "M 0 640 C 30 720 -10 800 -100 790 C -160 785 -170 740 -140 720",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_top",
+     "x": 0.0,
+     "y": 640.0
+    }
+   ]
+  },
+  {
+   "name": "knd_ee_matra",
+   "unicodes": [
+    "ೇ"
+   ],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "curl",
+     "role": "bowl",
+     "skeleton": "M 0 640 C 30 720 -10 800 -100 790 C -160 785 -170 740 -140 720",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "tail",
+     "role": "bowl",
+     "skeleton": "M 9 709 C 100 760 190 700 170 600 C 160 520 120 480 100 450",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_top",
+     "x": 0.0,
+     "y": 640.0
+    }
+   ]
+  },
+  {
+   "name": "knd_ai_matra",
+   "unicodes": [
+    "ೈ"
+   ],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "curl",
+     "role": "bowl",
+     "skeleton": "M 0 640 C 30 720 -10 800 -100 790 C -160 785 -170 740 -140 720",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "length",
+     "role": "bowl",
+     "skeleton": "M 40 -212 C -4.184 -212 -40 -247.816 -40 -292 C -40 -336.184 -4.184 -372 40 -372 C 84.184 -372 120 -336.184 120 -292 C 120 -247.816 84.184 -212 40 -212 Z"
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_top",
+     "x": 0.0,
+     "y": 640.0
+    }
+   ]
+  },
+  {
+   "name": "knd_ka",
+   "unicodes": [
+    "ಕ"
+   ],
+   "advance": 670,
+   "strokes": [
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M 302 359 C 182.703 359 86 284.234 86 192 C 86 99.7659 182.703 25 302 25 C 421.297 25 518 99.7659 518 192 C 518 284.234 421.297 359 302 359 Z"
+    },
+    {
+     "id": "bar",
+     "role": "crossbar",
+     "skeleton": "M 70 375 L 520 375",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 180 375 L 180 530",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "head",
+     "role": "crossbar",
+     "skeleton": "M 70 530 L 500 530 C 560 530 580 580 580 630 C 580 680 560 720 530 740",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 530.0,
+     "y": 740.0
+    },
+    {
+     "name": "bottom",
+     "x": 295.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_kha",
+   "unicodes": [
+    "ಖ"
+   ],
+   "advance": 910,
+   "strokes": [
+    {
+     "id": "ring",
+     "role": "bowl",
+     "skeleton": "M 214 537 C 153.247 537 104 487.753 104 427 C 104 366.247 153.247 317 214 317 C 274.753 317 324 366.247 324 427 C 324 487.753 274.753 537 214 537 Z"
+    },
+    {
+     "id": "neck",
+     "role": "stem",
+     "skeleton": "M 170 330 L 180 220",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M 220 215 C 137.155 215 70 172.469 70 120 C 70 67.5315 137.155 25 220 25 C 302.845 25 370 67.5315 370 120 C 370 172.469 302.845 215 220 215 Z"
+    },
+    {
+     "id": "sweep",
+     "role": "bowl",
+     "skeleton": "M 370 120 C 430 60 520 30 620 40 C 760 55 820 180 800 320 C 785 430 720 520 660 560",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 740.0,
+     "y": 560.0
+    },
+    {
+     "name": "bottom",
+     "x": 445.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_ga",
+   "unicodes": [
+    "ಗ"
+   ],
+   "advance": 710,
+   "strokes": [
+    {
+     "id": "arch",
+     "role": "bowl",
+     "skeleton": "M 90 0 L 90 250 C 90 420 200 490 300 490 C 400 490 510 420 510 250 L 510 0",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
+    },
+    {
+     "id": "head",
+     "role": "crossbar",
+     "skeleton": "M 70 530 L 540 530 C 600 530 620 580 620 630 C 620 680 600 720 570 740",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 570.0,
+     "y": 740.0
+    },
+    {
+     "name": "bottom",
+     "x": 300.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_gha",
+   "unicodes": [
+    "ಘ"
+   ],
+   "advance": 790,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 90 310 C 40 230 50 60 160 25 C 270 -5 350 70 355 170",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 355 170 C 360 70 430 10 530 20 C 660 35 700 150 690 300 C 685 400 660 480 600 530",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "dot",
+     "role": "stem",
+     "skeleton": "M 358 343 L 358 344",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "head",
+     "role": "crossbar",
+     "skeleton": "M 70 530 L 600 530 C 660 530 680 580 680 630 C 680 680 660 720 630 740",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "drop",
+     "role": "stem",
+     "skeleton": "M 357 120 L 357 -150",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 630.0,
+     "y": 740.0
+    },
+    {
+     "name": "bottom",
+     "x": 370.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_nga",
+   "unicodes": [
+    "ಙ"
+   ],
+   "advance": 810,
+   "strokes": [
+    {
+     "id": "spiral",
+     "role": "bowl",
+     "skeleton": "M 90 430 C 90 500 170 560 270 560 C 360 560 395 480 345 420 C 305 375 250 380 215 400",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 215 400 C 140 330 60 200 110 90 C 160 -10 320 0 380 90 C 400 130 410 200 410 230",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 410 230 C 410 90 460 20 560 20 C 680 20 720 130 715 260 C 712 330 700 400 680 440",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "dot",
+     "role": "stem",
+     "skeleton": "M 431 306 L 431 307",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 640.0,
+     "y": 560.0
+    },
+    {
+     "name": "bottom",
+     "x": 390.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_ca",
+   "unicodes": [
+    "ಚ"
+   ],
+   "advance": 820,
+   "strokes": [
+    {
+     "id": "spiral",
+     "role": "bowl",
+     "skeleton": "M 90 430 C 90 500 170 560 270 560 C 360 560 395 480 345 420 C 305 375 250 380 215 400",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 215 400 C 140 330 60 200 110 90 C 160 -10 320 0 380 90 C 400 130 410 200 410 230",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 410 230 C 410 90 460 20 560 20 C 680 20 720 130 715 260 C 712 400 700 480 650 530",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "head",
+     "role": "crossbar",
+     "skeleton": "M 540 530 L 650 530 C 710 530 730 580 730 630 C 730 680 710 720 680 740",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 680.0,
+     "y": 740.0
+    },
+    {
+     "name": "bottom",
+     "x": 390.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_cha",
+   "unicodes": [
+    "ಛ"
+   ],
+   "advance": 900,
+   "strokes": [
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M 213 534 C 152.247 534 103 484.753 103 424 C 103 363.247 152.247 314 213 314 C 273.753 314 323 363.247 323 424 C 323 484.753 273.753 534 213 534 Z"
+    },
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 110 320 C 60 150 150 20 280 20 C 380 20 440 80 446 180",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 446 180 C 450 80 520 20 600 20 C 720 20 745 200 740 400 L 735 530",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "head",
+     "role": "crossbar",
+     "skeleton": "M 520 530 L 735 530 C 795 530 815 580 815 630 C 815 680 795 720 765 740",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "drop",
+     "role": "stem",
+     "skeleton": "M 446 100 L 446 -150",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 765.0,
+     "y": 740.0
+    },
+    {
+     "name": "bottom",
+     "x": 402.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_ja",
+   "unicodes": [
+    "ಜ"
+   ],
+   "advance": 810,
+   "strokes": [
+    {
+     "id": "spiral",
+     "role": "bowl",
+     "skeleton": "M 90 430 C 90 500 170 560 270 560 C 360 560 395 480 345 420 C 305 375 250 380 215 400",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 215 400 C 140 330 60 200 110 90 C 160 -10 320 0 380 90 C 400 130 410 200 410 230",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 410 230 C 410 90 460 20 560 20 C 680 20 720 130 715 260 C 712 330 690 400 620 420",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "tick",
+     "role": "arm",
+     "skeleton": "M 620 420 L 700 420",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 640.0,
+     "y": 560.0
+    },
+    {
+     "name": "bottom",
+     "x": 390.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_jha",
+   "unicodes": [
+    "ಝ"
+   ],
+   "advance": 1350,
+   "strokes": [
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M 326 523 C 182.402 523 66 411.523 66 274 C 66 136.477 182.402 25 326 25 C 469.598 25 586 136.477 586 274 C 586 411.523 469.598 523 326 523 Z"
+    },
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 760 500 C 720 300 760 60 900 30 C 1000 10 1070 100 1080 230",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "bowl2",
+     "role": "bowl",
+     "skeleton": "M 1080 230 C 1080 90 1130 20 1200 40 C 1260 60 1245 200 1240 320 L 1235 520",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "head",
+     "role": "crossbar",
+     "skeleton": "M 70 530 L 680 530 C 740 530 760 580 760 630 C 760 680 740 720 710 740",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "drop",
+     "role": "stem",
+     "skeleton": "M 875 70 L 875 -150",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 710.0,
+     "y": 740.0
+    },
+    {
+     "name": "bottom",
+     "x": 663.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_nya",
+   "unicodes": [
+    "ಞ"
+   ],
+   "advance": 780,
+   "strokes": [
+    {
+     "id": "body",
+     "role": "bowl",
+     "skeleton": "M 60 280 C 60 460 130 560 220 560 C 300 560 330 500 335 400 C 340 500 400 560 500 560 C 600 560 690 480 690 330 C 690 250 640 228 560 228 C 400 228 302 200 302 127 C 302 50 400 26 478 26 C 560 26 655 60 655 127 C 655 170 630 190 600 200 C 640 150 600 -40 560 -120",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "tick",
+     "role": "arm",
+     "skeleton": "M 690 330 L 690 260",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 610.0,
+     "y": 560.0
+    },
+    {
+     "name": "bottom",
+     "x": 375.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_tta",
+   "unicodes": [
+    "ಟ"
+   ],
+   "advance": 810,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 140 540 C 80 500 50 380 70 270 C 90 110 200 20 300 25 C 370 30 395 110 395 170",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 395 170 C 395 90 450 20 550 20 C 680 20 720 110 710 260 C 705 380 690 480 640 540",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 640.0,
+     "y": 560.0
+    },
+    {
+     "name": "bottom",
+     "x": 385.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_ttha",
+   "unicodes": [
+    "ಠ"
+   ],
+   "advance": 690,
+   "strokes": [
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M 327 523 C 182.85 523 66 411.523 66 274 C 66 136.477 182.85 25 327 25 C 471.15 25 588 136.477 588 274 C 588 411.523 471.15 523 327 523 Z"
+    },
+    {
+     "id": "dot",
+     "role": "stem",
+     "skeleton": "M 327 282 L 327 283",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "head",
+     "role": "crossbar",
+     "skeleton": "M 70 530 L 520 530 C 580 530 600 580 600 630 C 600 680 580 720 550 740",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 550.0,
+     "y": 740.0
+    },
+    {
+     "name": "bottom",
+     "x": 327.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_dda",
+   "unicodes": [
+    "ಡ"
+   ],
+   "advance": 830,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 160 500 C 60 430 40 250 90 130 C 140 20 300 0 370 60 C 380 80 380 130 380 180",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 380 180 C 385 90 450 10 560 20 C 680 30 740 150 735 300 C 730 420 700 500 640 530",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "inner",
+     "role": "bowl",
+     "skeleton": "M 380 120 C 390 240 480 290 560 270 C 610 258 610 300 580 330",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "head",
+     "role": "crossbar",
+     "skeleton": "M 70 530 L 640 530 C 700 530 720 580 720 630 C 720 680 700 720 670 740",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 670.0,
+     "y": 740.0
+    },
+    {
+     "name": "bottom",
+     "x": 390.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_ddha",
+   "unicodes": [
+    "ಢ"
+   ],
+   "advance": 830,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 160 500 C 60 430 40 250 90 130 C 140 20 300 0 370 60 C 380 80 380 130 380 180",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 380 180 C 385 90 450 10 560 20 C 680 30 740 150 735 300 C 730 420 700 500 640 530",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "inner",
+     "role": "bowl",
+     "skeleton": "M 380 120 C 390 240 480 290 560 270 C 610 258 610 300 580 330",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "head",
+     "role": "crossbar",
+     "skeleton": "M 70 530 L 640 530 C 700 530 720 580 720 630 C 720 680 700 720 670 740",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "drop",
+     "role": "stem",
+     "skeleton": "M 376 90 L 376 -150",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 670.0,
+     "y": 740.0
+    },
+    {
+     "name": "bottom",
+     "x": 390.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_nna",
+   "unicodes": [
+    "ಣ"
+   ],
+   "advance": 850,
+   "strokes": [
+    {
+     "id": "top",
+     "role": "bowl",
+     "skeleton": "M 110 430 C 120 580 300 600 290 460 C 283 400 230 350 180 340",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "low",
+     "role": "bowl",
+     "skeleton": "M 180 340 C 80 340 50 180 110 90 C 170 10 310 20 325 120 C 335 200 300 260 240 290",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 470 500 C 650 540 760 420 745 270 C 730 110 620 10 480 20 C 360 30 290 110 300 200",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "inner",
+     "role": "bowl",
+     "skeleton": "M 300 200 C 330 280 460 290 560 265 C 640 245 700 200 690 120 C 685 80 660 60 630 60",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 680.0,
+     "y": 560.0
+    },
+    {
+     "name": "bottom",
+     "x": 405.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_ta",
+   "unicodes": [
+    "ತ"
+   ],
+   "advance": 790,
+   "strokes": [
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 90 380 C 50 250 100 60 300 20 C 480 -10 700 60 700 300 C 700 400 690 470 640 530",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "inner",
+     "role": "bowl",
+     "skeleton": "M 600 420 C 520 420 440 403 380 403 C 280 403 230 330 260 260 C 290 197 400 197 470 230 C 518 260 518 330 490 365",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "head",
+     "role": "crossbar",
+     "skeleton": "M 70 530 L 560 530 C 620 530 640 580 640 630 C 640 680 620 720 590 740",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 590.0,
+     "y": 740.0
+    },
+    {
+     "name": "bottom",
+     "x": 375.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_tha",
+   "unicodes": [
+    "ಥ"
+   ],
+   "advance": 820,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 400 530 C 150 560 60 400 70 250 C 80 80 230 10 330 40 C 380 60 400 110 400 170",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 400 170 C 400 110 420 60 470 40 C 580 10 730 90 725 270 C 720 420 620 560 400 530",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "dot",
+     "role": "stem",
+     "skeleton": "M 395 282 L 395 283",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "head",
+     "role": "crossbar",
+     "skeleton": "M 70 530 L 600 530 C 660 530 680 580 680 630 C 680 680 660 720 630 740",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "drop",
+     "role": "stem",
+     "skeleton": "M 397 50 L 397 -150",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 630.0,
+     "y": 740.0
+    },
+    {
+     "name": "bottom",
+     "x": 395.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_da",
+   "unicodes": [
+    "ದ"
+   ],
+   "advance": 820,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 400 530 C 150 560 60 400 70 250 C 80 80 230 10 330 40 C 380 60 400 110 400 170",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 400 170 C 400 110 420 60 470 40 C 580 10 730 90 725 270 C 720 420 620 560 400 530",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "head",
+     "role": "crossbar",
+     "skeleton": "M 70 530 L 600 530 C 660 530 680 580 680 630 C 680 680 660 720 630 740",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 630.0,
+     "y": 740.0
+    },
+    {
+     "name": "bottom",
+     "x": 395.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_dha",
+   "unicodes": [
+    "ಧ"
+   ],
+   "advance": 820,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 400 530 C 150 560 60 400 70 250 C 80 80 230 10 330 40 C 380 60 400 110 400 170",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 400 170 C 400 110 420 60 470 40 C 580 10 730 90 725 270 C 720 420 620 560 400 530",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "head",
+     "role": "crossbar",
+     "skeleton": "M 70 530 L 600 530 C 660 530 680 580 680 630 C 680 680 660 720 630 740",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "drop",
+     "role": "stem",
+     "skeleton": "M 397 50 L 397 -150",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 630.0,
+     "y": 740.0
+    },
+    {
+     "name": "bottom",
+     "x": 395.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_na",
+   "unicodes": [
+    "ನ"
+   ],
+   "advance": 720,
+   "strokes": [
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 540 530 C 610 480 630 350 610 230 C 590 90 510 25 430 25",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "wave",
+     "role": "bowl",
+     "skeleton": "M 430 25 C 330 30 300 150 240 220 C 190 270 110 290 80 240 C 50 190 80 130 130 130 C 190 130 220 190 200 230 L 150 20",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "head",
+     "role": "crossbar",
+     "skeleton": "M 70 530 L 540 530 C 600 530 620 580 620 630 C 620 680 600 720 570 740",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 570.0,
+     "y": 740.0
+    },
+    {
+     "name": "bottom",
+     "x": 340.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_pa",
+   "unicodes": [
+    "ಪ"
+   ],
+   "advance": 790,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 90 310 C 40 230 50 60 160 25 C 270 -5 350 70 355 170",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 355 170 C 360 70 430 10 530 20 C 660 35 700 150 690 300 C 685 400 660 480 600 530",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "dot",
+     "role": "stem",
+     "skeleton": "M 358 343 L 358 344",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "head",
+     "role": "crossbar",
+     "skeleton": "M 70 530 L 600 530 C 660 530 680 580 680 630 C 680 680 660 720 630 740",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 630.0,
+     "y": 740.0
+    },
+    {
+     "name": "bottom",
+     "x": 370.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_pha",
+   "unicodes": [
+    "ಫ"
+   ],
+   "advance": 790,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 90 310 C 40 230 50 60 160 25 C 270 -5 350 70 355 170",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 355 170 C 360 70 430 10 530 20 C 660 35 700 150 690 300 C 685 400 660 480 600 530",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "dot",
+     "role": "stem",
+     "skeleton": "M 358 343 L 358 344",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "head",
+     "role": "crossbar",
+     "skeleton": "M 70 530 L 600 530 C 660 530 680 580 680 630 C 680 680 660 720 630 740",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "drop",
+     "role": "stem",
+     "skeleton": "M 357 120 L 357 -150",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 630.0,
+     "y": 740.0
+    },
+    {
+     "name": "bottom",
+     "x": 370.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_ba",
+   "unicodes": [
+    "ಬ"
+   ],
+   "advance": 810,
+   "strokes": [
+    {
+     "id": "spiral",
+     "role": "bowl",
+     "skeleton": "M 90 430 C 90 500 170 560 270 560 C 360 560 395 480 345 420 C 305 375 250 380 215 400",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 215 400 C 140 330 60 200 110 90 C 160 -10 320 0 380 90 C 400 130 410 200 410 230",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 410 230 C 410 90 460 20 560 20 C 680 20 720 130 715 260 C 712 400 700 500 690 560",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 640.0,
+     "y": 560.0
+    },
+    {
+     "name": "bottom",
+     "x": 390.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_bha",
+   "unicodes": [
+    "ಭ"
+   ],
+   "advance": 810,
+   "strokes": [
+    {
+     "id": "spiral",
+     "role": "bowl",
+     "skeleton": "M 90 430 C 90 500 170 560 270 560 C 360 560 395 480 345 420 C 305 375 250 380 215 400",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 215 400 C 140 330 60 200 110 90 C 160 -10 320 0 380 90 C 400 130 410 200 410 230",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 410 230 C 410 90 460 20 560 20 C 680 20 720 130 715 260 C 712 400 700 480 600 530",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "hook",
+     "role": "crossbar",
+     "skeleton": "M 600 530 C 660 530 680 580 680 630 C 680 680 660 720 630 740",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "drop",
+     "role": "stem",
+     "skeleton": "M 372 50 L 372 -150",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 630.0,
+     "y": 740.0
+    },
+    {
+     "name": "bottom",
+     "x": 390.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_ma",
+   "unicodes": [
+    "ಮ"
+   ],
+   "advance": 1130,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 90 310 C 40 230 50 60 160 25 C 270 -5 350 70 355 170",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 355 170 C 360 70 430 10 530 20 C 660 35 700 150 690 300 C 685 400 660 480 600 530",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "bowl2",
+     "role": "bowl",
+     "skeleton": "M 720 500 C 950 520 1040 350 1000 180 C 960 30 820 0 740 60 C 700 90 680 130 670 170",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "head",
+     "role": "crossbar",
+     "skeleton": "M 70 530 L 600 530 C 660 530 680 580 680 630 C 680 680 660 720 630 740",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 630.0,
+     "y": 740.0
+    },
+    {
+     "name": "bottom",
+     "x": 540.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_ya",
+   "unicodes": [
+    "ಯ"
+   ],
+   "advance": 1360,
+   "strokes": [
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M 326 523 C 182.402 523 66 411.523 66 274 C 66 136.477 182.402 25 326 25 C 469.598 25 586 136.477 586 274 C 586 411.523 469.598 523 326 523 Z"
+    },
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 590 520 C 560 400 560 150 650 60 C 730 0 850 20 890 120 C 900 160 900 200 900 230",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "bowl2",
+     "role": "bowl",
+     "skeleton": "M 900 230 C 900 90 950 20 1060 20 C 1200 20 1270 120 1265 300 C 1262 400 1255 480 1200 540",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "head",
+     "role": "crossbar",
+     "skeleton": "M 300 530 L 640 530 C 700 530 720 580 720 630 C 720 680 700 720 670 740",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 670.0,
+     "y": 740.0
+    },
+    {
+     "name": "bottom",
+     "x": 668.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_ra",
+   "unicodes": [
+    "ರ"
+   ],
+   "advance": 690,
+   "strokes": [
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M 327 523 C 182.85 523 66 411.523 66 274 C 66 136.477 182.85 25 327 25 C 471.15 25 588 136.477 588 274 C 588 411.523 471.15 523 327 523 Z"
+    },
+    {
+     "id": "head",
+     "role": "crossbar",
+     "skeleton": "M 70 530 L 520 530 C 580 530 600 580 600 630 C 600 680 580 720 550 740",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 550.0,
+     "y": 740.0
+    },
+    {
+     "name": "bottom",
+     "x": 327.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_rra",
+   "unicodes": [
+    "ಱ"
+   ],
+   "advance": 850,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 187 528 C 126.247 528 77 478.753 77 418 C 77 357.247 126.247 308 187 308 C 247.753 308 297 357.247 297 418 C 297 478.753 247.753 528 187 528 Z"
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 631 528 C 570.247 528 521 478.753 521 418 C 521 357.247 570.247 308 631 308 C 691.753 308 741 357.247 741 418 C 741 478.753 691.753 528 631 528 Z"
+    },
+    {
+     "id": "bar",
+     "role": "crossbar",
+     "skeleton": "M 253 330 L 565 330",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "lbowl",
+     "role": "bowl",
+     "skeleton": "M 100 350 C 50 200 150 20 300 20 C 370 20 400 60 409 110",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "rbowl",
+     "role": "bowl",
+     "skeleton": "M 409 110 C 420 60 450 20 520 20 C 670 20 760 150 730 350",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 680.0,
+     "y": 560.0
+    },
+    {
+     "name": "bottom",
+     "x": 405.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_la",
+   "unicodes": [
+    "ಲ"
+   ],
+   "advance": 830,
+   "strokes": [
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 110 380 C 60 250 100 60 300 30 C 500 0 740 100 740 320 C 740 420 720 500 690 560",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M 201 527 C 135.276 527 82 478.201 82 418 C 82 357.799 135.276 309 201 309 C 266.724 309 320 357.799 320 418 C 320 478.201 266.724 527 201 527 Z"
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 660.0,
+     "y": 560.0
+    },
+    {
+     "name": "bottom",
+     "x": 400.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_lla",
+   "unicodes": [
+    "ಳ"
+   ],
+   "advance": 750,
+   "strokes": [
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M 175 529 C 117.008 529 70 487.812 70 437 C 70 386.188 117.008 345 175 345 C 232.992 345 280 386.188 280 437 C 280 487.812 232.992 529 175 529 Z"
+    },
+    {
+     "id": "neck",
+     "role": "crossbar",
+     "skeleton": "M 280 437 C 400 450 520 480 580 530",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "left",
+     "role": "arm",
+     "skeleton": "M 230 350 C 270 300 320 250 350 200",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "arm",
+     "skeleton": "M 560 480 C 500 400 430 300 400 200",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "foot",
+     "role": "bowl",
+     "skeleton": "M 371 196 C 321.293 196 281 156.602 281 108 C 281 59.3976 321.293 20 371 20 C 420.707 20 461 59.3976 461 108 C 461 156.602 420.707 196 371 196 Z"
+    },
+    {
+     "id": "hook",
+     "role": "crossbar",
+     "skeleton": "M 580 530 C 640 530 660 580 660 630 C 660 680 640 720 610 740",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 610.0,
+     "y": 740.0
+    },
+    {
+     "name": "bottom",
+     "x": 325.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_va",
+   "unicodes": [
+    "ವ"
+   ],
+   "advance": 790,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 90 310 C 40 230 50 60 160 25 C 270 -5 350 70 355 170",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 355 170 C 360 70 430 10 530 20 C 660 35 700 150 690 300 C 685 400 660 480 600 530",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "head",
+     "role": "crossbar",
+     "skeleton": "M 70 530 L 600 530 C 660 530 680 580 680 630 C 680 680 660 720 630 740",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 630.0,
+     "y": 740.0
+    },
+    {
+     "name": "bottom",
+     "x": 370.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_sha",
+   "unicodes": [
+    "ಶ"
+   ],
+   "advance": 690,
+   "strokes": [
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M 323 521 C 181.059 521 66 409.97 66 273 C 66 136.03 181.059 25 323 25 C 464.941 25 580 136.03 580 273 C 580 409.97 464.941 521 323 521 Z"
+    },
+    {
+     "id": "inner",
+     "role": "bowl",
+     "skeleton": "M 140 470 C 240 480 380 420 400 330 C 415 260 360 220 300 230",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "head",
+     "role": "crossbar",
+     "skeleton": "M 70 530 L 520 530 C 580 530 600 580 600 630 C 600 680 580 720 550 740",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 550.0,
+     "y": 740.0
+    },
+    {
+     "name": "bottom",
+     "x": 323.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_ssa",
+   "unicodes": [
+    "ಷ"
+   ],
+   "advance": 790,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 90 310 C 40 230 50 60 160 25 C 270 -5 350 70 355 170",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 355 170 C 360 70 430 10 530 20 C 660 35 700 150 690 300 C 685 400 660 480 600 530",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "dot",
+     "role": "stem",
+     "skeleton": "M 358 343 L 358 344",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "tail",
+     "role": "arm",
+     "skeleton": "M 600 60 C 640 20 660 -20 680 -55",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "head",
+     "role": "crossbar",
+     "skeleton": "M 70 530 L 600 530 C 660 530 680 580 680 630 C 680 680 660 720 630 740",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 630.0,
+     "y": 740.0
+    },
+    {
+     "name": "bottom",
+     "x": 370.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_sa",
+   "unicodes": [
+    "ಸ"
+   ],
+   "advance": 720,
+   "strokes": [
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 540 530 C 610 480 630 350 610 230 C 590 90 510 25 430 25",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "wave",
+     "role": "bowl",
+     "skeleton": "M 430 25 C 330 30 300 150 240 220 C 190 270 110 290 80 240 C 50 190 80 130 130 130 C 190 130 220 190 200 230 L 150 20",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "dot",
+     "role": "stem",
+     "skeleton": "M 452 343 L 452 344",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "head",
+     "role": "crossbar",
+     "skeleton": "M 70 530 L 540 530 C 600 530 620 580 620 630 C 620 680 600 720 570 740",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 570.0,
+     "y": 740.0
+    },
+    {
+     "name": "bottom",
+     "x": 340.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_ha",
+   "unicodes": [
+    "ಹ"
+   ],
+   "advance": 810,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 234 346 C 142.87 346 69 274.368 69 186 C 69 97.632 142.87 26 234 26 C 325.13 26 399 97.632 399 186 C 399 274.368 325.13 346 234 346 Z"
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 557 346 C 465.87 346 392 274.368 392 186 C 392 97.632 465.87 26 557 26 C 648.13 26 722 97.632 722 186 C 722 274.368 648.13 346 557 346 Z"
+    },
+    {
+     "id": "neck",
+     "role": "stem",
+     "skeleton": "M 395 330 L 430 530",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "head",
+     "role": "crossbar",
+     "skeleton": "M 70 530 L 600 530 C 660 530 680 580 680 630 C 680 680 660 720 630 740",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 630.0,
+     "y": 740.0
+    },
+    {
+     "name": "bottom",
+     "x": 396.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_ka.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M 4.76 -186.28 C -76.362 -186.28 -142.12 -237.121 -142.12 -299.84 C -142.12 -362.559 -76.362 -413.4 4.76 -413.4 C 85.882 -413.4 151.64 -362.559 151.64 -299.84 C 151.64 -237.121 85.882 -186.28 4.76 -186.28 Z"
+    },
+    {
+     "id": "bar",
+     "role": "crossbar",
+     "skeleton": "M -153 -175.4 L 153 -175.4",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M -78.2 -175.4 L -78.2 -70",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_kha.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "ring",
+     "role": "bowl",
+     "skeleton": "M -157.08 -85.64 C -198.392 -85.64 -231.88 -119.128 -231.88 -160.44 C -231.88 -201.752 -198.392 -235.24 -157.08 -235.24 C -115.768 -235.24 -82.28 -201.752 -82.28 -160.44 C -82.28 -119.128 -115.768 -85.64 -157.08 -85.64 Z"
+    },
+    {
+     "id": "neck",
+     "role": "stem",
+     "skeleton": "M -187 -226.4 L -180.2 -301.2",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M -153 -304.6 C -209.335 -304.6 -255 -333.521 -255 -369.2 C -255 -404.879 -209.335 -433.8 -153 -433.8 C -96.6654 -433.8 -51 -404.879 -51 -369.2 C -51 -333.521 -96.6654 -304.6 -153 -304.6 Z"
+    },
+    {
+     "id": "sweep",
+     "role": "bowl",
+     "skeleton": "M -51 -369.2 C -10.2 -410 51 -430.4 119 -423.6 C 214.2 -413.4 255 -328.4 241.4 -233.2 C 231.2 -158.4 187 -97.2 146.2 -70",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_ga.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "arch",
+     "role": "bowl",
+     "skeleton": "M -142.8 -403.2 L -142.8 -233.2 C -142.8 -117.6 -68 -70 0 -70 C 68 -70 142.8 -117.6 142.8 -233.2 L 142.8 -403.2",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_gha.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M -190.4 -219.6 C -224.4 -274 -217.6 -389.6 -142.8 -413.4 C -68 -433.8 -13.6 -382.8 -10.2 -314.8",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M -10.2 -314.8 C -6.8 -382.8 40.8 -423.6 108.8 -416.8 C 197.2 -406.6 224.4 -328.4 217.6 -226.4 C 214.2 -158.4 197.2 -104 156.4 -70",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_nga.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "spiral",
+     "role": "bowl",
+     "skeleton": "M -163.2 -229.8 C -197.2 -185.6 -190.4 -117.6 -129.2 -93.8 C -61.2 -70 3.4 -131.2 -30.6 -185.6 C -57.8 -216.2 -95.2 -212.8 -119 -199.2",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M -119 -199.2 C -170 -246.8 -224.4 -335.2 -190.4 -410 C -156.4 -478 -47.6 -471.2 -6.8 -410 C 6.8 -382.8 13.6 -335.2 13.6 -314.8",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 13.6 -314.8 C 13.6 -410 47.6 -457.6 115.6 -457.6 C 197.2 -457.6 224.4 -382.8 221 -294.4 C 218.96 -246.8 210.8 -199.2 197.2 -172",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_ca.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "spiral",
+     "role": "bowl",
+     "skeleton": "M -163.2 -229.8 C -197.2 -185.6 -190.4 -117.6 -129.2 -93.8 C -61.2 -70 3.4 -131.2 -30.6 -185.6 C -57.8 -216.2 -95.2 -212.8 -119 -199.2",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M -119 -199.2 C -170 -246.8 -224.4 -335.2 -190.4 -410 C -156.4 -478 -47.6 -471.2 -6.8 -410 C 6.8 -382.8 13.6 -335.2 13.6 -314.8",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 13.6 -314.8 C 13.6 -410 47.6 -457.6 115.6 -457.6 C 197.2 -457.6 224.4 -382.8 221 -294.4 C 218.96 -199.2 210.8 -144.8 176.8 -110.8",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_cha.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M -128.86 -70 C -170.172 -70 -203.66 -103.488 -203.66 -144.8 C -203.66 -186.112 -170.172 -219.6 -128.86 -219.6 C -87.548 -219.6 -54.06 -186.112 -54.06 -144.8 C -54.06 -103.488 -87.548 -70 -128.86 -70 Z"
+    },
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M -198.9 -215.52 C -232.9 -331.12 -171.7 -419.52 -83.3 -419.52 C -15.3 -419.52 25.5 -378.72 29.58 -310.72",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 29.58 -310.72 C 32.3 -378.72 79.9 -419.52 134.3 -419.52 C 215.9 -419.52 232.9 -297.12 229.5 -161.12 L 226.1 -72.72",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_ja.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "spiral",
+     "role": "bowl",
+     "skeleton": "M -163.2 -229.8 C -197.2 -185.6 -190.4 -117.6 -129.2 -93.8 C -61.2 -70 3.4 -131.2 -30.6 -185.6 C -57.8 -216.2 -95.2 -212.8 -119 -199.2",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M -119 -199.2 C -170 -246.8 -224.4 -335.2 -190.4 -410 C -156.4 -478 -47.6 -471.2 -6.8 -410 C 6.8 -382.8 13.6 -335.2 13.6 -314.8",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 13.6 -314.8 C 13.6 -410 47.6 -457.6 115.6 -457.6 C 197.2 -457.6 224.4 -382.8 221 -294.4 C 218.96 -246.8 204 -199.2 156.4 -185.6",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "tick",
+     "role": "arm",
+     "skeleton": "M 156.4 -185.6 L 210.8 -185.6",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_jha.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M -229.16 -70 C -326.807 -70 -405.96 -145.804 -405.96 -239.32 C -405.96 -332.836 -326.807 -408.64 -229.16 -408.64 C -131.513 -408.64 -52.36 -332.836 -52.36 -239.32 C -52.36 -145.804 -131.513 -70 -229.16 -70 Z"
+    },
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 65.96 -85.64 C 38.76 -221.64 65.96 -384.84 161.16 -405.24 C 229.16 -418.84 276.76 -357.64 283.56 -269.24",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "bowl2",
+     "role": "bowl",
+     "skeleton": "M 283.56 -269.24 C 283.56 -364.44 317.56 -412.04 365.16 -398.44 C 405.96 -384.84 395.76 -289.64 392.36 -208.04 L 388.96 -72.04",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_nya.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "body",
+     "role": "bowl",
+     "skeleton": "M -214.2 -260.4 C -214.2 -138 -166.6 -70 -105.4 -70 C -51 -70 -30.6 -110.8 -27.2 -178.8 C -23.8 -110.8 17 -70 85 -70 C 153 -70 214.2 -124.4 214.2 -226.4 C 214.2 -280.8 180.2 -295.76 125.8 -295.76 C 17 -295.76 -49.64 -314.8 -49.64 -364.44 C -49.64 -416.8 17 -433.12 70.04 -433.12 C 125.8 -433.12 190.4 -410 190.4 -364.44 C 190.4 -335.2 173.4 -321.6 153 -314.8 C 180.2 -348.8 153 -478 125.8 -532.4",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "tick",
+     "role": "arm",
+     "skeleton": "M 214.2 -226.4 L 214.2 -274",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_tta.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M -166.6 -70 C -207.4 -97.2 -227.8 -178.8 -214.2 -253.6 C -200.6 -362.4 -125.8 -423.6 -57.8 -420.2 C -10.2 -416.8 6.8 -362.4 6.8 -321.6",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 6.8 -321.6 C 6.8 -376 44.2 -423.6 112.2 -423.6 C 200.6 -423.6 227.8 -362.4 221 -260.4 C 217.6 -178.8 207.4 -110.8 173.4 -70",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_ttha.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M 0 -70 C -98.022 -70 -177.48 -145.804 -177.48 -239.32 C -177.48 -332.836 -98.022 -408.64 0 -408.64 C 98.022 -408.64 177.48 -332.836 177.48 -239.32 C 177.48 -145.804 98.022 -70 0 -70 Z"
+    },
+    {
+     "id": "dot",
+     "role": "stem",
+     "skeleton": "M 0 -233.88 L 0 -233.2",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_dda.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M -156.4 -90.4 C -224.4 -138 -238 -260.4 -204 -342 C -170 -416.8 -61.2 -430.4 -13.6 -389.6 C -6.8 -376 -6.8 -342 -6.8 -308",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M -6.8 -308 C -3.4 -369.2 40.8 -423.6 115.6 -416.8 C 197.2 -410 238 -328.4 234.6 -226.4 C 231.2 -144.8 210.8 -90.4 170 -70",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_ddha.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M -156.4 -90.4 C -224.4 -138 -238 -260.4 -204 -342 C -170 -416.8 -61.2 -430.4 -13.6 -389.6 C -6.8 -376 -6.8 -342 -6.8 -308",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M -6.8 -308 C -3.4 -369.2 40.8 -423.6 115.6 -416.8 C 197.2 -410 238 -328.4 234.6 -226.4 C 231.2 -144.8 210.8 -90.4 170 -70",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_nna.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "top",
+     "role": "bowl",
+     "skeleton": "M -200.6 -185.6 C -193.8 -83.6 -71.4 -70 -78.2 -165.2 C -82.96 -206 -119 -240 -153 -246.8",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "low",
+     "role": "bowl",
+     "skeleton": "M -153 -246.8 C -221 -246.8 -241.4 -355.6 -200.6 -416.8 C -159.8 -471.2 -64.6 -464.4 -54.4 -396.4 C -47.6 -342 -71.4 -301.2 -112.2 -280.8",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 44.2 -138 C 166.6 -110.8 241.4 -192.4 231.2 -294.4 C 221 -403.2 146.2 -471.2 51 -464.4 C -30.6 -457.6 -78.2 -403.2 -71.4 -342",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "inner",
+     "role": "bowl",
+     "skeleton": "M -71.4 -342 C -51 -287.6 37.4 -280.8 105.4 -297.8 C 159.8 -311.4 200.6 -342 193.8 -396.4 C 190.4 -423.6 173.4 -437.2 153 -437.2",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_ta.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M 0 -120 C -121.506 -120 -220 -169.247 -220 -230 C -220 -290.753 -121.506 -340 0 -340 C 121.506 -340 220 -290.753 220 -230 C 220 -169.247 121.506 -120 0 -120 Z"
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_tha.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 3.4 -90.4 C -166.6 -70 -227.8 -178.8 -221 -280.8 C -214.2 -396.4 -112.2 -444 -44.2 -423.6 C -10.2 -410 3.4 -376 3.4 -335.2",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 3.4 -335.2 C 3.4 -376 17 -410 51 -423.6 C 125.8 -444 227.8 -389.6 224.4 -267.2 C 221 -165.2 153 -70 3.4 -90.4",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_da.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 3.4 -90.4 C -166.6 -70 -227.8 -178.8 -221 -280.8 C -214.2 -396.4 -112.2 -444 -44.2 -423.6 C -10.2 -410 3.4 -376 3.4 -335.2",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 3.4 -335.2 C 3.4 -376 17 -410 51 -423.6 C 125.8 -444 227.8 -389.6 224.4 -267.2 C 221 -165.2 153 -70 3.4 -90.4",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_dha.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 3.4 -90.4 C -166.6 -70 -227.8 -178.8 -221 -280.8 C -214.2 -396.4 -112.2 -444 -44.2 -423.6 C -10.2 -410 3.4 -376 3.4 -335.2",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 3.4 -335.2 C 3.4 -376 17 -410 51 -423.6 C 125.8 -444 227.8 -389.6 224.4 -267.2 C 221 -165.2 153 -70 3.4 -90.4",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_na.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 142.8 -70 C 190.4 -104 204 -192.4 190.4 -274 C 176.8 -369.2 122.4 -413.4 68 -413.4",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "wave",
+     "role": "bowl",
+     "skeleton": "M 68 -413.4 C 0 -410 -20.4 -328.4 -61.2 -280.8 C -102 -240 -163.2 -226.4 -183.6 -274 C -204 -321.6 -163.2 -362.4 -122.4 -355.6 C -74.8 -348.8 -54.4 -294.4 -74.8 -260.4 L -122.4 -416.8",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_pa.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M -190.4 -219.6 C -224.4 -274 -217.6 -389.6 -142.8 -413.4 C -68 -433.8 -13.6 -382.8 -10.2 -314.8",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M -10.2 -314.8 C -6.8 -382.8 40.8 -423.6 108.8 -416.8 C 197.2 -406.6 224.4 -328.4 217.6 -226.4 C 214.2 -158.4 197.2 -104 156.4 -70",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_pha.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M -190.4 -219.6 C -224.4 -274 -217.6 -389.6 -142.8 -413.4 C -68 -433.8 -13.6 -382.8 -10.2 -314.8",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M -10.2 -314.8 C -6.8 -382.8 40.8 -423.6 108.8 -416.8 C 197.2 -406.6 224.4 -328.4 217.6 -226.4 C 214.2 -158.4 197.2 -104 156.4 -70",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_ba.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "spiral",
+     "role": "bowl",
+     "skeleton": "M -163.2 -229.8 C -197.2 -185.6 -190.4 -117.6 -129.2 -93.8 C -61.2 -70 3.4 -131.2 -30.6 -185.6 C -57.8 -216.2 -95.2 -212.8 -119 -199.2",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M -119 -199.2 C -170 -246.8 -224.4 -335.2 -190.4 -410 C -156.4 -478 -47.6 -471.2 -6.8 -410 C 6.8 -382.8 13.6 -335.2 13.6 -314.8",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 13.6 -314.8 C 13.6 -410 47.6 -457.6 115.6 -457.6 C 197.2 -457.6 224.4 -382.8 221 -294.4 C 218.96 -199.2 210.8 -131.2 204 -90.4",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_bha.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "spiral",
+     "role": "bowl",
+     "skeleton": "M -163.2 -229.8 C -197.2 -185.6 -190.4 -117.6 -129.2 -93.8 C -61.2 -70 3.4 -131.2 -30.6 -185.6 C -57.8 -216.2 -95.2 -212.8 -119 -199.2",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M -119 -199.2 C -170 -246.8 -224.4 -335.2 -190.4 -410 C -156.4 -478 -47.6 -471.2 -6.8 -410 C 6.8 -382.8 13.6 -335.2 13.6 -314.8",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 13.6 -314.8 C 13.6 -410 47.6 -457.6 115.6 -457.6 C 197.2 -457.6 224.4 -382.8 221 -294.4 C 218.96 -199.2 210.8 -144.8 142.8 -110.8",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_ma.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M -306 -219.6 C -340 -274 -333.2 -389.6 -258.4 -413.4 C -183.6 -433.8 -129.2 -382.8 -125.8 -314.8",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M -125.8 -314.8 C -122.4 -382.8 -74.8 -423.6 -6.8 -416.8 C 81.6 -406.6 108.8 -328.4 102 -226.4 C 98.6 -158.4 81.6 -104 40.8 -70",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "bowl2",
+     "role": "bowl",
+     "skeleton": "M 122.4 -90.4 C 278.8 -76.8 340 -192.4 312.8 -308 C 285.6 -410 190.4 -430.4 136 -389.6 C 108.8 -369.2 95.2 -342 88.4 -314.8",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_ya.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M -232.56 -81.56 C -330.207 -81.56 -409.36 -157.364 -409.36 -250.88 C -409.36 -344.396 -330.207 -420.2 -232.56 -420.2 C -134.913 -420.2 -55.76 -344.396 -55.76 -250.88 C -55.76 -157.364 -134.913 -81.56 -232.56 -81.56 Z"
+    },
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M -53.04 -83.6 C -73.44 -165.2 -73.44 -335.2 -12.24 -396.4 C 42.16 -437.2 123.76 -423.6 150.96 -355.6 C 157.76 -328.4 157.76 -301.2 157.76 -280.8",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "bowl2",
+     "role": "bowl",
+     "skeleton": "M 157.76 -280.8 C 157.76 -376 191.76 -423.6 266.56 -423.6 C 361.76 -423.6 409.36 -355.6 405.96 -233.2 C 403.92 -165.2 399.16 -110.8 361.76 -70",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_ra.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "arc",
+     "role": "bowl",
+     "skeleton": "M -300 -100 C -200 -230 200 -230 300 -100",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_rra.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M -148.24 -70 C -189.552 -70 -223.04 -103.488 -223.04 -144.8 C -223.04 -186.112 -189.552 -219.6 -148.24 -219.6 C -106.928 -219.6 -73.44 -186.112 -73.44 -144.8 C -73.44 -103.488 -106.928 -70 -148.24 -70 Z"
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 153.68 -70 C 112.368 -70 78.88 -103.488 78.88 -144.8 C 78.88 -186.112 112.368 -219.6 153.68 -219.6 C 194.992 -219.6 228.48 -186.112 228.48 -144.8 C 228.48 -103.488 194.992 -70 153.68 -70 Z"
+    },
+    {
+     "id": "bar",
+     "role": "crossbar",
+     "skeleton": "M -103.36 -204.64 L 108.8 -204.64",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "lbowl",
+     "role": "bowl",
+     "skeleton": "M -207.4 -191.04 C -241.4 -293.04 -173.4 -415.44 -71.4 -415.44 C -23.8 -415.44 -3.4 -388.24 2.72 -354.24",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "rbowl",
+     "role": "bowl",
+     "skeleton": "M 2.72 -354.24 C 10.2 -388.24 30.6 -415.44 78.2 -415.44 C 180.2 -415.44 241.4 -327.04 221 -191.04",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_la.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M -197.2 -192.4 C -231.2 -280.8 -204 -410 -68 -430.4 C 68 -450.8 231.2 -382.8 231.2 -233.2 C 231.2 -165.2 217.6 -110.8 197.2 -70",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M -135.32 -92.44 C -180.012 -92.44 -216.24 -125.623 -216.24 -166.56 C -216.24 -207.497 -180.012 -240.68 -135.32 -240.68 C -90.6277 -240.68 -54.4 -207.497 -54.4 -166.56 C -54.4 -125.623 -90.6277 -92.44 -135.32 -92.44 Z"
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_lla.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M -102 -70.68 C -141.435 -70.68 -173.4 -98.6878 -173.4 -133.24 C -173.4 -167.792 -141.435 -195.8 -102 -195.8 C -62.5654 -195.8 -30.6 -167.792 -30.6 -133.24 C -30.6 -98.6878 -62.5654 -70.68 -102 -70.68 Z"
+    },
+    {
+     "id": "neck",
+     "role": "crossbar",
+     "skeleton": "M -30.6 -133.24 C 51 -124.4 132.6 -104 173.4 -70",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "left",
+     "role": "arm",
+     "skeleton": "M -64.6 -192.4 C -37.4 -226.4 -3.4 -260.4 17 -294.4",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "arm",
+     "skeleton": "M 159.8 -104 C 119 -158.4 71.4 -226.4 51 -294.4",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "foot",
+     "role": "bowl",
+     "skeleton": "M 31.28 -297.12 C -2.52076 -297.12 -29.92 -323.911 -29.92 -356.96 C -29.92 -390.01 -2.52076 -416.8 31.28 -416.8 C 65.0808 -416.8 92.48 -390.01 92.48 -356.96 C 92.48 -323.911 65.0808 -297.12 31.28 -297.12 Z"
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_va.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M -190.4 -219.6 C -224.4 -274 -217.6 -389.6 -142.8 -413.4 C -68 -433.8 -13.6 -382.8 -10.2 -314.8",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M -10.2 -314.8 C -6.8 -382.8 40.8 -423.6 108.8 -416.8 C 197.2 -406.6 224.4 -328.4 217.6 -226.4 C 214.2 -158.4 197.2 -104 156.4 -70",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_sha.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M 0 -70 C -96.5199 -70 -174.76 -145.5 -174.76 -238.64 C -174.76 -331.78 -96.5199 -407.28 0 -407.28 C 96.5199 -407.28 174.76 -331.78 174.76 -238.64 C 174.76 -145.5 96.5199 -70 0 -70 Z"
+    },
+    {
+     "id": "inner",
+     "role": "bowl",
+     "skeleton": "M -124.44 -104.68 C -56.44 -97.88 38.76 -138.68 52.36 -199.88 C 62.56 -247.48 25.16 -274.68 -15.64 -267.88",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_ssa.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M -190.4 -219.6 C -224.4 -274 -217.6 -389.6 -142.8 -413.4 C -68 -433.8 -13.6 -382.8 -10.2 -314.8",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M -10.2 -314.8 C -6.8 -382.8 40.8 -423.6 108.8 -416.8 C 197.2 -406.6 224.4 -328.4 217.6 -226.4 C 214.2 -158.4 197.2 -104 156.4 -70",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "tail",
+     "role": "arm",
+     "skeleton": "M 156.4 -389.6 C 183.6 -416.8 197.2 -444 210.8 -467.8",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_sa.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 142.8 -70 C 190.4 -104 204 -192.4 190.4 -274 C 176.8 -369.2 122.4 -413.4 68 -413.4",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "wave",
+     "role": "bowl",
+     "skeleton": "M 68 -413.4 C 0 -410 -20.4 -328.4 -61.2 -280.8 C -102 -240 -163.2 -226.4 -183.6 -274 C -204 -321.6 -163.2 -362.4 -122.4 -355.6 C -74.8 -348.8 -54.4 -294.4 -74.8 -260.4 L -122.4 -416.8",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_ha.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M -109.82 -195.12 C -171.788 -195.12 -222.02 -243.83 -222.02 -303.92 C -222.02 -364.01 -171.788 -412.72 -109.82 -412.72 C -47.8516 -412.72 2.38 -364.01 2.38 -303.92 C 2.38 -243.83 -47.8516 -195.12 -109.82 -195.12 Z"
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 109.82 -195.12 C 47.8516 -195.12 -2.38 -243.83 -2.38 -303.92 C -2.38 -364.01 47.8516 -412.72 109.82 -412.72 C 171.788 -412.72 222.02 -364.01 222.02 -303.92 C 222.02 -243.83 171.788 -195.12 109.82 -195.12 Z"
+    },
+    {
+     "id": "neck",
+     "role": "stem",
+     "skeleton": "M -0.34 -206 L 23.46 -70",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "knd_a",
+   "unicodes": [
+    "ಅ"
+   ],
+   "advance": 860,
+   "strokes": [
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 110 330 C 70 200 120 60 260 40 C 450 15 720 90 762 410",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 182 528 C 121.799 528 73 479.201 73 419 C 73 358.799 121.799 310 182 310 C 242.201 310 291 358.799 291 419 C 291 479.201 242.201 528 182 528 Z"
+    },
+    {
+     "id": "hook",
+     "role": "bowl",
+     "skeleton": "M 762 410 C 775 500 710 565 630 545 C 570 530 545 470 585 440",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "bar",
+     "role": "crossbar",
+     "skeleton": "M 520 300 L 640 300",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 695.0,
+     "y": 560.0
+    },
+    {
+     "name": "bottom",
+     "x": 422.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_aa",
+   "unicodes": [
+    "ಆ"
+   ],
+   "advance": 830,
+   "strokes": [
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 110 330 C 70 200 120 60 260 40 C 450 15 720 90 740 350",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 182 528 C 121.799 528 73 479.201 73 419 C 73 358.799 121.799 310 182 310 C 242.201 310 291 358.799 291 419 C 291 479.201 242.201 528 182 528 Z"
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 592 529 C 531.799 529 483 472.142 483 402 C 483 331.858 531.799 275 592 275 C 652.201 275 701 331.858 701 402 C 701 472.142 652.201 529 592 529 Z"
+    },
+    {
+     "id": "bar",
+     "role": "crossbar",
+     "skeleton": "M 440 300 L 527 300",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 660.0,
+     "y": 560.0
+    },
+    {
+     "name": "bottom",
+     "x": 405.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_i",
+   "unicodes": [
+    "ಇ"
+   ],
+   "advance": 780,
+   "strokes": [
+    {
+     "id": "body",
+     "role": "bowl",
+     "skeleton": "M 60 280 C 60 460 130 560 220 560 C 300 560 330 500 335 400 C 340 500 400 560 500 560 C 600 560 690 480 690 330 C 690 250 640 228 560 228 C 400 228 302 200 302 127 C 302 50 400 26 478 26 C 560 26 655 60 655 127 C 655 170 630 190 600 200 C 640 150 600 -40 560 -120",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 610.0,
+     "y": 560.0
+    },
+    {
+     "name": "bottom",
+     "x": 375.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_ii",
+   "unicodes": [
+    "ಈ"
+   ],
+   "advance": 1090,
+   "strokes": [
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M 393 523 C 253.82 523 141 411.523 141 274 C 141 136.477 253.82 25 393 25 C 532.18 25 645 136.477 645 274 C 645 411.523 532.18 523 393 523 Z"
+    },
+    {
+     "id": "bar",
+     "role": "crossbar",
+     "skeleton": "M -20 280 L 700 280",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "loop2",
+     "role": "bowl",
+     "skeleton": "M 888 504 C 827.247 504 778 454.753 778 394 C 778 333.247 827.247 284 888 284 C 948.753 284 998 333.247 998 394 C 998 454.753 948.753 504 888 504 Z"
+    },
+    {
+     "id": "bowl2",
+     "role": "bowl",
+     "skeleton": "M 840 300 C 950 300 990 220 985 150 C 980 60 900 20 820 50",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "head",
+     "role": "crossbar",
+     "skeleton": "M 330 530 L 640 530 C 700 530 720 580 720 630 C 720 680 700 720 670 740",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 670.0,
+     "y": 740.0
+    },
+    {
+     "name": "bottom",
+     "x": 489.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_u",
+   "unicodes": [
+    "ಉ"
+   ],
+   "advance": 1100,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 182 528 C 121.799 528 73 479.201 73 419 C 73 358.799 121.799 310 182 310 C 242.201 310 291 358.799 291 419 C 291 479.201 242.201 528 182 528 Z"
+    },
+    {
+     "id": "wave",
+     "role": "bowl",
+     "skeleton": "M 110 380 C 60 250 100 60 280 30 C 420 10 480 200 500 420 C 510 520 560 560 600 520 C 650 460 650 150 750 50 C 850 -30 1000 60 1010 300 C 1013 400 1010 500 1000 560",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 933.0,
+     "y": 560.0
+    },
+    {
+     "name": "bottom",
+     "x": 536.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_uu",
+   "unicodes": [
+    "ಊ"
+   ],
+   "advance": 1340,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 182 528 C 121.799 528 73 479.201 73 419 C 73 358.799 121.799 310 182 310 C 242.201 310 291 358.799 291 419 C 291 479.201 242.201 528 182 528 Z"
+    },
+    {
+     "id": "wave",
+     "role": "bowl",
+     "skeleton": "M 110 380 C 60 250 100 60 280 30 C 420 10 480 200 500 420 C 510 520 560 560 600 520 C 650 460 650 150 750 50 C 850 -30 1000 60 1010 300 C 1012 350 1030 330 1050 300",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "loop2",
+     "role": "bowl",
+     "skeleton": "M 1147 243 C 1087.35 243 1039 194.648 1039 135 C 1039 75.3516 1087.35 27 1147 27 C 1206.65 27 1255 75.3516 1255 135 C 1255 194.648 1206.65 243 1147 243 Z"
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 1175.0,
+     "y": 560.0
+    },
+    {
+     "name": "bottom",
+     "x": 658.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_vocalic_r",
+   "unicodes": [
+    "ಋ"
+   ],
+   "advance": 1130,
+   "strokes": [
+    {
+     "id": "ring",
+     "role": "bowl",
+     "skeleton": "M 179 534 C 118.247 534 69 484.753 69 424 C 69 363.247 118.247 314 179 314 C 239.753 314 289 363.247 289 424 C 289 484.753 239.753 534 179 534 Z"
+    },
+    {
+     "id": "neck",
+     "role": "stem",
+     "skeleton": "M 160 330 L 170 230",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M 184 215 C 120.486 215 69 172.469 69 120 C 69 67.5315 120.486 25 184 25 C 247.514 25 299 67.5315 299 120 C 299 172.469 247.514 215 184 215 Z"
+    },
+    {
+     "id": "sweep",
+     "role": "bowl",
+     "skeleton": "M 300 120 C 360 60 450 30 530 60 C 600 90 620 300 600 530",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "bowl2",
+     "role": "bowl",
+     "skeleton": "M 740 480 C 950 510 1040 350 1000 180 C 960 30 820 0 740 60 C 700 90 660 120 640 150",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "head",
+     "role": "crossbar",
+     "skeleton": "M 480 530 L 600 530 C 660 530 680 580 680 630 C 680 680 660 720 630 740",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 630.0,
+     "y": 740.0
+    },
+    {
+     "name": "bottom",
+     "x": 554.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_e",
+   "unicodes": [
+    "ಎ"
+   ],
+   "advance": 790,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 90 310 C 40 230 50 60 160 25 C 270 -5 350 70 355 170",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 355 170 C 360 70 430 10 530 20 C 660 35 700 150 690 300 C 685 400 650 500 580 560",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 620.0,
+     "y": 560.0
+    },
+    {
+     "name": "bottom",
+     "x": 370.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_ee",
+   "unicodes": [
+    "ಏ"
+   ],
+   "advance": 790,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 90 310 C 40 230 50 60 160 25 C 270 -5 350 70 355 170",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 355 170 C 360 70 430 10 530 20 C 660 35 700 150 690 300 C 685 400 650 500 580 560",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "hook",
+     "role": "arm",
+     "skeleton": "M 200 600 C 120 630 60 560 80 480 C 90 440 120 420 150 420",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 620.0,
+     "y": 560.0
+    },
+    {
+     "name": "bottom",
+     "x": 370.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_ai",
+   "unicodes": [
+    "ಐ"
+   ],
+   "advance": 830,
+   "strokes": [
+    {
+     "id": "arch",
+     "role": "bowl",
+     "skeleton": "M 90 330 C 90 500 180 560 260 560 C 340 560 380 500 390 380",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 390 380 C 420 500 480 560 570 560 C 700 560 740 450 740 280 C 740 110 640 20 520 20 C 440 20 390 80 380 170",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 90 310 C 40 230 50 60 160 25 C 270 -5 370 60 380 170",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 660.0,
+     "y": 560.0
+    },
+    {
+     "name": "bottom",
+     "x": 390.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_o",
+   "unicodes": [
+    "ಒ"
+   ],
+   "advance": 830,
+   "strokes": [
+    {
+     "id": "spiral",
+     "role": "bowl",
+     "skeleton": "M 90 430 C 90 500 170 560 270 560 C 360 560 395 480 345 420 C 305 375 250 380 215 400",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 215 400 C 140 330 60 200 110 90 C 160 -10 320 0 380 90 C 400 130 410 200 410 230",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 410 230 C 410 90 460 20 560 20 C 700 20 740 130 720 260 C 710 320 690 360 660 380",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 660.0,
+     "y": 560.0
+    },
+    {
+     "name": "bottom",
+     "x": 400.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_oo",
+   "unicodes": [
+    "ಓ"
+   ],
+   "advance": 830,
+   "strokes": [
+    {
+     "id": "spiral",
+     "role": "bowl",
+     "skeleton": "M 90 430 C 90 500 170 560 270 560 C 360 560 395 480 345 420 C 305 375 250 380 215 400",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 215 400 C 140 330 60 200 110 90 C 160 -10 320 0 380 90 C 400 130 410 200 410 230",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 410 230 C 410 90 460 20 560 20 C 700 20 740 130 720 260 C 710 320 690 360 660 380",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "hook",
+     "role": "arm",
+     "skeleton": "M 300 555 C 350 620 450 700 560 640",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 660.0,
+     "y": 560.0
+    },
+    {
+     "name": "bottom",
+     "x": 400.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_au",
+   "unicodes": [
+    "ಔ"
+   ],
+   "advance": 830,
+   "strokes": [
+    {
+     "id": "spiral",
+     "role": "bowl",
+     "skeleton": "M 90 430 C 90 500 170 560 270 560 C 360 560 395 480 345 420 C 305 375 250 380 215 400",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 215 400 C 140 330 60 200 110 90 C 160 -10 320 0 380 90 C 400 130 410 200 410 230",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 410 230 C 410 90 460 20 560 20 C 700 20 740 130 720 260 C 710 320 690 360 660 380",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "bar",
+     "role": "crossbar",
+     "skeleton": "M 80 600 L 80 700 L 480 700",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "loop2",
+     "role": "bowl",
+     "skeleton": "M 600 640 C 555.816 640 520 604.184 520 560 C 520 515.816 555.816 480 600 480 C 644.184 480 680 515.816 680 560 C 680 604.184 644.184 640 600 640 Z"
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 660.0,
+     "y": 560.0
+    },
+    {
+     "name": "bottom",
+     "x": 400.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_aa_matra",
+   "unicodes": [
+    "ಾ"
+   ],
+   "advance": 380,
+   "strokes": [
+    {
+     "id": "bar",
+     "role": "crossbar",
+     "skeleton": "M -60 530 L 120 530 C 200 530 240 470 250 380 C 255 320 255 280 250 250",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M 216 267 C 160.77 267 116 213.276 116 147 C 116 80.724 160.77 27 216 27 C 271.23 27 316 80.724 316 147 C 316 213.276 271.23 267 216 267 Z"
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 216.0,
+     "y": 570.0
+    },
+    {
+     "name": "bottom",
+     "x": 216.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "knd_o_matra",
+   "unicodes": [
+    "ೊ"
+   ],
+   "advance": 380,
+   "strokes": [
+    {
+     "id": "bar",
+     "role": "crossbar",
+     "skeleton": "M -60 530 L 120 530 C 200 530 240 470 250 380 C 255 320 255 280 250 250",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M 216 267 C 160.77 267 116 213.276 116 147 C 116 80.724 160.77 27 216 27 C 271.23 27 316 80.724 316 147 C 316 213.276 271.23 267 216 267 Z"
+    },
+    {
+     "id": "curl",
+     "role": "bowl",
+     "skeleton": "M -60 530 C -40 640 -80 740 -170 740 C -230 740 -250 690 -220 660",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ]
+  },
+  {
+   "name": "knd_oo_matra",
+   "unicodes": [
+    "ೋ"
+   ],
+   "advance": 380,
+   "strokes": [
+    {
+     "id": "bar",
+     "role": "crossbar",
+     "skeleton": "M -60 530 L 120 530 C 200 530 240 470 250 380 C 255 320 255 280 250 250",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M 216 267 C 160.77 267 116 213.276 116 147 C 116 80.724 160.77 27 216 27 C 271.23 27 316 80.724 316 147 C 316 213.276 271.23 267 216 267 Z"
+    },
+    {
+     "id": "curl",
+     "role": "bowl",
+     "skeleton": "M -60 530 C -40 640 -80 740 -170 740 C -230 740 -250 690 -220 660",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "hook2",
+     "role": "arm",
+     "skeleton": "M -120 745 C -80 830 -120 900 -200 910",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ]
+  },
+  {
+   "name": "knd_au_matra",
+   "unicodes": [
+    "ೌ"
+   ],
+   "advance": 360,
+   "strokes": [
+    {
+     "id": "bar",
+     "role": "crossbar",
+     "skeleton": "M -400 680 L 100 680",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M 200 665 C 142.008 665 95 617.991 95 560 C 95 502.009 142.008 455 200 455 C 257.991 455 305 502.009 305 560 C 305 617.991 257.991 665 200 665 Z"
+    }
+   ]
+  },
+  {
+   "name": "knd_0",
+   "unicodes": [
+    "೦"
+   ],
+   "advance": 650,
+   "strokes": [
+    {
+     "id": "oval",
+     "role": "bowl",
+     "skeleton": "M 322 524 C 183.925 524 72 414.313 72 279 C 72 143.686 183.925 34 322 34 C 460.075 34 572 143.686 572 279 C 572 414.313 460.075 524 322 524 Z"
+    }
+   ]
+  },
+  {
+   "name": "knd_1",
+   "unicodes": [
+    "೧"
+   ],
+   "advance": 620,
+   "strokes": [
+    {
+     "id": "c",
+     "role": "bowl",
+     "skeleton": "M 170 10 C 60 100 20 400 200 530 C 380 650 580 450 520 220 C 505 160 470 80 400 10",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ]
+  },
+  {
+   "name": "knd_2",
+   "unicodes": [
+    "೨"
+   ],
+   "advance": 680,
+   "strokes": [
+    {
+     "id": "spiral",
+     "role": "bowl",
+     "skeleton": "M 20 25 L 350 25 C 520 25 600 120 580 300 C 560 450 480 540 400 540 C 300 540 280 450 300 400 C 320 350 400 350 420 400",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ]
+  },
+  {
+   "name": "knd_3",
+   "unicodes": [
+    "೩"
+   ],
+   "advance": 790,
+   "strokes": [
+    {
+     "id": "ring",
+     "role": "bowl",
+     "skeleton": "M 214 537 C 153.247 537 104 487.753 104 427 C 104 366.247 153.247 317 214 317 C 274.753 317 324 366.247 324 427 C 324 487.753 274.753 537 214 537 Z"
+    },
+    {
+     "id": "neck",
+     "role": "stem",
+     "skeleton": "M 170 330 L 180 220",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M 219 215 C 136.155 215 69 172.469 69 120 C 69 67.5315 136.155 25 219 25 C 301.845 25 369 67.5315 369 120 C 369 172.469 301.845 215 219 215 Z"
+    },
+    {
+     "id": "tail",
+     "role": "arm",
+     "skeleton": "M 360 100 C 450 60 560 10 640 60 C 680 90 700 110 710 130",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ]
+  },
+  {
+   "name": "knd_4",
+   "unicodes": [
+    "೪"
+   ],
+   "advance": 780,
+   "strokes": [
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M 175 529 C 117.008 529 70 487.812 70 437 C 70 386.188 117.008 345 175 345 C 232.992 345 280 386.188 280 437 C 280 487.812 232.992 529 175 529 Z"
+    },
+    {
+     "id": "neck",
+     "role": "crossbar",
+     "skeleton": "M 280 437 C 400 450 520 480 580 530",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "arm",
+     "role": "arm",
+     "skeleton": "M 580 530 C 640 560 700 560 700 560",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "left",
+     "role": "arm",
+     "skeleton": "M 230 350 C 270 300 320 250 350 200",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "right",
+     "role": "arm",
+     "skeleton": "M 560 480 C 500 400 430 300 400 200",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "foot",
+     "role": "bowl",
+     "skeleton": "M 371 196 C 321.293 196 281 156.602 281 108 C 281 59.3976 321.293 20 371 20 C 420.707 20 461 59.3976 461 108 C 461 156.602 420.707 196 371 196 Z"
+    }
+   ]
+  },
+  {
+   "name": "knd_5",
+   "unicodes": [
+    "೫"
+   ],
+   "advance": 880,
+   "strokes": [
+    {
+     "id": "ring",
+     "role": "bowl",
+     "skeleton": "M 172 532 C 114.008 532 67 484.991 67 427 C 67 369.009 114.008 322 172 322 C 229.992 322 277 369.009 277 427 C 277 484.991 229.992 532 172 532 Z"
+    },
+    {
+     "id": "neck",
+     "role": "stem",
+     "skeleton": "M 150 330 L 160 230",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M 218 226 C 143.44 226 83 181.23 83 126 C 83 70.77 143.44 26 218 26 C 292.56 26 353 70.77 353 126 C 353 181.23 292.56 226 218 226 Z"
+    },
+    {
+     "id": "sweep",
+     "role": "bowl",
+     "skeleton": "M 350 126 C 410 190 450 270 474 330",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "loop2",
+     "role": "bowl",
+     "skeleton": "M 590 529 C 520.962 529 465 464.084 465 384 C 465 303.916 520.962 239 590 239 C 659.038 239 715 303.916 715 384 C 715 464.084 659.038 529 590 529 Z"
+    },
+    {
+     "id": "tail",
+     "role": "arm",
+     "skeleton": "M 660 280 C 700 200 760 100 797 20",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ]
+  },
+  {
+   "name": "knd_6",
+   "unicodes": [
+    "೬"
+   ],
+   "advance": 780,
+   "strokes": [
+    {
+     "id": "body",
+     "role": "bowl",
+     "skeleton": "M 700 35 L 150 35 C 60 35 40 150 90 300 C 140 450 260 560 348 540 C 440 520 440 420 400 400 C 360 380 320 400 330 440",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "hook",
+     "role": "arm",
+     "skeleton": "M 348 540 C 280 560 200 620 220 680 C 240 720 300 700 300 660",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ]
+  },
+  {
+   "name": "knd_7",
+   "unicodes": [
+    "೭"
+   ],
+   "advance": 700,
+   "strokes": [
+    {
+     "id": "two",
+     "role": "bowl",
+     "skeleton": "M 100 420 C 100 600 420 600 400 450 C 385 350 250 300 150 250 C 60 200 50 60 150 35 L 620 35",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
+    }
+   ]
+  },
+  {
+   "name": "knd_8",
+   "unicodes": [
+    "೮"
+   ],
+   "advance": 940,
+   "strokes": [
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M 201 523 C 137.486 523 86 475.991 86 418 C 86 360.009 137.486 313 201 313 C 264.514 313 316 360.009 316 418 C 316 475.991 264.514 523 201 523 Z"
+    },
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 110 380 C 60 250 100 60 300 30 C 500 0 700 100 700 300 C 700 400 690 480 680 530",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "bar",
+     "role": "crossbar",
+     "skeleton": "M 680 530 L 860 530",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ]
+  },
+  {
+   "name": "knd_9",
+   "unicodes": [
+    "೯"
+   ],
+   "advance": 640,
+   "strokes": [
+    {
+     "id": "c",
+     "role": "bowl",
+     "skeleton": "M 560 530 L 150 530 C 60 530 40 350 80 250 C 120 100 220 20 330 20 L 520 20 L 520 60",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "inner",
+     "role": "bowl",
+     "skeleton": "M 100 330 C 160 340 320 340 340 280 C 360 220 250 200 110 250",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ]
+  },
+  {
+   "name": "space",
+   "unicodes": [
+    " "
+   ],
+   "advance": 300,
+   "strokes": []
+  }
+ ]
+}

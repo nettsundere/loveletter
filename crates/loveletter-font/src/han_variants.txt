@@ -1,0 +1,455 @@
+# Drawn alternatives for Han parts, from the Unicode Character Database
+# 18.0.0: EquivalentUnifiedIdeograph.txt and Unihan_Variants.txt
+# (kZVariant, kSpoofingVariant), written by `cargo xtask han-variants <dir>`
+# (see xtask/src/han_variants.rs for what is kept and how to write it again).
+#
+# part<TAB>alternative<TAB>kind: equivalent (the unified ideograph a radical
+# or stroke is drawn as), z (the same character, another glyph), spoofing
+# (looks the same)
+#
+# UNICODE LICENSE V3
+#
+# COPYRIGHT AND PERMISSION NOTICE
+#
+# Copyright © 1991-2026 Unicode, Inc.
+#
+# NOTICE TO USER: Carefully read the following legal agreement. BY
+# DOWNLOADING, INSTALLING, COPYING OR OTHERWISE USING DATA FILES, AND/OR
+# SOFTWARE, YOU UNEQUIVOCALLY ACCEPT, AND AGREE TO BE BOUND BY, ALL OF THE
+# TERMS AND CONDITIONS OF THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT
+# DOWNLOAD, INSTALL, COPY, DISTRIBUTE OR USE THE DATA FILES OR SOFTWARE.
+#
+# Permission is hereby granted, free of charge, to any person obtaining a
+# copy of data files and any associated documentation (the "Data Files") or
+# software and any associated documentation (the "Software") to deal in the
+# Data Files or Software without restriction, including without limitation
+# the rights to use, copy, modify, merge, publish, distribute, and/or sell
+# copies of the Data Files or Software, and to permit persons to whom the
+# Data Files or Software are furnished to do so, provided that either (a)
+# this copyright and permission notice appear with all copies of the Data
+# Files or Software, or (b) this copyright and permission notice appear in
+# associated Documentation.
+#
+# THE DATA FILES AND SOFTWARE ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+# KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+# MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF
+# THIRD PARTY RIGHTS.
+#
+# IN NO EVENT SHALL THE COPYRIGHT HOLDER OR HOLDERS INCLUDED IN THIS NOTICE
+# BE LIABLE FOR ANY CLAIM, OR ANY SPECIAL INDIRECT OR CONSEQUENTIAL DAMAGES,
+# OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,
+# WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,
+# ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THE DATA
+# FILES OR SOFTWARE.
+#
+# Except as contained in this notice, the name of a copyright holder shall
+# not be used in advertising or otherwise to promote the sale, use or other
+# dealings in these Data Files or Software without prior written
+# authorization of the copyright holder.
+⺁	厂	equivalent
+⺂	乛	equivalent
+⺃	乚	equivalent
+⺄	乙	equivalent
+⺅	亻	equivalent
+⺆	冂	equivalent
+⺇	𠘨	equivalent
+⺈	刀	equivalent
+⺉	刂	equivalent
+⺊	卜	equivalent
+⺋	㔾	equivalent
+⺌	小	equivalent
+⺍	小	equivalent
+⺎	兀	equivalent
+⺏	尣	equivalent
+⺐	尢	equivalent
+⺑	𡯂	equivalent
+⺒	巳	equivalent
+⺓	幺	equivalent
+⺔	彑	equivalent
+⺕	𫜹	equivalent
+⺖	忄	equivalent
+⺗	心	equivalent
+⺘	扌	equivalent
+⺙	攵	equivalent
+⺛	旡	equivalent
+⺜	日	equivalent
+⺝	月	equivalent
+⺞	歺	equivalent
+⺟	母	equivalent
+⺠	民	equivalent
+⺡	氵	equivalent
+⺢	氺	equivalent
+⺣	灬	equivalent
+⺤	爫	equivalent
+⺥	爫	equivalent
+⺦	丬	equivalent
+⺧	牛	equivalent
+⺨	犭	equivalent
+⺩	王	equivalent
+⺪	𤴔	equivalent
+⺫	目	equivalent
+⺬	示	equivalent
+⺭	礻	equivalent
+⺮	𥫗	equivalent
+⺯	糹	equivalent
+⺰	纟	equivalent
+⺱	罓	equivalent
+⺲	罒	equivalent
+⺳	㓁	equivalent
+⺴	冗	equivalent
+⺵	𦉫	equivalent
+⺶	羊	equivalent
+⺷	𦍌	equivalent
+⺸	𦍋	equivalent
+⺹	耂	equivalent
+⺺	肀	equivalent
+⺻	聿	equivalent
+⺼	肉	equivalent
+⺽	𦥑	equivalent
+⺾	艹	equivalent
+⺿	艹	equivalent
+⻀	艹	equivalent
+⻁	虎	equivalent
+⻂	衤	equivalent
+⻃	覀	equivalent
+⻄	西	equivalent
+⻅	见	equivalent
+⻆	角	equivalent
+⻇	𧢲	equivalent
+⻈	讠	equivalent
+⻉	贝	equivalent
+⻊	𧾷	equivalent
+⻋	车	equivalent
+⻌	辶	equivalent
+⻍	辶	equivalent
+⻎	辶	equivalent
+⻏	邑	equivalent
+⻐	钅	equivalent
+⻑	長	equivalent
+⻒	镸	equivalent
+⻓	长	equivalent
+⻔	门	equivalent
+⻕	𨸏	equivalent
+⻖	阝	equivalent
+⻗	雨	equivalent
+⻘	青	equivalent
+⻙	韦	equivalent
+⻚	页	equivalent
+⻛	风	equivalent
+⻜	飞	equivalent
+⻝	食	equivalent
+⻞	𩙿	equivalent
+⻟	飠	equivalent
+⻠	饣	equivalent
+⻡	𩠐	equivalent
+⻢	马	equivalent
+⻣	骨	equivalent
+⻤	鬼	equivalent
+⻥	鱼	equivalent
+⻦	鸟	equivalent
+⻧	卤	equivalent
+⻨	麦	equivalent
+⻩	黄	equivalent
+⻪	黾	equivalent
+⻫	斉	equivalent
+⻬	齐	equivalent
+⻭	歯	equivalent
+⻮	齿	equivalent
+⻯	竜	equivalent
+⻰	龙	equivalent
+⻱	龜	equivalent
+⻲	亀	equivalent
+⻳	龟	equivalent
+⼀	一	equivalent
+⼁	丨	equivalent
+⼂	丶	equivalent
+⼃	丿	equivalent
+⼄	乙	equivalent
+⼅	亅	equivalent
+⼆	二	equivalent
+⼇	亠	equivalent
+⼈	人	equivalent
+⼉	儿	equivalent
+⼊	入	equivalent
+⼋	八	equivalent
+⼌	冂	equivalent
+⼍	冖	equivalent
+⼎	冫	equivalent
+⼏	几	equivalent
+⼐	凵	equivalent
+⼑	刀	equivalent
+⼒	力	equivalent
+⼓	勹	equivalent
+⼔	匕	equivalent
+⼕	匚	equivalent
+⼖	匸	equivalent
+⼗	十	equivalent
+⼘	卜	equivalent
+⼙	卩	equivalent
+⼚	厂	equivalent
+⼛	厶	equivalent
+⼜	又	equivalent
+⼝	口	equivalent
+⼞	囗	equivalent
+⼟	土	equivalent
+⼠	士	equivalent
+⼡	夂	equivalent
+⼢	夊	equivalent
+⼣	夕	equivalent
+⼤	大	equivalent
+⼥	女	equivalent
+⼦	子	equivalent
+⼧	宀	equivalent
+⼨	寸	equivalent
+⼩	小	equivalent
+⼪	尢	equivalent
+⼫	尸	equivalent
+⼬	屮	equivalent
+⼭	山	equivalent
+⼮	巛	equivalent
+⼯	工	equivalent
+⼰	己	equivalent
+⼱	巾	equivalent
+⼲	干	equivalent
+⼳	幺	equivalent
+⼴	广	equivalent
+⼵	廴	equivalent
+⼶	廾	equivalent
+⼷	弋	equivalent
+⼸	弓	equivalent
+⼹	彐	equivalent
+⼺	彡	equivalent
+⼻	彳	equivalent
+⼼	心	equivalent
+⼽	戈	equivalent
+⼾	戶	equivalent
+⼿	手	equivalent
+⽀	支	equivalent
+⽁	攴	equivalent
+⽂	文	equivalent
+⽃	斗	equivalent
+⽄	斤	equivalent
+⽅	方	equivalent
+⽆	无	equivalent
+⽇	日	equivalent
+⽈	曰	equivalent
+⽉	月	equivalent
+⽊	木	equivalent
+⽋	欠	equivalent
+⽌	止	equivalent
+⽍	歹	equivalent
+⽎	殳	equivalent
+⽏	毋	equivalent
+⽐	比	equivalent
+⽑	毛	equivalent
+⽒	氏	equivalent
+⽓	气	equivalent
+⽔	水	equivalent
+⽕	火	equivalent
+⽖	爪	equivalent
+⽗	父	equivalent
+⽘	爻	equivalent
+⽙	爿	equivalent
+⽚	片	equivalent
+⽛	牙	equivalent
+⽜	牛	equivalent
+⽝	犬	equivalent
+⽞	玄	equivalent
+⽟	玉	equivalent
+⽠	瓜	equivalent
+⽡	瓦	equivalent
+⽢	甘	equivalent
+⽣	生	equivalent
+⽤	用	equivalent
+⽥	田	equivalent
+⽦	疋	equivalent
+⽧	疒	equivalent
+⽨	癶	equivalent
+⽩	白	equivalent
+⽪	皮	equivalent
+⽫	皿	equivalent
+⽬	目	equivalent
+⽭	矛	equivalent
+⽮	矢	equivalent
+⽯	石	equivalent
+⽰	示	equivalent
+⽱	禸	equivalent
+⽲	禾	equivalent
+⽳	穴	equivalent
+⽴	立	equivalent
+⽵	竹	equivalent
+⽶	米	equivalent
+⽷	糸	equivalent
+⽸	缶	equivalent
+⽹	网	equivalent
+⽺	羊	equivalent
+⽻	羽	equivalent
+⽼	老	equivalent
+⽽	而	equivalent
+⽾	耒	equivalent
+⽿	耳	equivalent
+⾀	聿	equivalent
+⾁	肉	equivalent
+⾂	臣	equivalent
+⾃	自	equivalent
+⾄	至	equivalent
+⾅	臼	equivalent
+⾆	舌	equivalent
+⾇	舛	equivalent
+⾈	舟	equivalent
+⾉	艮	equivalent
+⾊	色	equivalent
+⾋	艸	equivalent
+⾌	虍	equivalent
+⾍	虫	equivalent
+⾎	血	equivalent
+⾏	行	equivalent
+⾐	衣	equivalent
+⾑	襾	equivalent
+⾒	見	equivalent
+⾓	角	equivalent
+⾔	言	equivalent
+⾕	谷	equivalent
+⾖	豆	equivalent
+⾗	豕	equivalent
+⾘	豸	equivalent
+⾙	貝	equivalent
+⾚	赤	equivalent
+⾛	走	equivalent
+⾜	足	equivalent
+⾝	身	equivalent
+⾞	車	equivalent
+⾟	辛	equivalent
+⾠	辰	equivalent
+⾡	辵	equivalent
+⾢	邑	equivalent
+⾣	酉	equivalent
+⾤	釆	equivalent
+⾥	里	equivalent
+⾦	金	equivalent
+⾧	長	equivalent
+⾨	門	equivalent
+⾩	阜	equivalent
+⾪	隶	equivalent
+⾫	隹	equivalent
+⾬	雨	equivalent
+⾭	靑	equivalent
+⾮	非	equivalent
+⾯	面	equivalent
+⾰	革	equivalent
+⾱	韋	equivalent
+⾲	韭	equivalent
+⾳	音	equivalent
+⾴	頁	equivalent
+⾵	風	equivalent
+⾶	飛	equivalent
+⾷	食	equivalent
+⾸	首	equivalent
+⾹	香	equivalent
+⾺	馬	equivalent
+⾻	骨	equivalent
+⾼	高	equivalent
+⾽	髟	equivalent
+⾾	鬥	equivalent
+⾿	鬯	equivalent
+⿀	鬲	equivalent
+⿁	鬼	equivalent
+⿂	魚	equivalent
+⿃	鳥	equivalent
+⿄	鹵	equivalent
+⿅	鹿	equivalent
+⿆	麥	equivalent
+⿇	麻	equivalent
+⿈	黃	equivalent
+⿉	黍	equivalent
+⿊	黑	equivalent
+⿋	黹	equivalent
+⿌	黽	equivalent
+⿍	鼎	equivalent
+⿎	鼓	equivalent
+⿏	鼠	equivalent
+⿐	鼻	equivalent
+⿑	齊	equivalent
+⿒	齒	equivalent
+⿓	龍	equivalent
+⿔	龜	equivalent
+⿕	龠	equivalent
+㇆	𠃌	equivalent
+㇏	乀	equivalent
+㇐	一	equivalent
+㇑	丨	equivalent
+㇒	丿	equivalent
+㇓	丿	equivalent
+㇔	丶	equivalent
+㇕	𠃍	equivalent
+㇖	乛	equivalent
+㇗	𠃊	equivalent
+㇘	𠃎	equivalent
+㇙	𠄌	equivalent
+㇚	亅	equivalent
+㇛	𡿨	equivalent
+㇜	𠃋	equivalent
+㇝	乀	equivalent
+㇞	𠃑	equivalent
+㇟	乚	equivalent
+㇠	乙	equivalent
+㇡	𠄎	equivalent
+了	𠄐	spoofing
+二	𠄞	spoofing
+二	𠄟	spoofing
+二	𠄠	spoofing
+兌	兑	z
+兵	𠔊	spoofing
+十	𬂛	spoofing
+吉	𠮷	spoofing
+吳	吴	z
+吳	呉	z
+味	𠰌	spoofing
+啓	啟	spoofing
+垔	𡊹	spoofing
+壬	𡈼	spoofing
+壯	𡉟	z
+天	𫯛	spoofing
+季	𮱜	spoofing
+屮	䶹	spoofing
+嵒	喦	spoofing
+巽	𢁉	spoofing
+延	𢌛	spoofing
+彖	𧰲	spoofing
+志	𢖽	z
+恆	恒	z
+恒	恆	z
+戶	户	z
+戶	戸	z
+户	戶	z
+户	戸	z
+曶	㫚	z
+滂	𠗵	spoofing
+瀝	𠘟	spoofing
+田	𫭂	spoofing
+疉	𤴁	spoofing
+目	𡆤	spoofing
+眔	𥄳	spoofing
+硏	研	z
+突	𥤮	spoofing
+絕	絶	z
+胊	朐	spoofing
+臭	𦤀	spoofing
+致	𦤶	spoofing
+舀	𦥝	spoofing
+艹	卄	spoofing
+艹	卝	spoofing
+蔿	蒍	z
+那	𮷩	spoofing
+郎	郞	z
+鄕	郷	z
+鄕	鄉	z
+隆	𨺓	z
+隺	寉	z
+類	𩔖	spoofing
+馮	溤	spoofing
+黑	黒	z
+龝	䆋	spoofing
+𡈼	壬	spoofing
+𦔮	耴	spoofing
+𦝠	𣎆	spoofing

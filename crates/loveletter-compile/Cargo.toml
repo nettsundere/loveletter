@@ -1,0 +1,35 @@
+[package]
+name = "loveletter-compile"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "Compiles loveletter sources to OpenType with fontc"
+
+[dependencies]
+loveletter-font.workspace = true
+loveletter-format.workspace = true
+loveletter-process.workspace = true
+fontc.workspace = true
+norad.workspace = true
+read-fonts.workspace = true
+skrifa.workspace = true
+tempfile.workspace = true
+loveletter-render.workspace = true
+write-fonts.workspace = true
+harfrust.workspace = true
+kurbo.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+schemars.workspace = true
+tiny-skia.workspace = true
+flate2.workspace = true
+miniz_oxide.workspace = true
+brotli.workspace = true
+rayon.workspace = true
+
+[lints]
+workspace = true

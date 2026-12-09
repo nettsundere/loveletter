@@ -1,0 +1,16 @@
+/target
+# The real build folder behind the `target` link (`cargo xtask worktree`),
+# named so that Spotlight leaves it alone.
+/target.noindex/
+*.profraw
+*.profdata
+# The slices and merged lcov live in target/coverage/; tests/coverage/ (the
+# report: index.html, report.md, totals.json) is written by every coverage
+# run and committed.
+.DS_Store
+/tests/ui-e2e/artifacts/
+/target-linux
+/target-perf/
+
+# A snapshot that a failed test proposes; `cargo insta` accepts or rejects it.
+*.snap.new

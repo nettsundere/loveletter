@@ -1,0 +1,48 @@
+[package]
+name = "loveletter-ui-macos"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "Native macOS (AppKit) UI for loveletter"
+
+[[bin]]
+name = "loveletter-macos"
+path = "src/main.rs"
+
+# The app is AppKit's, so off macOS the crate holds nothing, and it uses
+# none of its dependencies there.
+[target.'cfg(target_os = "macos")'.dependencies]
+loveletter-font.workspace = true
+loveletter-format.workspace = true
+loveletter-render.workspace = true
+loveletter-compile.workspace = true
+loveletter-ui-ids.workspace = true
+loveletter-ui-text.workspace = true
+kurbo.workspace = true
+serde_json.workspace = true
+objc2.workspace = true
+objc2-foundation = { workspace = true, features = ["NSString", "NSObject", "NSThread", "NSGeometry", "NSNotification", "NSIndexPath", "NSArray", "NSBundle", "NSData", "NSDictionary", "NSURL", "NSTimer", "NSDate", "NSLocale", "NSUndoManager", "NSRange", "NSSet", "NSCalendar", "NSDateFormatter", "NSFormatter", "NSNumberFormatter", "NSValue"] }
+objc2-app-kit = { workspace = true, features = [
+  "NSApplication", "NSWindow", "NSView", "NSTextField", "NSControl", "NSCell",
+  "NSMenu", "NSMenuItem", "NSResponder", "NSRunningApplication", "NSAccessibility",
+  "NSAccessibilityProtocols", "NSAccessibilityConstants", "NSGraphics", "NSColor",
+  "NSScrollView", "NSClipView", "NSUserInterfaceItemIdentification",
+  "NSCollectionView", "NSCollectionViewLayout", "NSCollectionViewFlowLayout",
+  "NSViewController", "NSGraphicsContext", "NSFont", "objc2-core-graphics",
+  "NSBitmapImageRep", "NSImageRep", "NSButton", "NSButtonCell", "NSText",
+  "NSSavePanel", "NSOpenPanel", "NSImage", "block2", "NSAccessibilityElement", "NSEvent", "NSPopUpButton", "NSPasteboard", "NSStringDrawing", "NSBezierPath", "NSGraphics",
+  "NSAlert", "NSPopover", "NSApplicationScripting", "NSProgressIndicator",
+  "NSWorkspace", "NSStackView", "NSLayoutConstraint", "NSLayoutAnchor",
+  "NSUserInterfaceLayout", "NSTextView", "NSSplitView", "NSScreen",
+  "NSPrintOperation", "NSPrintInfo", "NSPrintPanel", "NSPrinter",
+  "NSParagraphStyle", "NSDatePicker", "NSDatePickerCell",
+] }
+objc2-core-graphics = { workspace = true, features = ["CGContext", "CGPath", "CGColor", "CGColorSpace", "CGGradient", "CGGeometry", "CGAffineTransform", "CGEvent", "CGEventTypes"] }
+block2 = "0.6"
+objc2-core-foundation = { workspace = true, features = ["CFCGTypes"] }
+
+[lints]
+workspace = true

@@ -1,0 +1,24 @@
+[package]
+name = "xtask"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+anyhow.workspace = true
+xshell.workspace = true
+clap.workspace = true
+serde = { workspace = true }
+serde_json = { workspace = true }
+# Checks each file that a setup step downloads against its SHA-256.
+sha2 = { workspace = true }
+tempfile = { workspace = true }
+# Writes the Windows app's WinUI bindings from the Windows App SDK's metadata.
+windows-bindgen = { workspace = true }
+
+[lints]
+workspace = true

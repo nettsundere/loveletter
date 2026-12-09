@@ -1,0 +1,37 @@
+[package]
+name = "loveletter-font"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "The font: model, operations, sessions, layout and templates for loveletter"
+
+[dependencies]
+kurbo.workspace = true
+i_overlay.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+schemars.workspace = true
+thiserror.workspace = true
+rayon.workspace = true
+# Packs a long history's older changes (see `history.rs`).
+brotli.workspace = true
+# Stamps what a stored outline was drawn from (see `OutlineDrawnFrom`).
+sha2.workspace = true
+# Reads a date on this machine's clock (see `date_bound.rs`).
+chrono.workspace = true
+
+[build-dependencies]
+# Stamps this crate's sources (see build.rs).
+sha2.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+winapi-util.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+
+[lints]
+workspace = true

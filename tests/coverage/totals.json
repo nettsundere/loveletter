@@ -1,0 +1,163 @@
+{
+  "scope": "merged",
+  "total": {
+    "lines_covered": 159665,
+    "lines_count": 180674,
+    "functions_covered": 19400,
+    "functions_count": 21463
+  },
+  "platforms": [
+    {
+      "platform": "linux",
+      "total": {
+        "lines_covered": 113616,
+        "lines_count": 128370,
+        "functions_covered": 14434,
+        "functions_count": 15903
+      },
+      "layers": [
+        {
+          "tag": "ui",
+          "title": "Blackbox UI tests",
+          "ran": true,
+          "alone": {
+            "lines_covered": 94282,
+            "lines_count": 128203,
+            "functions_covered": 12400,
+            "functions_count": 15868
+          },
+          "added_lines": 94282
+        },
+        {
+          "tag": "cli",
+          "title": "CLI blackbox tests",
+          "ran": true,
+          "alone": {
+            "lines_covered": 85414,
+            "lines_count": 126066,
+            "functions_covered": 10998,
+            "functions_count": 15559
+          },
+          "added_lines": 17998
+        },
+        {
+          "tag": "crate",
+          "title": "Crate integration and unit tests",
+          "ran": true,
+          "alone": {
+            "lines_covered": 39533,
+            "lines_count": 128351,
+            "functions_covered": 5499,
+            "functions_count": 15900
+          },
+          "added_lines": 1336
+        }
+      ]
+    },
+    {
+      "platform": "macos",
+      "total": {
+        "lines_covered": 118492,
+        "lines_count": 132802,
+        "functions_covered": 14391,
+        "functions_count": 15721
+      },
+      "layers": [
+        {
+          "tag": "ui",
+          "title": "Blackbox UI tests",
+          "ran": true,
+          "alone": {
+            "lines_covered": 100256,
+            "lines_count": 132618,
+            "functions_covered": 12479,
+            "functions_count": 15690
+          },
+          "added_lines": 100256
+        },
+        {
+          "tag": "cli",
+          "title": "CLI blackbox tests",
+          "ran": true,
+          "alone": {
+            "lines_covered": 85749,
+            "lines_count": 131658,
+            "functions_covered": 11055,
+            "functions_count": 15564
+          },
+          "added_lines": 16722
+        },
+        {
+          "tag": "crate",
+          "title": "Crate integration and unit tests",
+          "ran": true,
+          "alone": {
+            "lines_covered": 40114,
+            "lines_count": 132783,
+            "functions_covered": 5569,
+            "functions_count": 15718
+          },
+          "added_lines": 1514
+        }
+      ]
+    },
+    {
+      "platform": "windows",
+      "total": {
+        "lines_covered": 111737,
+        "lines_count": 126979,
+        "functions_covered": 14671,
+        "functions_count": 16207
+      },
+      "layers": [
+        {
+          "tag": "ui",
+          "title": "Blackbox UI tests",
+          "ran": true,
+          "alone": {
+            "lines_covered": 94431,
+            "lines_count": 126896,
+            "functions_covered": 12891,
+            "functions_count": 16190
+          },
+          "added_lines": 94431
+        },
+        {
+          "tag": "cli",
+          "title": "CLI blackbox tests",
+          "ran": true,
+          "alone": {
+            "lines_covered": 85022,
+            "lines_count": 125441,
+            "functions_covered": 10965,
+            "functions_count": 15954
+          },
+          "added_lines": 15969
+        },
+        {
+          "tag": "crate",
+          "title": "Crate integration and unit tests",
+          "ran": true,
+          "alone": {
+            "lines_covered": 39526,
+            "lines_count": 126979,
+            "functions_covered": 5496,
+            "functions_count": 16207
+          },
+          "added_lines": 1337
+        }
+      ]
+    }
+  ],
+  "stale": [],
+  "missing": [],
+  "blind": [],
+  "passed_again": [
+    {
+      "platform": "linux",
+      "scenario": "tab_walk_menu_sheets_2",
+      "step": "the run named no step"
+    }
+  ],
+  "compiler": "1.100.0"
+}

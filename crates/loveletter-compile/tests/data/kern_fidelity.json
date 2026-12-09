@@ -1,0 +1,9351 @@
+{
+  "fonts": [
+    {
+      "font": "/System/Library/Fonts/ADTNumeric.ttc",
+      "face": ".SF Numeric Regular",
+      "pairs": 71,
+      "fitted_on": 11,
+      "median_units": 15.0,
+      "median_of_stem": 0.08,
+      "within": 100.0,
+      "sign": 100.0,
+      "false_kerns": 11.11,
+      "omitted": 0.0,
+      "omitted_either_side": 0.0,
+      "floor": 0.0,
+      "voice": [
+        1.08,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "shares": [
+        0.54,
+        0.5,
+        0.45,
+        0.25
+      ],
+      "text": []
+    },
+    {
+      "font": "/System/Library/Fonts/AppleSDGothicNeo.ttc",
+      "face": "Apple SD Gothic Neo Regular",
+      "pairs": 303,
+      "fitted_on": 23,
+      "median_units": 13.0,
+      "median_of_stem": 0.16,
+      "within": 79.87,
+      "sign": 58.43,
+      "false_kerns": 4.91,
+      "omitted": 0.03,
+      "omitted_either_side": 0.06,
+      "floor": 26.73,
+      "voice": [
+        1.0,
+        0.87,
+        0.81,
+        1.0,
+        0.93
+      ],
+      "shares": [
+        0.5,
+        0.44,
+        0.36,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 127,
+          "error": [
+            [
+              0.643,
+              0.817
+            ],
+            [
+              1.089,
+              2.518
+            ],
+            [
+              2.636,
+              2.634
+            ]
+          ],
+          "kinds": [
+            [
+              0.668,
+              0.568
+            ],
+            [
+              0.189,
+              0.654
+            ],
+            [
+              0.169,
+              0.169
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.43,
+              0.597
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/AquaKana.ttc",
+      "face": ".Aqua Kana Regular",
+      "pairs": 134,
+      "fitted_on": 17,
+      "median_units": 10.0,
+      "median_of_stem": 0.13,
+      "within": 94.03,
+      "sign": 97.01,
+      "false_kerns": 9.44,
+      "omitted": 0.06,
+      "omitted_either_side": 0.22,
+      "floor": 19.87,
+      "voice": [
+        1.02,
+        1.17,
+        1.0,
+        1.0,
+        0.68
+      ],
+      "shares": [
+        0.51,
+        0.59,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 64,
+          "error": [
+            [
+              0.488,
+              0.297
+            ],
+            [
+              2.358,
+              1.449
+            ],
+            [
+              5.389,
+              2.722
+            ]
+          ],
+          "kinds": [
+            [
+              1.514,
+              0.785
+            ],
+            [
+              0.69,
+              0.406
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.541,
+              0.298
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Avenir Next Condensed.ttc",
+      "face": "Avenir Next Condensed Bold",
+      "pairs": 393,
+      "fitted_on": 51,
+      "median_units": 18.0,
+      "median_of_stem": 0.12,
+      "within": 71.76,
+      "sign": 43.86,
+      "false_kerns": 1.17,
+      "omitted": 0.15,
+      "omitted_either_side": 0.15,
+      "floor": 17.28,
+      "voice": [
+        0.56,
+        1.15,
+        1.0,
+        1.0,
+        1.22
+      ],
+      "shares": [
+        0.28,
+        0.57,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 226,
+          "error": [
+            [
+              0.91,
+              1.067
+            ],
+            [
+              2.633,
+              2.148
+            ],
+            [
+              2.826,
+              2.083
+            ]
+          ],
+          "kinds": [
+            [
+              0.58,
+              0.571
+            ],
+            [
+              0.664,
+              0.431
+            ],
+            [
+              0.292,
+              0.391
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.586,
+              0.373
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Avenir Next.ttc",
+      "face": "Avenir Next Bold",
+      "pairs": 404,
+      "fitted_on": 51,
+      "median_units": 23.0,
+      "median_of_stem": 0.14,
+      "within": 63.12,
+      "sign": 52.53,
+      "false_kerns": 6.44,
+      "omitted": 0.39,
+      "omitted_either_side": 0.71,
+      "floor": 27.64,
+      "voice": [
+        1.23,
+        1.43,
+        1.0,
+        1.0,
+        1.07
+      ],
+      "shares": [
+        0.62,
+        0.72,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 235,
+          "error": [
+            [
+              1.549,
+              1.695
+            ],
+            [
+              5.434,
+              4.061
+            ],
+            [
+              4.762,
+              3.02
+            ]
+          ],
+          "kinds": [
+            [
+              1.143,
+              0.856
+            ],
+            [
+              1.484,
+              0.942
+            ],
+            [
+              0.56,
+              0.673
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.728,
+              0.455
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Avenir.ttc",
+      "face": "Avenir Book",
+      "pairs": 87,
+      "fitted_on": 15,
+      "median_units": 18.0,
+      "median_of_stem": 0.25,
+      "within": 77.01,
+      "sign": 91.53,
+      "false_kerns": 4.12,
+      "omitted": 0.69,
+      "omitted_either_side": 0.69,
+      "floor": 35.71,
+      "voice": [
+        1.0,
+        1.54,
+        1.0,
+        1.0,
+        1.15
+      ],
+      "shares": [
+        0.5,
+        0.77,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 81,
+          "error": [
+            [
+              1.268,
+              0.96
+            ],
+            [
+              3.773,
+              1.915
+            ],
+            [
+              3.682,
+              1.38
+            ]
+          ],
+          "kinds": [
+            [
+              0.826,
+              0.322
+            ],
+            [
+              0.944,
+              0.352
+            ],
+            [
+              0.314,
+              0.366
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.823,
+              0.379
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Helvetica.ttc",
+      "face": "Helvetica Regular",
+      "pairs": 83,
+      "fitted_on": 11,
+      "median_units": 36.0,
+      "median_of_stem": 0.19,
+      "within": 83.13,
+      "sign": 91.8,
+      "false_kerns": 9.21,
+      "omitted": 0.24,
+      "omitted_either_side": 0.51,
+      "floor": 40.28,
+      "voice": [
+        1.0,
+        1.41,
+        1.0,
+        1.0,
+        1.09
+      ],
+      "shares": [
+        0.5,
+        0.71,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 73,
+          "error": [
+            [
+              0.514,
+              0.298
+            ],
+            [
+              2.896,
+              1.418
+            ],
+            [
+              4.159,
+              1.702
+            ]
+          ],
+          "kinds": [
+            [
+              0.999,
+              0.465
+            ],
+            [
+              0.875,
+              0.392
+            ],
+            [
+              0.011,
+              0.052
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.637,
+              0.23
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/HelveticaNeue.ttc",
+      "face": "Helvetica Neue Regular",
+      "pairs": 84,
+      "fitted_on": 14,
+      "median_units": 18.0,
+      "median_of_stem": 0.2,
+      "within": 70.24,
+      "sign": 90.48,
+      "false_kerns": 9.23,
+      "omitted": 0.3,
+      "omitted_either_side": 0.57,
+      "floor": 47.3,
+      "voice": [
+        1.0,
+        1.86,
+        1.0,
+        1.0,
+        1.36
+      ],
+      "shares": [
+        0.5,
+        0.93,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 78,
+          "error": [
+            [
+              1.195,
+              0.881
+            ],
+            [
+              3.883,
+              2.0
+            ],
+            [
+              4.402,
+              2.32
+            ]
+          ],
+          "kinds": [
+            [
+              1.028,
+              0.659
+            ],
+            [
+              1.02,
+              0.422
+            ],
+            [
+              0.306,
+              0.344
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.805,
+              0.308
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Keyboard.ttf",
+      "face": ".Keyboard Regular",
+      "pairs": 174,
+      "fitted_on": 14,
+      "median_units": 31.0,
+      "median_of_stem": 0.17,
+      "within": 82.76,
+      "sign": 75.9,
+      "false_kerns": 4.26,
+      "omitted": 0.15,
+      "omitted_either_side": 0.15,
+      "floor": 11.36,
+      "voice": [
+        0.68,
+        1.0,
+        0.91,
+        1.65,
+        1.0
+      ],
+      "shares": [
+        0.34,
+        0.5,
+        0.41,
+        0.41
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 69,
+          "error": [
+            [
+              0.606,
+              0.742
+            ],
+            [
+              0.484,
+              3.083
+            ],
+            [
+              3.658,
+              2.19
+            ]
+          ],
+          "kinds": [
+            [
+              1.217,
+              0.707
+            ],
+            [
+              0.021,
+              0.921
+            ],
+            [
+              0.34,
+              0.34
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.004,
+              0.037
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Kohinoor.ttc",
+      "face": "Kohinoor Devanagari Regular",
+      "pairs": 683,
+      "fitted_on": 68,
+      "median_units": 13.0,
+      "median_of_stem": 0.16,
+      "within": 77.01,
+      "sign": 14.38,
+      "false_kerns": 0.08,
+      "omitted": 0.08,
+      "omitted_either_side": 0.08,
+      "floor": 10.3,
+      "voice": [
+        0.91,
+        0.64,
+        0.65,
+        1.0,
+        0.47
+      ],
+      "shares": [
+        0.46,
+        0.32,
+        0.29,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 230,
+          "error": [
+            [
+              1.006,
+              0.912
+            ],
+            [
+              1.904,
+              1.542
+            ],
+            [
+              4.151,
+              3.423
+            ]
+          ],
+          "kinds": [
+            [
+              1.308,
+              0.908
+            ],
+            [
+              0.383,
+              0.289
+            ],
+            [
+              0.341,
+              0.343
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.322,
+              0.419
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/KohinoorBangla.ttc",
+      "face": "Kohinoor Bangla Regular",
+      "pairs": 683,
+      "fitted_on": 68,
+      "median_units": 14.0,
+      "median_of_stem": 0.18,
+      "within": 77.01,
+      "sign": 15.07,
+      "false_kerns": 0.08,
+      "omitted": 0.08,
+      "omitted_either_side": 0.08,
+      "floor": 10.3,
+      "voice": [
+        0.92,
+        0.64,
+        0.65,
+        1.0,
+        0.47
+      ],
+      "shares": [
+        0.46,
+        0.32,
+        0.29,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 230,
+          "error": [
+            [
+              1.006,
+              0.912
+            ],
+            [
+              1.904,
+              1.542
+            ],
+            [
+              4.151,
+              3.423
+            ]
+          ],
+          "kinds": [
+            [
+              1.308,
+              0.908
+            ],
+            [
+              0.383,
+              0.289
+            ],
+            [
+              0.341,
+              0.343
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.322,
+              0.419
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/KohinoorTelugu.ttc",
+      "face": "Kohinoor Telugu Regular",
+      "pairs": 386,
+      "fitted_on": 44,
+      "median_units": 9.0,
+      "median_of_stem": 0.11,
+      "within": 80.83,
+      "sign": 26.15,
+      "false_kerns": 1.35,
+      "omitted": 0.0,
+      "omitted_either_side": 0.0,
+      "floor": 12.0,
+      "voice": [
+        0.93,
+        0.57,
+        0.66,
+        1.0,
+        1.0
+      ],
+      "shares": [
+        0.47,
+        0.28,
+        0.3,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 161,
+          "error": [
+            [
+              0.689,
+              1.17
+            ],
+            [
+              1.52,
+              1.743
+            ],
+            [
+              3.768,
+              3.464
+            ]
+          ],
+          "kinds": [
+            [
+              1.259,
+              0.859
+            ],
+            [
+              0.376,
+              0.282
+            ],
+            [
+              0.358,
+              0.36
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.625
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/MarkerFelt.ttc",
+      "face": "Marker Felt Thin",
+      "pairs": 2516,
+      "fitted_on": 281,
+      "median_units": 38.0,
+      "median_of_stem": 0.29,
+      "within": 21.7,
+      "sign": 27.75,
+      "false_kerns": 20.98,
+      "omitted": 1.01,
+      "omitted_either_side": 1.11,
+      "floor": 11.37,
+      "voice": [
+        1.6,
+        1.58,
+        0.0,
+        1.0,
+        1.31
+      ],
+      "shares": [
+        0.8,
+        0.79,
+        0.0,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 1159,
+          "error": [
+            [
+              42.269,
+              42.01
+            ],
+            [
+              39.286,
+              37.724
+            ],
+            [
+              17.971,
+              16.153
+            ]
+          ],
+          "kinds": [
+            [
+              4.895,
+              4.634
+            ],
+            [
+              3.537,
+              3.068
+            ],
+            [
+              21.783,
+              21.545
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              2.96,
+              2.715
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/MuktaMahee.ttc",
+      "face": "Mukta Mahee Regular",
+      "pairs": 777,
+      "fitted_on": 95,
+      "median_units": 20.0,
+      "median_of_stem": 0.22,
+      "within": 74.77,
+      "sign": 43.79,
+      "false_kerns": 1.34,
+      "omitted": 0.16,
+      "omitted_either_side": 0.16,
+      "floor": 12.61,
+      "voice": [
+        1.07,
+        0.99,
+        1.23,
+        1.87,
+        0.75
+      ],
+      "shares": [
+        0.54,
+        0.5,
+        0.55,
+        0.47
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 381,
+          "error": [
+            [
+              3.188,
+              2.793
+            ],
+            [
+              4.359,
+              2.956
+            ],
+            [
+              5.356,
+              3.176
+            ]
+          ],
+          "kinds": [
+            [
+              1.38,
+              0.724
+            ],
+            [
+              0.676,
+              0.312
+            ],
+            [
+              1.247,
+              1.238
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.998,
+              0.7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/NewYork.ttf",
+      "face": ".New York Regular",
+      "pairs": 4829,
+      "fitted_on": 546,
+      "median_units": 40.0,
+      "median_of_stem": 0.21,
+      "within": 71.01,
+      "sign": 63.23,
+      "false_kerns": 9.3,
+      "omitted": 2.6,
+      "omitted_either_side": 2.97,
+      "floor": 16.6,
+      "voice": [
+        1.51,
+        1.04,
+        1.27,
+        2.27,
+        1.08
+      ],
+      "shares": [
+        0.76,
+        0.52,
+        0.57,
+        0.57
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 477,
+          "error": [
+            [
+              3.88,
+              3.281
+            ],
+            [
+              7.244,
+              4.49
+            ],
+            [
+              13.067,
+              8.827
+            ]
+          ],
+          "kinds": [
+            [
+              3.642,
+              2.651
+            ],
+            [
+              1.66,
+              0.856
+            ],
+            [
+              1.501,
+              1.325
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.261,
+              0.701
+            ]
+          ]
+        },
+        {
+          "script": "cyrillic",
+          "kerned_gaps": 365,
+          "error": [
+            [
+              3.359,
+              2.178
+            ],
+            [
+              5.858,
+              3.163
+            ],
+            [
+              12.619,
+              8.884
+            ]
+          ],
+          "kinds": [
+            [
+              3.634,
+              2.738
+            ],
+            [
+              1.158,
+              0.502
+            ],
+            [
+              1.389,
+              0.892
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.098,
+              0.609
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/NewYorkItalic.ttf",
+      "face": ".New York Regular Italic",
+      "pairs": 4167,
+      "fitted_on": 485,
+      "median_units": 30.0,
+      "median_of_stem": 0.16,
+      "within": 73.75,
+      "sign": 59.86,
+      "false_kerns": 5.15,
+      "omitted": 1.34,
+      "omitted_either_side": 1.34,
+      "floor": 6.97,
+      "voice": [
+        0.96,
+        0.93,
+        1.16,
+        2.03,
+        1.17
+      ],
+      "shares": [
+        0.48,
+        0.47,
+        0.52,
+        0.51
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 403,
+          "error": [
+            [
+              2.574,
+              2.378
+            ],
+            [
+              5.611,
+              3.121
+            ],
+            [
+              7.793,
+              3.949
+            ]
+          ],
+          "kinds": [
+            [
+              2.062,
+              1.112
+            ],
+            [
+              1.33,
+              0.515
+            ],
+            [
+              0.958,
+              0.96
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.976,
+              0.563
+            ]
+          ]
+        },
+        {
+          "script": "cyrillic",
+          "kerned_gaps": 317,
+          "error": [
+            [
+              2.398,
+              2.749
+            ],
+            [
+              4.801,
+              3.823
+            ],
+            [
+              7.566,
+              4.353
+            ]
+          ],
+          "kinds": [
+            [
+              2.055,
+              1.255
+            ],
+            [
+              1.036,
+              0.589
+            ],
+            [
+              1.006,
+              1.297
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.825,
+              0.501
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Noteworthy.ttc",
+      "face": "Noteworthy Light",
+      "pairs": 623,
+      "fitted_on": 70,
+      "median_units": 13.0,
+      "median_of_stem": 0.24,
+      "within": 77.85,
+      "sign": 76.16,
+      "false_kerns": 30.02,
+      "omitted": 0.14,
+      "omitted_either_side": 0.72,
+      "floor": 6.69,
+      "voice": [
+        1.7,
+        1.8,
+        2.02,
+        1.0,
+        1.44
+      ],
+      "shares": [
+        0.85,
+        0.9,
+        0.91,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 412,
+          "error": [
+            [
+              15.424,
+              12.895
+            ],
+            [
+              14.749,
+              12.824
+            ],
+            [
+              19.112,
+              13.492
+            ]
+          ],
+          "kinds": [
+            [
+              5.812,
+              4.022
+            ],
+            [
+              1.64,
+              1.596
+            ],
+            [
+              8.078,
+              6.53
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.899,
+              0.922
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Optima.ttc",
+      "face": "Optima Regular",
+      "pairs": 161,
+      "fitted_on": 18,
+      "median_units": 24.0,
+      "median_of_stem": 0.34,
+      "within": 62.73,
+      "sign": 54.13,
+      "false_kerns": 2.15,
+      "omitted": 0.48,
+      "omitted_either_side": 0.48,
+      "floor": 37.3,
+      "voice": [
+        0.81,
+        1.21,
+        1.0,
+        1.0,
+        1.06
+      ],
+      "shares": [
+        0.41,
+        0.61,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 154,
+          "error": [
+            [
+              2.036,
+              1.654
+            ],
+            [
+              6.601,
+              4.715
+            ],
+            [
+              6.183,
+              2.835
+            ]
+          ],
+          "kinds": [
+            [
+              1.56,
+              0.789
+            ],
+            [
+              1.888,
+              1.317
+            ],
+            [
+              0.588,
+              0.588
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.904,
+              0.374
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Palatino.ttc",
+      "face": "Palatino Regular",
+      "pairs": 89,
+      "fitted_on": 15,
+      "median_units": 36.0,
+      "median_of_stem": 0.21,
+      "within": 74.16,
+      "sign": 79.75,
+      "false_kerns": 8.52,
+      "omitted": 0.16,
+      "omitted_either_side": 0.32,
+      "floor": 40.66,
+      "voice": [
+        1.0,
+        1.46,
+        1.0,
+        1.0,
+        0.96
+      ],
+      "shares": [
+        0.5,
+        0.73,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 82,
+          "error": [
+            [
+              1.153,
+              0.688
+            ],
+            [
+              4.461,
+              1.834
+            ],
+            [
+              4.846,
+              2.161
+            ]
+          ],
+          "kinds": [
+            [
+              1.311,
+              0.428
+            ],
+            [
+              1.239,
+              0.417
+            ],
+            [
+              0.284,
+              0.284
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.652,
+              0.432
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/SFArmenianRounded.ttf",
+      "face": ".SF Armenian Rounded Regular",
+      "pairs": 52,
+      "fitted_on": 4,
+      "median_units": 110.0,
+      "median_of_stem": 0.71,
+      "within": 7.69,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "omitted": 0.0,
+      "omitted_either_side": 0.0,
+      "floor": 0.0,
+      "voice": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "shares": [
+        0.5,
+        0.5,
+        0.45,
+        0.25
+      ],
+      "text": []
+    },
+    {
+      "font": "/System/Library/Fonts/SFCamera.ttf",
+      "face": ".SF Camera Regular",
+      "pairs": 856,
+      "fitted_on": 96,
+      "median_units": 30.0,
+      "median_of_stem": 0.18,
+      "within": 82.71,
+      "sign": 41.3,
+      "false_kerns": 0.16,
+      "omitted": 0.0,
+      "omitted_either_side": 0.0,
+      "floor": 25.73,
+      "voice": [
+        0.71,
+        0.73,
+        0.73,
+        1.09,
+        0.8
+      ],
+      "shares": [
+        0.36,
+        0.37,
+        0.33,
+        0.27
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 320,
+          "error": [
+            [
+              1.49,
+              1.173
+            ],
+            [
+              3.068,
+              1.774
+            ],
+            [
+              3.768,
+              2.904
+            ]
+          ],
+          "kinds": [
+            [
+              0.858,
+              0.728
+            ],
+            [
+              0.718,
+              0.36
+            ],
+            [
+              0.443,
+              0.443
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.757,
+              0.419
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/SFCompact.ttf",
+      "face": ".SF Compact Black",
+      "pairs": 3251,
+      "fitted_on": 358,
+      "median_units": 20.0,
+      "median_of_stem": 0.05,
+      "within": 89.48,
+      "sign": 76.73,
+      "false_kerns": 1.67,
+      "omitted": 0.38,
+      "omitted_either_side": 0.75,
+      "floor": 18.7,
+      "voice": [
+        0.66,
+        0.79,
+        0.78,
+        1.91,
+        1.15
+      ],
+      "shares": [
+        0.33,
+        0.4,
+        0.35,
+        0.48
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 362,
+          "error": [
+            [
+              2.727,
+              2.299
+            ],
+            [
+              4.168,
+              2.733
+            ],
+            [
+              3.683,
+              2.472
+            ]
+          ],
+          "kinds": [
+            [
+              0.828,
+              0.642
+            ],
+            [
+              0.781,
+              0.422
+            ],
+            [
+              1.163,
+              1.149
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.754,
+              0.289
+            ]
+          ]
+        },
+        {
+          "script": "cyrillic",
+          "kerned_gaps": 327,
+          "error": [
+            [
+              2.474,
+              1.704
+            ],
+            [
+              3.095,
+              1.798
+            ],
+            [
+              3.505,
+              3.046
+            ]
+          ],
+          "kinds": [
+            [
+              0.84,
+              0.822
+            ],
+            [
+              0.49,
+              0.214
+            ],
+            [
+              1.196,
+              0.856
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.499,
+              0.291
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/SFCompactItalic.ttf",
+      "face": ".SF Compact Black Italic",
+      "pairs": 3740,
+      "fitted_on": 423,
+      "median_units": 20.0,
+      "median_of_stem": 0.05,
+      "within": 89.73,
+      "sign": 73.36,
+      "false_kerns": 1.41,
+      "omitted": 0.41,
+      "omitted_either_side": 0.68,
+      "floor": 13.0,
+      "voice": [
+        0.94,
+        0.71,
+        0.89,
+        1.74,
+        0.93
+      ],
+      "shares": [
+        0.47,
+        0.36,
+        0.4,
+        0.44
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 434,
+          "error": [
+            [
+              1.303,
+              1.058
+            ],
+            [
+              2.426,
+              1.521
+            ],
+            [
+              4.257,
+              3.2
+            ]
+          ],
+          "kinds": [
+            [
+              1.144,
+              0.891
+            ],
+            [
+              0.481,
+              0.242
+            ],
+            [
+              0.492,
+              0.492
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.545,
+              0.302
+            ]
+          ]
+        },
+        {
+          "script": "cyrillic",
+          "kerned_gaps": 438,
+          "error": [
+            [
+              2.122,
+              1.379
+            ],
+            [
+              2.8,
+              1.601
+            ],
+            [
+              3.34,
+              2.783
+            ]
+          ],
+          "kinds": [
+            [
+              0.846,
+              0.739
+            ],
+            [
+              0.423,
+              0.174
+            ],
+            [
+              1.008,
+              0.676
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.476,
+              0.332
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/SFCompactRounded.ttf",
+      "face": ".SF Compact Rounded Regular",
+      "pairs": 3177,
+      "fitted_on": 364,
+      "median_units": 30.0,
+      "median_of_stem": 0.19,
+      "within": 81.55,
+      "sign": 69.97,
+      "false_kerns": 3.43,
+      "omitted": 0.61,
+      "omitted_either_side": 1.31,
+      "floor": 19.78,
+      "voice": [
+        0.71,
+        0.82,
+        0.7,
+        2.9,
+        1.02
+      ],
+      "shares": [
+        0.36,
+        0.41,
+        0.32,
+        0.73
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 333,
+          "error": [
+            [
+              2.161,
+              1.66
+            ],
+            [
+              3.971,
+              2.163
+            ],
+            [
+              3.953,
+              2.964
+            ]
+          ],
+          "kinds": [
+            [
+              0.899,
+              0.792
+            ],
+            [
+              0.835,
+              0.365
+            ],
+            [
+              0.71,
+              0.71
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.918,
+              0.396
+            ]
+          ]
+        },
+        {
+          "script": "cyrillic",
+          "kerned_gaps": 349,
+          "error": [
+            [
+              1.849,
+              2.624
+            ],
+            [
+              3.842,
+              2.874
+            ],
+            [
+              4.27,
+              3.294
+            ]
+          ],
+          "kinds": [
+            [
+              1.038,
+              0.894
+            ],
+            [
+              0.861,
+              0.262
+            ],
+            [
+              0.822,
+              1.245
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.6,
+              0.529
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/SFNS.ttf",
+      "face": ".SF NS Regular",
+      "pairs": 2905,
+      "fitted_on": 326,
+      "median_units": 30.0,
+      "median_of_stem": 0.17,
+      "within": 80.86,
+      "sign": 85.93,
+      "false_kerns": 4.07,
+      "omitted": 0.71,
+      "omitted_either_side": 1.24,
+      "floor": 11.74,
+      "voice": [
+        0.9,
+        0.97,
+        0.83,
+        2.2,
+        0.85
+      ],
+      "shares": [
+        0.45,
+        0.49,
+        0.37,
+        0.55
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 237,
+          "error": [
+            [
+              2.873,
+              2.449
+            ],
+            [
+              5.752,
+              3.326
+            ],
+            [
+              6.612,
+              2.555
+            ]
+          ],
+          "kinds": [
+            [
+              1.787,
+              0.594
+            ],
+            [
+              1.36,
+              0.641
+            ],
+            [
+              1.126,
+              1.124
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.806,
+              0.418
+            ]
+          ]
+        },
+        {
+          "script": "cyrillic",
+          "kerned_gaps": 311,
+          "error": [
+            [
+              3.526,
+              2.725
+            ],
+            [
+              5.523,
+              2.814
+            ],
+            [
+              9.397,
+              4.036
+            ]
+          ],
+          "kinds": [
+            [
+              2.74,
+              1.107
+            ],
+            [
+              1.035,
+              0.253
+            ],
+            [
+              1.584,
+              1.313
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.789,
+              0.518
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/SFNSItalic.ttf",
+      "face": ".SF NS Regular Italic",
+      "pairs": 2007,
+      "fitted_on": 233,
+      "median_units": 30.0,
+      "median_of_stem": 0.17,
+      "within": 77.48,
+      "sign": 80.36,
+      "false_kerns": 6.29,
+      "omitted": 0.92,
+      "omitted_either_side": 2.05,
+      "floor": 22.23,
+      "voice": [
+        0.99,
+        0.98,
+        1.01,
+        2.04,
+        0.9
+      ],
+      "shares": [
+        0.5,
+        0.49,
+        0.45,
+        0.51
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 312,
+          "error": [
+            [
+              2.735,
+              2.427
+            ],
+            [
+              5.063,
+              2.692
+            ],
+            [
+              8.039,
+              2.909
+            ]
+          ],
+          "kinds": [
+            [
+              2.256,
+              0.821
+            ],
+            [
+              1.086,
+              0.332
+            ],
+            [
+              1.011,
+              0.991
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.925,
+              0.532
+            ]
+          ]
+        },
+        {
+          "script": "cyrillic",
+          "kerned_gaps": 204,
+          "error": [
+            [
+              2.401,
+              2.741
+            ],
+            [
+              4.399,
+              2.893
+            ],
+            [
+              7.898,
+              4.29
+            ]
+          ],
+          "kinds": [
+            [
+              2.241,
+              1.193
+            ],
+            [
+              0.941,
+              0.333
+            ],
+            [
+              0.929,
+              1.321
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.789,
+              0.461
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/SFNSRounded.ttf",
+      "face": ".SF NS Rounded Regular",
+      "pairs": 2835,
+      "fitted_on": 322,
+      "median_units": 30.0,
+      "median_of_stem": 0.17,
+      "within": 80.81,
+      "sign": 84.61,
+      "false_kerns": 3.9,
+      "omitted": 0.87,
+      "omitted_either_side": 1.47,
+      "floor": 23.48,
+      "voice": [
+        0.9,
+        0.97,
+        0.84,
+        2.18,
+        0.86
+      ],
+      "shares": [
+        0.45,
+        0.49,
+        0.38,
+        0.55
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 213,
+          "error": [
+            [
+              2.383,
+              1.911
+            ],
+            [
+              5.468,
+              3.099
+            ],
+            [
+              6.198,
+              2.151
+            ]
+          ],
+          "kinds": [
+            [
+              1.648,
+              0.448
+            ],
+            [
+              1.355,
+              0.643
+            ],
+            [
+              0.876,
+              0.843
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.804,
+              0.453
+            ]
+          ]
+        },
+        {
+          "script": "cyrillic",
+          "kerned_gaps": 311,
+          "error": [
+            [
+              3.526,
+              2.739
+            ],
+            [
+              5.523,
+              2.973
+            ],
+            [
+              9.264,
+              3.557
+            ]
+          ],
+          "kinds": [
+            [
+              2.696,
+              0.947
+            ],
+            [
+              1.035,
+              0.297
+            ],
+            [
+              1.584,
+              1.338
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.789,
+              0.508
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/AmericanTypewriter.ttc",
+      "face": "American Typewriter Regular",
+      "pairs": 216,
+      "fitted_on": 25,
+      "median_units": 20.0,
+      "median_of_stem": 0.25,
+      "within": 67.59,
+      "sign": 52.87,
+      "false_kerns": 4.56,
+      "omitted": 0.34,
+      "omitted_either_side": 0.56,
+      "floor": 50.51,
+      "voice": [
+        1.17,
+        1.14,
+        1.0,
+        1.0,
+        0.96
+      ],
+      "shares": [
+        0.59,
+        0.57,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 171,
+          "error": [
+            [
+              2.056,
+              1.617
+            ],
+            [
+              3.91,
+              2.409
+            ],
+            [
+              5.151,
+              3.519
+            ]
+          ],
+          "kinds": [
+            [
+              1.441,
+              1.002
+            ],
+            [
+              0.848,
+              0.422
+            ],
+            [
+              0.822,
+              0.815
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.595,
+              0.275
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Arial Black.ttf",
+      "face": "Arial Black Regular",
+      "pairs": 247,
+      "fitted_on": 37,
+      "median_units": 35.0,
+      "median_of_stem": 0.08,
+      "within": 71.66,
+      "sign": 76.58,
+      "false_kerns": 5.64,
+      "omitted": 0.27,
+      "omitted_either_side": 0.49,
+      "floor": 41.73,
+      "voice": [
+        1.12,
+        1.1,
+        0.74,
+        1.0,
+        1.77
+      ],
+      "shares": [
+        0.56,
+        0.55,
+        0.33,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 218,
+          "error": [
+            [
+              3.774,
+              3.196
+            ],
+            [
+              6.548,
+              4.645
+            ],
+            [
+              5.857,
+              3.26
+            ]
+          ],
+          "kinds": [
+            [
+              1.411,
+              0.803
+            ],
+            [
+              1.331,
+              0.831
+            ],
+            [
+              1.672,
+              1.585
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.979,
+              0.481
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Arial Bold Italic.ttf",
+      "face": "Arial Bold Italic",
+      "pairs": 475,
+      "fitted_on": 48,
+      "median_units": 27.0,
+      "median_of_stem": 0.09,
+      "within": 82.74,
+      "sign": 77.16,
+      "false_kerns": 5.64,
+      "omitted": 0.64,
+      "omitted_either_side": 0.81,
+      "floor": 50.0,
+      "voice": [
+        1.2,
+        0.73,
+        2.85,
+        1.0,
+        1.03
+      ],
+      "shares": [
+        0.6,
+        0.37,
+        1.28,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 70,
+          "error": [
+            [
+              0.36,
+              0.346
+            ],
+            [
+              1.396,
+              1.108
+            ],
+            [
+              4.05,
+              1.897
+            ]
+          ],
+          "kinds": [
+            [
+              1.051,
+              0.572
+            ],
+            [
+              0.381,
+              0.271
+            ],
+            [
+              0.012,
+              0.072
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.491,
+              0.202
+            ]
+          ]
+        },
+        {
+          "script": "cyrillic",
+          "kerned_gaps": 260,
+          "error": [
+            [
+              3.595,
+              3.586
+            ],
+            [
+              3.921,
+              4.033
+            ],
+            [
+              5.763,
+              4.308
+            ]
+          ],
+          "kinds": [
+            [
+              1.825,
+              1.341
+            ],
+            [
+              0.474,
+              0.546
+            ],
+            [
+              1.952,
+              1.957
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.176,
+              0.131
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+      "face": "Arial Bold",
+      "pairs": 528,
+      "fitted_on": 50,
+      "median_units": 27.0,
+      "median_of_stem": 0.09,
+      "within": 85.98,
+      "sign": 88.95,
+      "false_kerns": 6.64,
+      "omitted": 0.75,
+      "omitted_either_side": 0.91,
+      "floor": 47.32,
+      "voice": [
+        1.17,
+        1.08,
+        2.75,
+        1.0,
+        1.18
+      ],
+      "shares": [
+        0.59,
+        0.54,
+        1.24,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 72,
+          "error": [
+            [
+              0.49,
+              0.409
+            ],
+            [
+              2.375,
+              1.053
+            ],
+            [
+              4.412,
+              1.584
+            ]
+          ],
+          "kinds": [
+            [
+              1.099,
+              0.439
+            ],
+            [
+              0.694,
+              0.223
+            ],
+            [
+              0.0,
+              0.072
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.633,
+              0.28
+            ]
+          ]
+        },
+        {
+          "script": "cyrillic",
+          "kerned_gaps": 304,
+          "error": [
+            [
+              4.537,
+              4.236
+            ],
+            [
+              5.004,
+              4.188
+            ],
+            [
+              6.121,
+              3.956
+            ]
+          ],
+          "kinds": [
+            [
+              1.868,
+              1.261
+            ],
+            [
+              0.559,
+              0.397
+            ],
+            [
+              2.388,
+              2.364
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.405,
+              0.105
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Arial Italic.ttf",
+      "face": "Arial Italic",
+      "pairs": 478,
+      "fitted_on": 49,
+      "median_units": 38.0,
+      "median_of_stem": 0.2,
+      "within": 69.67,
+      "sign": 77.78,
+      "false_kerns": 7.51,
+      "omitted": 0.68,
+      "omitted_either_side": 0.97,
+      "floor": 46.67,
+      "voice": [
+        1.25,
+        1.09,
+        2.56,
+        1.0,
+        1.09
+      ],
+      "shares": [
+        0.63,
+        0.55,
+        1.15,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 70,
+          "error": [
+            [
+              0.452,
+              0.482
+            ],
+            [
+              2.292,
+              1.199
+            ],
+            [
+              3.941,
+              2.574
+            ]
+          ],
+          "kinds": [
+            [
+              0.983,
+              0.808
+            ],
+            [
+              0.671,
+              0.246
+            ],
+            [
+              0.0,
+              0.131
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.573,
+              0.233
+            ]
+          ]
+        },
+        {
+          "script": "cyrillic",
+          "kerned_gaps": 276,
+          "error": [
+            [
+              3.728,
+              3.571
+            ],
+            [
+              3.992,
+              3.892
+            ],
+            [
+              7.179,
+              4.306
+            ]
+          ],
+          "kinds": [
+            [
+              2.258,
+              1.375
+            ],
+            [
+              0.402,
+              0.433
+            ],
+            [
+              2.056,
+              2.009
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.25,
+              0.106
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Arial Narrow Bold Italic.ttf",
+      "face": "Arial Narrow Bold Italic",
+      "pairs": 82,
+      "fitted_on": 11,
+      "median_units": 42.0,
+      "median_of_stem": 0.17,
+      "within": 78.05,
+      "sign": 83.33,
+      "false_kerns": 5.91,
+      "omitted": 0.29,
+      "omitted_either_side": 0.46,
+      "floor": 45.45,
+      "voice": [
+        1.0,
+        1.91,
+        1.0,
+        1.0,
+        1.24
+      ],
+      "shares": [
+        0.5,
+        0.96,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 72,
+          "error": [
+            [
+              0.49,
+              0.355
+            ],
+            [
+              2.375,
+              1.302
+            ],
+            [
+              4.412,
+              2.433
+            ]
+          ],
+          "kinds": [
+            [
+              1.099,
+              0.682
+            ],
+            [
+              0.694,
+              0.342
+            ],
+            [
+              0.0,
+              0.049
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.633,
+              0.29
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Arial Narrow Bold.ttf",
+      "face": "Arial Narrow Bold",
+      "pairs": 82,
+      "fitted_on": 11,
+      "median_units": 29.0,
+      "median_of_stem": 0.12,
+      "within": 76.83,
+      "sign": 94.23,
+      "false_kerns": 4.64,
+      "omitted": 0.24,
+      "omitted_either_side": 0.41,
+      "floor": 36.51,
+      "voice": [
+        1.0,
+        1.47,
+        1.0,
+        1.0,
+        0.98
+      ],
+      "shares": [
+        0.5,
+        0.74,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 72,
+          "error": [
+            [
+              0.396,
+              0.333
+            ],
+            [
+              1.917,
+              0.794
+            ],
+            [
+              3.583,
+              1.321
+            ]
+          ],
+          "kinds": [
+            [
+              0.89,
+              0.365
+            ],
+            [
+              0.56,
+              0.158
+            ],
+            [
+              0.0,
+              0.062
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.516,
+              0.231
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Arial Narrow Italic.ttf",
+      "face": "Arial Narrow Italic",
+      "pairs": 83,
+      "fitted_on": 11,
+      "median_units": 37.0,
+      "median_of_stem": 0.24,
+      "within": 83.13,
+      "sign": 90.16,
+      "false_kerns": 6.46,
+      "omitted": 0.29,
+      "omitted_either_side": 0.43,
+      "floor": 34.72,
+      "voice": [
+        1.0,
+        1.55,
+        1.0,
+        1.0,
+        1.22
+      ],
+      "shares": [
+        0.5,
+        0.78,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 73,
+          "error": [
+            [
+              0.518,
+              0.468
+            ],
+            [
+              2.908,
+              1.737
+            ],
+            [
+              4.189,
+              2.688
+            ]
+          ],
+          "kinds": [
+            [
+              1.009,
+              0.769
+            ],
+            [
+              0.878,
+              0.463
+            ],
+            [
+              0.012,
+              0.12
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.64,
+              0.279
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Arial Narrow.ttf",
+      "face": "Arial Narrow Regular",
+      "pairs": 83,
+      "fitted_on": 11,
+      "median_units": 26.0,
+      "median_of_stem": 0.17,
+      "within": 87.95,
+      "sign": 97.92,
+      "false_kerns": 5.38,
+      "omitted": 0.26,
+      "omitted_either_side": 0.43,
+      "floor": 37.93,
+      "voice": [
+        1.0,
+        1.11,
+        1.0,
+        1.0,
+        0.96
+      ],
+      "shares": [
+        0.5,
+        0.56,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 73,
+          "error": [
+            [
+              0.42,
+              0.306
+            ],
+            [
+              2.358,
+              1.164
+            ],
+            [
+              3.39,
+              1.547
+            ]
+          ],
+          "kinds": [
+            [
+              0.813,
+              0.437
+            ],
+            [
+              0.712,
+              0.297
+            ],
+            [
+              0.009,
+              0.05
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.521,
+              0.222
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Arial Rounded Bold.ttf",
+      "face": "Arial Rounded MT Bold Regular",
+      "pairs": 299,
+      "fitted_on": 41,
+      "median_units": 43.0,
+      "median_of_stem": 0.15,
+      "within": 72.58,
+      "sign": 58.59,
+      "false_kerns": 2.48,
+      "omitted": 0.5,
+      "omitted_either_side": 0.5,
+      "floor": 33.11,
+      "voice": [
+        0.89,
+        0.93,
+        1.51,
+        1.0,
+        1.16
+      ],
+      "shares": [
+        0.45,
+        0.47,
+        0.68,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 257,
+          "error": [
+            [
+              4.422,
+              3.917
+            ],
+            [
+              6.202,
+              4.42
+            ],
+            [
+              6.146,
+              3.409
+            ]
+          ],
+          "kinds": [
+            [
+              1.471,
+              0.836
+            ],
+            [
+              0.965,
+              0.487
+            ],
+            [
+              1.673,
+              1.662
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.48,
+              0.93
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Arial.ttf",
+      "face": "Arial Regular",
+      "pairs": 529,
+      "fitted_on": 48,
+      "median_units": 27.0,
+      "median_of_stem": 0.14,
+      "within": 78.64,
+      "sign": 89.03,
+      "false_kerns": 8.45,
+      "omitted": 0.89,
+      "omitted_either_side": 1.05,
+      "floor": 49.81,
+      "voice": [
+        1.4,
+        1.23,
+        2.08,
+        1.0,
+        1.13
+      ],
+      "shares": [
+        0.7,
+        0.62,
+        0.94,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 73,
+          "error": [
+            [
+              0.518,
+              0.383
+            ],
+            [
+              2.908,
+              1.488
+            ],
+            [
+              4.189,
+              1.656
+            ]
+          ],
+          "kinds": [
+            [
+              1.009,
+              0.458
+            ],
+            [
+              0.878,
+              0.385
+            ],
+            [
+              0.012,
+              0.063
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.64,
+              0.27
+            ]
+          ]
+        },
+        {
+          "script": "cyrillic",
+          "kerned_gaps": 296,
+          "error": [
+            [
+              5.043,
+              4.507
+            ],
+            [
+              5.958,
+              4.306
+            ],
+            [
+              7.921,
+              5.522
+            ]
+          ],
+          "kinds": [
+            [
+              2.447,
+              1.689
+            ],
+            [
+              0.744,
+              0.318
+            ],
+            [
+              2.615,
+              2.444
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.502,
+              0.327
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Athelas.ttc",
+      "face": "Athelas Regular",
+      "pairs": 915,
+      "fitted_on": 108,
+      "median_units": 20.0,
+      "median_of_stem": 0.24,
+      "within": 71.15,
+      "sign": 55.11,
+      "false_kerns": 5.13,
+      "omitted": 0.76,
+      "omitted_either_side": 1.06,
+      "floor": 24.57,
+      "voice": [
+        1.48,
+        1.77,
+        1.85,
+        1.0,
+        1.16
+      ],
+      "shares": [
+        0.74,
+        0.89,
+        0.83,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 377,
+          "error": [
+            [
+              4.268,
+              4.094
+            ],
+            [
+              8.392,
+              6.171
+            ],
+            [
+              9.244,
+              6.096
+            ]
+          ],
+          "kinds": [
+            [
+              2.573,
+              1.755
+            ],
+            [
+              1.897,
+              1.191
+            ],
+            [
+              1.69,
+              1.727
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.141,
+              0.781
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Bangla MN.ttc",
+      "face": "Bangla MN Regular",
+      "pairs": 153,
+      "fitted_on": 23,
+      "median_units": 29.0,
+      "median_of_stem": 0.14,
+      "within": 69.93,
+      "sign": 68.54,
+      "false_kerns": 3.23,
+      "omitted": 0.17,
+      "omitted_either_side": 0.17,
+      "floor": 19.05,
+      "voice": [
+        0.98,
+        1.35,
+        1.0,
+        1.0,
+        0.98
+      ],
+      "shares": [
+        0.49,
+        0.68,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 159,
+          "error": [
+            [
+              2.441,
+              2.26
+            ],
+            [
+              4.92,
+              3.238
+            ],
+            [
+              6.677,
+              2.685
+            ]
+          ],
+          "kinds": [
+            [
+              1.715,
+              0.667
+            ],
+            [
+              1.052,
+              0.515
+            ],
+            [
+              0.656,
+              0.693
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.256,
+              0.851
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Baskerville.ttc",
+      "face": "Baskerville Regular",
+      "pairs": 264,
+      "fitted_on": 41,
+      "median_units": 39.0,
+      "median_of_stem": 0.23,
+      "within": 68.18,
+      "sign": 80.84,
+      "false_kerns": 12.05,
+      "omitted": 0.51,
+      "omitted_either_side": 1.19,
+      "floor": 44.04,
+      "voice": [
+        1.86,
+        1.74,
+        1.66,
+        1.0,
+        1.46
+      ],
+      "shares": [
+        0.93,
+        0.87,
+        0.75,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 231,
+          "error": [
+            [
+              3.292,
+              2.987
+            ],
+            [
+              7.403,
+              4.725
+            ],
+            [
+              9.354,
+              5.097
+            ]
+          ],
+          "kinds": [
+            [
+              2.29,
+              1.186
+            ],
+            [
+              1.743,
+              0.907
+            ],
+            [
+              0.997,
+              1.034
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.653,
+              1.143
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Brush Script.ttf",
+      "face": "Brush Script MT Italic",
+      "pairs": 144,
+      "fitted_on": 21,
+      "median_units": 30.0,
+      "median_of_stem": 0.25,
+      "within": 73.61,
+      "sign": 46.51,
+      "false_kerns": 29.03,
+      "omitted": 0.06,
+      "omitted_either_side": 0.3,
+      "floor": 50.0,
+      "voice": [
+        1.0,
+        0.71,
+        1.0,
+        1.0,
+        0.26
+      ],
+      "shares": [
+        0.5,
+        0.36,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 118,
+          "error": [
+            [
+              0.865,
+              7.911
+            ],
+            [
+              3.355,
+              12.257
+            ],
+            [
+              0.966,
+              29.463
+            ]
+          ],
+          "kinds": [
+            [
+              0.0,
+              7.457
+            ],
+            [
+              0.96,
+              1.697
+            ],
+            [
+              0.117,
+              0.117
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.651,
+              7.272
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Chalkboard.ttc",
+      "face": "Chalkboard Regular",
+      "pairs": 881,
+      "fitted_on": 113,
+      "median_units": 29.0,
+      "median_of_stem": 0.34,
+      "within": 37.57,
+      "sign": 23.55,
+      "false_kerns": 5.35,
+      "omitted": 0.08,
+      "omitted_either_side": 0.08,
+      "floor": 12.0,
+      "voice": [
+        0.54,
+        1.02,
+        1.63,
+        1.0,
+        1.51
+      ],
+      "shares": [
+        0.27,
+        0.51,
+        0.73,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 637,
+          "error": [
+            [
+              18.097,
+              17.096
+            ],
+            [
+              18.659,
+              15.932
+            ],
+            [
+              7.555,
+              6.645
+            ]
+          ],
+          "kinds": [
+            [
+              1.358,
+              1.492
+            ],
+            [
+              1.522,
+              0.92
+            ],
+            [
+              8.787,
+              8.771
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              3.103,
+              2.041
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/ChalkboardSE.ttc",
+      "face": "Chalkboard SE Light",
+      "pairs": 727,
+      "fitted_on": 96,
+      "median_units": 28.0,
+      "median_of_stem": 0.33,
+      "within": 41.54,
+      "sign": 27.13,
+      "false_kerns": 9.67,
+      "omitted": 0.17,
+      "omitted_either_side": 0.31,
+      "floor": 31.51,
+      "voice": [
+        0.55,
+        1.02,
+        1.63,
+        1.0,
+        1.56
+      ],
+      "shares": [
+        0.28,
+        0.51,
+        0.73,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 547,
+          "error": [
+            [
+              17.678,
+              16.68
+            ],
+            [
+              18.097,
+              15.372
+            ],
+            [
+              7.305,
+              6.387
+            ]
+          ],
+          "kinds": [
+            [
+              1.358,
+              1.49
+            ],
+            [
+              1.522,
+              0.92
+            ],
+            [
+              8.787,
+              8.771
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              2.693,
+              1.632
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Chalkduster.ttf",
+      "face": "Chalkduster Regular",
+      "pairs": 937,
+      "fitted_on": 120,
+      "median_units": 33.0,
+      "median_of_stem": 0.37,
+      "within": 31.48,
+      "sign": 7.0,
+      "false_kerns": 1.56,
+      "omitted": 0.0,
+      "omitted_either_side": 0.0,
+      "floor": 1.06,
+      "voice": [
+        0.33,
+        0.9,
+        1.38,
+        1.0,
+        1.07
+      ],
+      "shares": [
+        0.17,
+        0.45,
+        0.62,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 676,
+          "error": [
+            [
+              17.117,
+              16.659
+            ],
+            [
+              17.722,
+              15.836
+            ],
+            [
+              11.429,
+              9.209
+            ]
+          ],
+          "kinds": [
+            [
+              2.65,
+              2.37
+            ],
+            [
+              1.768,
+              1.242
+            ],
+            [
+              8.1,
+              8.1
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              2.904,
+              2.19
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Charter.ttc",
+      "face": "Charter Roman",
+      "pairs": 173,
+      "fitted_on": 21,
+      "median_units": 57.0,
+      "median_of_stem": 0.34,
+      "within": 52.6,
+      "sign": 67.8,
+      "false_kerns": 9.18,
+      "omitted": 0.48,
+      "omitted_either_side": 0.9,
+      "floor": 47.79,
+      "voice": [
+        1.0,
+        1.82,
+        1.0,
+        1.0,
+        1.83
+      ],
+      "shares": [
+        0.5,
+        0.91,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 145,
+          "error": [
+            [
+              0.94,
+              0.532
+            ],
+            [
+              4.794,
+              2.679
+            ],
+            [
+              5.935,
+              3.222
+            ]
+          ],
+          "kinds": [
+            [
+              1.362,
+              0.716
+            ],
+            [
+              1.38,
+              0.761
+            ],
+            [
+              0.0,
+              0.015
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.148,
+              0.652
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Cochin.ttc",
+      "face": "Cochin Regular",
+      "pairs": 607,
+      "fitted_on": 66,
+      "median_units": 20.0,
+      "median_of_stem": 0.24,
+      "within": 77.92,
+      "sign": 79.1,
+      "false_kerns": 9.08,
+      "omitted": 0.53,
+      "omitted_either_side": 0.69,
+      "floor": 32.61,
+      "voice": [
+        1.05,
+        1.08,
+        1.0,
+        1.0,
+        1.04
+      ],
+      "shares": [
+        0.53,
+        0.54,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 73,
+          "error": [
+            [
+              0.54,
+              0.664
+            ],
+            [
+              2.64,
+              2.0
+            ],
+            [
+              4.502,
+              2.514
+            ]
+          ],
+          "kinds": [
+            [
+              1.154,
+              0.683
+            ],
+            [
+              0.774,
+              0.55
+            ],
+            [
+              0.0,
+              0.026
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.633,
+              0.467
+            ]
+          ]
+        },
+        {
+          "script": "cyrillic",
+          "kerned_gaps": 151,
+          "error": [
+            [
+              1.669,
+              1.824
+            ],
+            [
+              3.664,
+              2.485
+            ],
+            [
+              3.597,
+              3.111
+            ]
+          ],
+          "kinds": [
+            [
+              0.984,
+              0.786
+            ],
+            [
+              0.9,
+              0.439
+            ],
+            [
+              0.729,
+              0.902
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.363,
+              0.347
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/DIN Alternate Bold.ttf",
+      "face": "DIN Alternate Bold",
+      "pairs": 130,
+      "fitted_on": 16,
+      "median_units": 37.0,
+      "median_of_stem": 0.17,
+      "within": 77.69,
+      "sign": 83.61,
+      "false_kerns": 4.79,
+      "omitted": 0.33,
+      "omitted_either_side": 0.54,
+      "floor": 53.52,
+      "voice": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.19
+      ],
+      "shares": [
+        0.5,
+        0.5,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 124,
+          "error": [
+            [
+              1.487,
+              1.25
+            ],
+            [
+              4.708,
+              3.911
+            ],
+            [
+              5.003,
+              2.379
+            ]
+          ],
+          "kinds": [
+            [
+              1.251,
+              0.68
+            ],
+            [
+              1.235,
+              1.039
+            ],
+            [
+              0.423,
+              0.527
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.824,
+              0.268
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/DIN Condensed Bold.ttf",
+      "face": "DIN Condensed Bold",
+      "pairs": 1254,
+      "fitted_on": 120,
+      "median_units": 10.0,
+      "median_of_stem": 0.1,
+      "within": 96.49,
+      "sign": 97.84,
+      "false_kerns": 4.6,
+      "omitted": 0.99,
+      "omitted_either_side": 1.31,
+      "floor": 18.61,
+      "voice": [
+        1.36,
+        1.58,
+        1.7,
+        1.0,
+        1.49
+      ],
+      "shares": [
+        0.68,
+        0.79,
+        0.77,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 130,
+          "error": [
+            [
+              1.129,
+              1.024
+            ],
+            [
+              2.615,
+              1.673
+            ],
+            [
+              3.595,
+              1.974
+            ]
+          ],
+          "kinds": [
+            [
+              0.864,
+              0.509
+            ],
+            [
+              0.611,
+              0.303
+            ],
+            [
+              0.348,
+              0.463
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.624,
+              0.281
+            ]
+          ]
+        },
+        {
+          "script": "cyrillic",
+          "kerned_gaps": 229,
+          "error": [
+            [
+              1.564,
+              1.169
+            ],
+            [
+              3.033,
+              1.831
+            ],
+            [
+              4.143,
+              2.388
+            ]
+          ],
+          "kinds": [
+            [
+              1.199,
+              0.722
+            ],
+            [
+              0.693,
+              0.37
+            ],
+            [
+              0.678,
+              0.57
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.343,
+              0.134
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Devanagari Sangam MN.ttc",
+      "face": "Devanagari Sangam MN Regular",
+      "pairs": 92,
+      "fitted_on": 17,
+      "median_units": 26.0,
+      "median_of_stem": 0.17,
+      "within": 89.13,
+      "sign": 92.06,
+      "false_kerns": 4.91,
+      "omitted": 0.26,
+      "omitted_either_side": 0.26,
+      "floor": 27.63,
+      "voice": [
+        1.13,
+        0.97,
+        1.0,
+        1.0,
+        1.59
+      ],
+      "shares": [
+        0.56,
+        0.49,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 76,
+          "error": [
+            [
+              1.442,
+              1.189
+            ],
+            [
+              3.323,
+              1.803
+            ],
+            [
+              5.975,
+              2.421
+            ]
+          ],
+          "kinds": [
+            [
+              1.664,
+              0.582
+            ],
+            [
+              0.848,
+              0.372
+            ],
+            [
+              0.391,
+              0.391
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.677,
+              0.46
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Didot.ttc",
+      "face": "Didot Regular",
+      "pairs": 189,
+      "fitted_on": 25,
+      "median_units": 20.0,
+      "median_of_stem": 0.22,
+      "within": 69.31,
+      "sign": 70.54,
+      "false_kerns": 7.01,
+      "omitted": 0.69,
+      "omitted_either_side": 0.69,
+      "floor": 37.58,
+      "voice": [
+        0.73,
+        1.29,
+        1.0,
+        1.0,
+        1.5
+      ],
+      "shares": [
+        0.37,
+        0.65,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 185,
+          "error": [
+            [
+              2.481,
+              1.879
+            ],
+            [
+              7.261,
+              3.651
+            ],
+            [
+              7.211,
+              3.986
+            ]
+          ],
+          "kinds": [
+            [
+              1.561,
+              0.752
+            ],
+            [
+              1.875,
+              0.768
+            ],
+            [
+              0.414,
+              0.423
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.801,
+              1.229
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/EuphemiaCAS.ttc",
+      "face": "Euphemia UCAS 標準體",
+      "pairs": 49,
+      "fitted_on": 11,
+      "median_units": 30.0,
+      "median_of_stem": 0.18,
+      "within": 69.39,
+      "sign": 89.19,
+      "false_kerns": 6.51,
+      "omitted": 0.34,
+      "omitted_either_side": 0.34,
+      "floor": 26.09,
+      "voice": [
+        1.0,
+        1.14,
+        2.73,
+        1.0,
+        1.06
+      ],
+      "shares": [
+        0.5,
+        0.57,
+        1.23,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 42,
+          "error": [
+            [
+              1.899,
+              2.351
+            ],
+            [
+              3.607,
+              3.076
+            ],
+            [
+              1.894,
+              4.875
+            ]
+          ],
+          "kinds": [
+            [
+              0.508,
+              1.33
+            ],
+            [
+              0.782,
+              0.389
+            ],
+            [
+              0.989,
+              1.073
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.189,
+              0.642
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Futura.ttc",
+      "face": "Futura Medium",
+      "pairs": 351,
+      "fitted_on": 45,
+      "median_units": 31.0,
+      "median_of_stem": 0.13,
+      "within": 79.77,
+      "sign": 72.26,
+      "false_kerns": 2.39,
+      "omitted": 0.8,
+      "omitted_either_side": 0.8,
+      "floor": 37.18,
+      "voice": [
+        1.05,
+        0.9,
+        0.83,
+        1.0,
+        0.54
+      ],
+      "shares": [
+        0.53,
+        0.45,
+        0.37,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 268,
+          "error": [
+            [
+              3.625,
+              4.292
+            ],
+            [
+              4.507,
+              3.687
+            ],
+            [
+              5.411,
+              4.142
+            ]
+          ],
+          "kinds": [
+            [
+              1.596,
+              0.908
+            ],
+            [
+              0.825,
+              0.293
+            ],
+            [
+              1.641,
+              1.621
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.452,
+              1.218
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/GillSans.ttc",
+      "face": "Gill Sans Regular",
+      "pairs": 166,
+      "fitted_on": 24,
+      "median_units": 29.0,
+      "median_of_stem": 0.15,
+      "within": 79.52,
+      "sign": 89.69,
+      "false_kerns": 11.18,
+      "omitted": 0.28,
+      "omitted_either_side": 1.02,
+      "floor": 38.05,
+      "voice": [
+        1.75,
+        2.1,
+        1.59,
+        1.0,
+        1.2
+      ],
+      "shares": [
+        0.88,
+        1.05,
+        0.72,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 166,
+          "error": [
+            [
+              3.031,
+              2.515
+            ],
+            [
+              6.391,
+              4.016
+            ],
+            [
+              8.984,
+              4.498
+            ]
+          ],
+          "kinds": [
+            [
+              2.395,
+              1.231
+            ],
+            [
+              1.451,
+              0.742
+            ],
+            [
+              1.114,
+              1.066
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.176,
+              0.637
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Gujarati Sangam MN.ttc",
+      "face": "Gujarati Sangam MN Regular",
+      "pairs": 98,
+      "fitted_on": 17,
+      "median_units": 31.0,
+      "median_of_stem": 0.2,
+      "within": 82.65,
+      "sign": 90.14,
+      "false_kerns": 5.43,
+      "omitted": 0.26,
+      "omitted_either_side": 0.26,
+      "floor": 25.88,
+      "voice": [
+        1.16,
+        1.12,
+        1.0,
+        1.0,
+        1.58
+      ],
+      "shares": [
+        0.58,
+        0.56,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 82,
+          "error": [
+            [
+              1.824,
+              1.531
+            ],
+            [
+              4.195,
+              2.529
+            ],
+            [
+              7.41,
+              3.378
+            ]
+          ],
+          "kinds": [
+            [
+              2.046,
+              0.813
+            ],
+            [
+              1.042,
+              0.531
+            ],
+            [
+              0.48,
+              0.48
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.908,
+              0.655
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Herculanum.ttf",
+      "face": "Herculanum Regular",
+      "pairs": 47,
+      "fitted_on": 11,
+      "median_units": 74.0,
+      "median_of_stem": 1.06,
+      "within": 29.79,
+      "sign": 31.91,
+      "false_kerns": 2.38,
+      "omitted": 0.14,
+      "omitted_either_side": 0.14,
+      "floor": 29.31,
+      "voice": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.79
+      ],
+      "shares": [
+        0.5,
+        0.5,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 52,
+          "error": [
+            [
+              5.529,
+              5.352
+            ],
+            [
+              4.938,
+              4.806
+            ],
+            [
+              2.253,
+              2.184
+            ]
+          ],
+          "kinds": [
+            [
+              0.62,
+              0.635
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              3.217,
+              3.217
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.403,
+              0.261
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Hoefler Text.ttc",
+      "face": "Hoefler Text Regular",
+      "pairs": 696,
+      "fitted_on": 94,
+      "median_units": 60.0,
+      "median_of_stem": 0.32,
+      "within": 51.58,
+      "sign": 67.81,
+      "false_kerns": 11.95,
+      "omitted": 0.88,
+      "omitted_either_side": 1.5,
+      "floor": 23.01,
+      "voice": [
+        1.49,
+        2.51,
+        1.0,
+        1.0,
+        1.43
+      ],
+      "shares": [
+        0.75,
+        1.25,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 269,
+          "error": [
+            [
+              2.66,
+              2.158
+            ],
+            [
+              11.466,
+              8.111
+            ],
+            [
+              8.102,
+              3.604
+            ]
+          ],
+          "kinds": [
+            [
+              1.888,
+              0.737
+            ],
+            [
+              3.421,
+              2.408
+            ],
+            [
+              0.653,
+              0.619
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.447,
+              0.861
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Impact.ttf",
+      "face": "Impact Regular",
+      "pairs": 148,
+      "fitted_on": 24,
+      "median_units": 31.0,
+      "median_of_stem": 0.08,
+      "within": 87.84,
+      "sign": 81.4,
+      "false_kerns": 1.67,
+      "omitted": 0.15,
+      "omitted_either_side": 0.19,
+      "floor": 38.3,
+      "voice": [
+        0.61,
+        1.0,
+        1.0,
+        1.0,
+        1.31
+      ],
+      "shares": [
+        0.31,
+        0.5,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 82,
+          "error": [
+            [
+              0.556,
+              0.38
+            ],
+            [
+              0.886,
+              0.831
+            ],
+            [
+              2.706,
+              1.387
+            ]
+          ],
+          "kinds": [
+            [
+              0.636,
+              0.345
+            ],
+            [
+              0.132,
+              0.147
+            ],
+            [
+              0.096,
+              0.081
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.519,
+              0.292
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/InaiMathi-MN.ttc",
+      "face": "InaiMathi Regular",
+      "pairs": 123,
+      "fitted_on": 20,
+      "median_units": 18.0,
+      "median_of_stem": 0.24,
+      "within": 79.67,
+      "sign": 77.05,
+      "false_kerns": 1.89,
+      "omitted": 0.09,
+      "omitted_either_side": 0.09,
+      "floor": 8.22,
+      "voice": [
+        0.81,
+        0.83,
+        1.0,
+        1.0,
+        0.63
+      ],
+      "shares": [
+        0.41,
+        0.42,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 112,
+          "error": [
+            [
+              0.335,
+              0.296
+            ],
+            [
+              1.753,
+              0.941
+            ],
+            [
+              4.061,
+              1.649
+            ]
+          ],
+          "kinds": [
+            [
+              1.098,
+              0.412
+            ],
+            [
+              0.513,
+              0.227
+            ],
+            [
+              0.0,
+              0.087
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.439,
+              0.236
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Iowan Old Style.ttc",
+      "face": "Iowan Old Style Roman",
+      "pairs": 322,
+      "fitted_on": 36,
+      "median_units": 58.0,
+      "median_of_stem": 0.35,
+      "within": 45.96,
+      "sign": 55.12,
+      "false_kerns": 8.89,
+      "omitted": 0.53,
+      "omitted_either_side": 0.87,
+      "floor": 46.96,
+      "voice": [
+        0.77,
+        1.7,
+        1.0,
+        1.0,
+        1.66
+      ],
+      "shares": [
+        0.39,
+        0.85,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 214,
+          "error": [
+            [
+              1.035,
+              0.727
+            ],
+            [
+              5.887,
+              3.378
+            ],
+            [
+              5.399,
+              2.493
+            ]
+          ],
+          "kinds": [
+            [
+              1.174,
+              0.467
+            ],
+            [
+              1.75,
+              0.981
+            ],
+            [
+              0.113,
+              0.143
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.07,
+              0.608
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Kannada MN.ttc",
+      "face": "Kannada MN Regular",
+      "pairs": 167,
+      "fitted_on": 24,
+      "median_units": 39.0,
+      "median_of_stem": 0.24,
+      "within": 65.87,
+      "sign": 61.54,
+      "false_kerns": 2.27,
+      "omitted": 0.17,
+      "omitted_either_side": 0.17,
+      "floor": 18.1,
+      "voice": [
+        0.89,
+        1.31,
+        1.0,
+        1.0,
+        0.97
+      ],
+      "shares": [
+        0.45,
+        0.66,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 168,
+          "error": [
+            [
+              2.195,
+              2.005
+            ],
+            [
+              4.374,
+              2.876
+            ],
+            [
+              5.869,
+              2.544
+            ]
+          ],
+          "kinds": [
+            [
+              1.507,
+              0.647
+            ],
+            [
+              0.925,
+              0.449
+            ],
+            [
+              0.577,
+              0.596
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.137,
+              0.782
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Kannada Sangam MN.ttc",
+      "face": "Kannada Sangam MN Regular",
+      "pairs": 92,
+      "fitted_on": 17,
+      "median_units": 26.0,
+      "median_of_stem": 0.17,
+      "within": 89.13,
+      "sign": 92.06,
+      "false_kerns": 5.34,
+      "omitted": 0.26,
+      "omitted_either_side": 0.26,
+      "floor": 27.63,
+      "voice": [
+        1.16,
+        1.12,
+        1.0,
+        1.0,
+        1.58
+      ],
+      "shares": [
+        0.58,
+        0.56,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 76,
+          "error": [
+            [
+              1.442,
+              1.201
+            ],
+            [
+              3.323,
+              1.964
+            ],
+            [
+              5.975,
+              2.661
+            ]
+          ],
+          "kinds": [
+            [
+              1.664,
+              0.662
+            ],
+            [
+              0.848,
+              0.431
+            ],
+            [
+              0.391,
+              0.391
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.677,
+              0.458
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/KefaIII.ttf",
+      "face": "Kefa III Regular",
+      "pairs": 1847,
+      "fitted_on": 216,
+      "median_units": 17.0,
+      "median_of_stem": 0.2,
+      "within": 69.14,
+      "sign": 54.79,
+      "false_kerns": 0.48,
+      "omitted": 0.1,
+      "omitted_either_side": 0.1,
+      "floor": 2.24,
+      "voice": [
+        1.0,
+        1.21,
+        1.19,
+        2.06,
+        1.62
+      ],
+      "shares": [
+        0.5,
+        0.61,
+        0.54,
+        0.52
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 559,
+          "error": [
+            [
+              3.104,
+              2.559
+            ],
+            [
+              5.707,
+              3.344
+            ],
+            [
+              6.265,
+              3.404
+            ]
+          ],
+          "kinds": [
+            [
+              1.03,
+              0.428
+            ],
+            [
+              1.068,
+              0.418
+            ],
+            [
+              0.43,
+              0.431
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              2.497,
+              1.824
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Khmer MN.ttc",
+      "face": "Khmer MN Regular",
+      "pairs": 165,
+      "fitted_on": 24,
+      "median_units": 17.0,
+      "median_of_stem": 0.1,
+      "within": 91.52,
+      "sign": 84.42,
+      "false_kerns": 5.23,
+      "omitted": 0.26,
+      "omitted_either_side": 0.26,
+      "floor": 16.67,
+      "voice": [
+        1.01,
+        1.03,
+        0.66,
+        1.0,
+        0.78
+      ],
+      "shares": [
+        0.51,
+        0.52,
+        0.3,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 166,
+          "error": [
+            [
+              1.51,
+              1.435
+            ],
+            [
+              2.998,
+              1.959
+            ],
+            [
+              4.521,
+              1.676
+            ]
+          ],
+          "kinds": [
+            [
+              1.172,
+              0.47
+            ],
+            [
+              0.643,
+              0.305
+            ],
+            [
+              0.443,
+              0.465
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.752,
+              0.45
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Lao MN.ttc",
+      "face": "Lao MN Regular",
+      "pairs": 167,
+      "fitted_on": 24,
+      "median_units": 29.0,
+      "median_of_stem": 0.14,
+      "within": 68.86,
+      "sign": 68.13,
+      "false_kerns": 3.06,
+      "omitted": 0.17,
+      "omitted_either_side": 0.17,
+      "floor": 18.1,
+      "voice": [
+        0.98,
+        1.35,
+        1.0,
+        1.0,
+        0.95
+      ],
+      "shares": [
+        0.49,
+        0.68,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 168,
+          "error": [
+            [
+              2.195,
+              2.035
+            ],
+            [
+              4.374,
+              2.893
+            ],
+            [
+              5.869,
+              2.367
+            ]
+          ],
+          "kinds": [
+            [
+              1.507,
+              0.587
+            ],
+            [
+              0.925,
+              0.453
+            ],
+            [
+              0.577,
+              0.609
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.137,
+              0.783
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Lao Sangam MN.ttf",
+      "face": "Lao Sangam MN Regular",
+      "pairs": 98,
+      "fitted_on": 17,
+      "median_units": 30.0,
+      "median_of_stem": 0.19,
+      "within": 85.71,
+      "sign": 92.54,
+      "false_kerns": 5.26,
+      "omitted": 0.26,
+      "omitted_either_side": 0.26,
+      "floor": 26.25,
+      "voice": [
+        1.16,
+        1.12,
+        1.0,
+        1.0,
+        1.58
+      ],
+      "shares": [
+        0.58,
+        0.56,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 82,
+          "error": [
+            [
+              1.484,
+              1.243
+            ],
+            [
+              3.413,
+              2.054
+            ],
+            [
+              6.027,
+              2.713
+            ]
+          ],
+          "kinds": [
+            [
+              1.664,
+              0.662
+            ],
+            [
+              0.848,
+              0.431
+            ],
+            [
+              0.391,
+              0.391
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.739,
+              0.52
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Luminari.ttf",
+      "face": "Luminari Regular",
+      "pairs": 783,
+      "fitted_on": 89,
+      "median_units": 31.0,
+      "median_of_stem": 0.29,
+      "within": 47.13,
+      "sign": 67.32,
+      "false_kerns": 24.82,
+      "omitted": 0.8,
+      "omitted_either_side": 0.88,
+      "floor": 24.33,
+      "voice": [
+        2.71,
+        1.53,
+        1.0,
+        1.0,
+        0.96
+      ],
+      "shares": [
+        1.36,
+        0.77,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 192,
+          "error": [
+            [
+              2.815,
+              13.621
+            ],
+            [
+              3.279,
+              11.952
+            ],
+            [
+              6.136,
+              10.86
+            ]
+          ],
+          "kinds": [
+            [
+              1.629,
+              3.165
+            ],
+            [
+              0.314,
+              0.493
+            ],
+            [
+              1.095,
+              6.86
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.039,
+              1.627
+            ]
+          ]
+        },
+        {
+          "script": "cyrillic",
+          "kerned_gaps": 119,
+          "error": [
+            [
+              2.512,
+              7.882
+            ],
+            [
+              3.862,
+              11.353
+            ],
+            [
+              4.336,
+              16.211
+            ]
+          ],
+          "kinds": [
+            [
+              0.84,
+              4.545
+            ],
+            [
+              0.639,
+              1.756
+            ],
+            [
+              0.829,
+              3.35
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.262,
+              2.165
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Malayalam MN.ttc",
+      "face": "Malayalam MN Regular",
+      "pairs": 167,
+      "fitted_on": 24,
+      "median_units": 29.0,
+      "median_of_stem": 0.14,
+      "within": 68.86,
+      "sign": 68.13,
+      "false_kerns": 3.06,
+      "omitted": 0.17,
+      "omitted_either_side": 0.17,
+      "floor": 18.1,
+      "voice": [
+        0.98,
+        1.35,
+        1.0,
+        1.0,
+        0.95
+      ],
+      "shares": [
+        0.49,
+        0.68,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 168,
+          "error": [
+            [
+              2.195,
+              2.035
+            ],
+            [
+              4.374,
+              2.893
+            ],
+            [
+              5.869,
+              2.367
+            ]
+          ],
+          "kinds": [
+            [
+              1.507,
+              0.587
+            ],
+            [
+              0.925,
+              0.453
+            ],
+            [
+              0.577,
+              0.609
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.137,
+              0.783
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Malayalam Sangam MN.ttc",
+      "face": "Malayalam Sangam MN Regular",
+      "pairs": 98,
+      "fitted_on": 17,
+      "median_units": 30.0,
+      "median_of_stem": 0.19,
+      "within": 85.71,
+      "sign": 92.54,
+      "false_kerns": 5.26,
+      "omitted": 0.26,
+      "omitted_either_side": 0.26,
+      "floor": 26.25,
+      "voice": [
+        1.16,
+        1.12,
+        1.0,
+        1.0,
+        1.58
+      ],
+      "shares": [
+        0.58,
+        0.56,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 82,
+          "error": [
+            [
+              1.484,
+              1.243
+            ],
+            [
+              3.413,
+              2.054
+            ],
+            [
+              6.027,
+              2.713
+            ]
+          ],
+          "kinds": [
+            [
+              1.664,
+              0.662
+            ],
+            [
+              0.848,
+              0.431
+            ],
+            [
+              0.391,
+              0.391
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.739,
+              0.52
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Marion.ttc",
+      "face": "Marion Regular",
+      "pairs": 207,
+      "fitted_on": 18,
+      "median_units": 31.0,
+      "median_of_stem": 0.37,
+      "within": 38.16,
+      "sign": 38.57,
+      "false_kerns": 4.27,
+      "omitted": 0.3,
+      "omitted_either_side": 0.76,
+      "floor": 51.68,
+      "voice": [
+        1.0,
+        1.44,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "shares": [
+        0.5,
+        0.72,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 121,
+          "error": [
+            [
+              0.873,
+              1.06
+            ],
+            [
+              3.606,
+              2.645
+            ],
+            [
+              5.97,
+              5.462
+            ]
+          ],
+          "kinds": [
+            [
+              1.825,
+              1.571
+            ],
+            [
+              1.067,
+              0.653
+            ],
+            [
+              0.39,
+              0.429
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.2,
+              0.402
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Myanmar MN.ttc",
+      "face": "Myanmar MN Regular",
+      "pairs": 155,
+      "fitted_on": 25,
+      "median_units": 33.0,
+      "median_of_stem": 0.16,
+      "within": 66.45,
+      "sign": 59.09,
+      "false_kerns": 2.71,
+      "omitted": 0.18,
+      "omitted_either_side": 0.18,
+      "floor": 21.57,
+      "voice": [
+        0.98,
+        1.0,
+        1.0,
+        1.0,
+        0.95
+      ],
+      "shares": [
+        0.49,
+        0.5,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 144,
+          "error": [
+            [
+              1.586,
+              1.866
+            ],
+            [
+              3.883,
+              2.878
+            ],
+            [
+              5.869,
+              2.367
+            ]
+          ],
+          "kinds": [
+            [
+              1.507,
+              0.587
+            ],
+            [
+              0.901,
+              0.447
+            ],
+            [
+              0.407,
+              0.46
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.964,
+              0.876
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Myanmar Sangam MN.ttc",
+      "face": "Myanmar Sangam MN Regular",
+      "pairs": 98,
+      "fitted_on": 17,
+      "median_units": 30.0,
+      "median_of_stem": 0.19,
+      "within": 85.71,
+      "sign": 92.54,
+      "false_kerns": 5.26,
+      "omitted": 0.26,
+      "omitted_either_side": 0.26,
+      "floor": 26.25,
+      "voice": [
+        1.16,
+        1.12,
+        1.0,
+        1.0,
+        1.59
+      ],
+      "shares": [
+        0.58,
+        0.56,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 82,
+          "error": [
+            [
+              1.484,
+              1.244
+            ],
+            [
+              3.413,
+              2.056
+            ],
+            [
+              6.027,
+              2.706
+            ]
+          ],
+          "kinds": [
+            [
+              1.664,
+              0.66
+            ],
+            [
+              0.848,
+              0.432
+            ],
+            [
+              0.391,
+              0.391
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.739,
+              0.52
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Oriya MN.ttc",
+      "face": "Oriya MN Regular",
+      "pairs": 167,
+      "fitted_on": 24,
+      "median_units": 29.0,
+      "median_of_stem": 0.14,
+      "within": 68.86,
+      "sign": 68.13,
+      "false_kerns": 2.97,
+      "omitted": 0.17,
+      "omitted_either_side": 0.17,
+      "floor": 18.1,
+      "voice": [
+        0.98,
+        1.35,
+        1.0,
+        1.0,
+        0.95
+      ],
+      "shares": [
+        0.49,
+        0.68,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 168,
+          "error": [
+            [
+              2.195,
+              2.035
+            ],
+            [
+              4.374,
+              2.894
+            ],
+            [
+              5.869,
+              2.367
+            ]
+          ],
+          "kinds": [
+            [
+              1.507,
+              0.587
+            ],
+            [
+              0.925,
+              0.453
+            ],
+            [
+              0.577,
+              0.61
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.137,
+              0.783
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Oriya Sangam MN.ttc",
+      "face": "Oriya Sangam MN Regular",
+      "pairs": 92,
+      "fitted_on": 17,
+      "median_units": 27.0,
+      "median_of_stem": 0.17,
+      "within": 85.87,
+      "sign": 90.91,
+      "false_kerns": 5.51,
+      "omitted": 0.26,
+      "omitted_either_side": 0.26,
+      "floor": 26.25,
+      "voice": [
+        1.16,
+        1.12,
+        1.0,
+        1.0,
+        1.58
+      ],
+      "shares": [
+        0.58,
+        0.56,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 76,
+          "error": [
+            [
+              1.69,
+              1.408
+            ],
+            [
+              3.896,
+              2.302
+            ],
+            [
+              7.004,
+              3.155
+            ]
+          ],
+          "kinds": [
+            [
+              1.951,
+              0.777
+            ],
+            [
+              0.994,
+              0.505
+            ],
+            [
+              0.458,
+              0.458
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.794,
+              0.549
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/PTSans.ttc",
+      "face": "PT Sans Regular",
+      "pairs": 3115,
+      "fitted_on": 367,
+      "median_units": 23.0,
+      "median_of_stem": 0.28,
+      "within": 56.69,
+      "sign": 47.42,
+      "false_kerns": 2.5,
+      "omitted": 0.07,
+      "omitted_either_side": 0.07,
+      "floor": 6.55,
+      "voice": [
+        1.22,
+        1.39,
+        1.11,
+        1.0,
+        1.21
+      ],
+      "shares": [
+        0.61,
+        0.7,
+        0.5,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 297,
+          "error": [
+            [
+              2.405,
+              2.063
+            ],
+            [
+              5.43,
+              3.712
+            ],
+            [
+              6.784,
+              4.682
+            ]
+          ],
+          "kinds": [
+            [
+              1.854,
+              1.328
+            ],
+            [
+              1.361,
+              0.855
+            ],
+            [
+              0.724,
+              0.728
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.934,
+              0.575
+            ]
+          ]
+        },
+        {
+          "script": "cyrillic",
+          "kerned_gaps": 263,
+          "error": [
+            [
+              3.532,
+              3.134
+            ],
+            [
+              6.885,
+              4.503
+            ],
+            [
+              7.347,
+              5.981
+            ]
+          ],
+          "kinds": [
+            [
+              2.08,
+              1.806
+            ],
+            [
+              1.602,
+              0.849
+            ],
+            [
+              1.546,
+              1.553
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.693,
+              0.331
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/PTSerif.ttc",
+      "face": "PT Serif Regular",
+      "pairs": 1563,
+      "fitted_on": 183,
+      "median_units": 27.0,
+      "median_of_stem": 0.31,
+      "within": 52.78,
+      "sign": 68.14,
+      "false_kerns": 2.91,
+      "omitted": 0.41,
+      "omitted_either_side": 0.41,
+      "floor": 1.65,
+      "voice": [
+        1.25,
+        1.66,
+        1.64,
+        1.0,
+        0.93
+      ],
+      "shares": [
+        0.63,
+        0.83,
+        0.74,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 147,
+          "error": [
+            [
+              0.538,
+              0.493
+            ],
+            [
+              2.983,
+              1.252
+            ],
+            [
+              5.637,
+              2.183
+            ]
+          ],
+          "kinds": [
+            [
+              1.664,
+              0.601
+            ],
+            [
+              0.897,
+              0.308
+            ],
+            [
+              0.009,
+              0.015
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.482,
+              0.385
+            ]
+          ]
+        },
+        {
+          "script": "cyrillic",
+          "kerned_gaps": 111,
+          "error": [
+            [
+              0.54,
+              0.365
+            ],
+            [
+              2.508,
+              1.207
+            ],
+            [
+              3.777,
+              1.811
+            ]
+          ],
+          "kinds": [
+            [
+              1.107,
+              0.444
+            ],
+            [
+              0.763,
+              0.348
+            ],
+            [
+              0.1,
+              0.102
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.306,
+              0.234
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/PTSerifCaption.ttc",
+      "face": "PT Serif Caption Regular",
+      "pairs": 1605,
+      "fitted_on": 185,
+      "median_units": 32.0,
+      "median_of_stem": 0.32,
+      "within": 44.49,
+      "sign": 58.04,
+      "false_kerns": 2.14,
+      "omitted": 0.06,
+      "omitted_either_side": 0.06,
+      "floor": 4.35,
+      "voice": [
+        1.43,
+        2.21,
+        1.78,
+        1.0,
+        1.03
+      ],
+      "shares": [
+        0.72,
+        1.11,
+        0.8,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 145,
+          "error": [
+            [
+              0.586,
+              0.476
+            ],
+            [
+              3.324,
+              2.164
+            ],
+            [
+              6.169,
+              3.643
+            ]
+          ],
+          "kinds": [
+            [
+              1.816,
+              1.091
+            ],
+            [
+              1.0,
+              0.619
+            ],
+            [
+              0.003,
+              0.008
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.54,
+              0.377
+            ]
+          ]
+        },
+        {
+          "script": "cyrillic",
+          "kerned_gaps": 114,
+          "error": [
+            [
+              0.61,
+              0.455
+            ],
+            [
+              2.866,
+              2.532
+            ],
+            [
+              4.299,
+              2.829
+            ]
+          ],
+          "kinds": [
+            [
+              1.264,
+              0.891
+            ],
+            [
+              0.874,
+              0.816
+            ],
+            [
+              0.111,
+              0.111
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.343,
+              0.12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Papyrus.ttc",
+      "face": "Papyrus Condensed",
+      "pairs": 202,
+      "fitted_on": 30,
+      "median_units": 28.0,
+      "median_of_stem": 0.34,
+      "within": 87.13,
+      "sign": 97.96,
+      "false_kerns": 8.7,
+      "omitted": 0.82,
+      "omitted_either_side": 0.82,
+      "floor": 18.1,
+      "voice": [
+        1.41,
+        1.63,
+        1.43,
+        1.0,
+        1.02
+      ],
+      "shares": [
+        0.71,
+        0.82,
+        0.64,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 187,
+          "error": [
+            [
+              1.432,
+              1.728
+            ],
+            [
+              5.999,
+              4.104
+            ],
+            [
+              8.333,
+              3.953
+            ]
+          ],
+          "kinds": [
+            [
+              2.226,
+              1.125
+            ],
+            [
+              1.746,
+              0.962
+            ],
+            [
+              0.6,
+              0.575
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.683,
+              0.6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Phosphate.ttc",
+      "face": "Phosphate Inline",
+      "pairs": 431,
+      "fitted_on": 49,
+      "median_units": 15.0,
+      "median_of_stem": 0.15,
+      "within": 76.8,
+      "sign": 74.64,
+      "false_kerns": 8.25,
+      "omitted": 0.75,
+      "omitted_either_side": 1.4,
+      "floor": 44.81,
+      "voice": [
+        1.38,
+        1.0,
+        1.0,
+        1.0,
+        1.55
+      ],
+      "shares": [
+        0.69,
+        0.5,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 272,
+          "error": [
+            [
+              2.776,
+              2.246
+            ],
+            [
+              2.846,
+              2.439
+            ],
+            [
+              9.608,
+              6.031
+            ]
+          ],
+          "kinds": [
+            [
+              2.607,
+              1.6
+            ],
+            [
+              0.237,
+              0.266
+            ],
+            [
+              1.158,
+              0.939
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.074,
+              0.766
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/PlantagenetCherokee.ttf",
+      "face": "Plantagenet Cherokee Regular",
+      "pairs": 346,
+      "fitted_on": 41,
+      "median_units": 31.0,
+      "median_of_stem": 0.31,
+      "within": 40.75,
+      "sign": 18.88,
+      "false_kerns": 5.68,
+      "omitted": 0.22,
+      "omitted_either_side": 0.22,
+      "floor": 33.59,
+      "voice": [
+        1.0,
+        1.22,
+        1.0,
+        1.0,
+        1.36
+      ],
+      "shares": [
+        0.5,
+        0.61,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 182,
+          "error": [
+            [
+              0.866,
+              1.119
+            ],
+            [
+              4.716,
+              3.967
+            ],
+            [
+              5.676,
+              5.842
+            ]
+          ],
+          "kinds": [
+            [
+              1.521,
+              1.729
+            ],
+            [
+              1.478,
+              1.134
+            ],
+            [
+              0.033,
+              0.075
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.72,
+              0.705
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Rockwell.ttc",
+      "face": "Rockwell Regular",
+      "pairs": 1423,
+      "fitted_on": 157,
+      "median_units": 61.0,
+      "median_of_stem": 0.28,
+      "within": 52.14,
+      "sign": 66.49,
+      "false_kerns": 2.57,
+      "omitted": 0.38,
+      "omitted_either_side": 0.56,
+      "floor": 8.97,
+      "voice": [
+        1.28,
+        2.05,
+        1.59,
+        1.0,
+        1.26
+      ],
+      "shares": [
+        0.64,
+        1.02,
+        0.72,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 190,
+          "error": [
+            [
+              3.432,
+              3.105
+            ],
+            [
+              6.055,
+              4.225
+            ],
+            [
+              6.734,
+              2.941
+            ]
+          ],
+          "kinds": [
+            [
+              1.798,
+              0.782
+            ],
+            [
+              1.265,
+              0.687
+            ],
+            [
+              1.628,
+              1.621
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.716,
+              0.333
+            ]
+          ]
+        },
+        {
+          "script": "cyrillic",
+          "kerned_gaps": 178,
+          "error": [
+            [
+              2.734,
+              2.065
+            ],
+            [
+              5.13,
+              3.841
+            ],
+            [
+              8.003,
+              3.669
+            ]
+          ],
+          "kinds": [
+            [
+              2.301,
+              1.019
+            ],
+            [
+              1.112,
+              0.855
+            ],
+            [
+              1.178,
+              0.966
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.699,
+              0.352
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/STIXGeneral.otf",
+      "face": "STIXGeneral Regular",
+      "pairs": 396,
+      "fitted_on": 54,
+      "median_units": 16.0,
+      "median_of_stem": 0.18,
+      "within": 77.27,
+      "sign": 66.27,
+      "false_kerns": 5.83,
+      "omitted": 0.33,
+      "omitted_either_side": 0.69,
+      "floor": 38.54,
+      "voice": [
+        0.87,
+        0.9,
+        1.08,
+        1.0,
+        0.88
+      ],
+      "shares": [
+        0.44,
+        0.45,
+        0.49,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 299,
+          "error": [
+            [
+              3.528,
+              3.295
+            ],
+            [
+              4.523,
+              3.164
+            ],
+            [
+              5.698,
+              2.189
+            ]
+          ],
+          "kinds": [
+            [
+              1.66,
+              0.594
+            ],
+            [
+              0.796,
+              0.389
+            ],
+            [
+              1.578,
+              1.573
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.548,
+              0.327
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/STIXGeneralBol.otf",
+      "face": "STIXGeneral Bold",
+      "pairs": 389,
+      "fitted_on": 53,
+      "median_units": 11.0,
+      "median_of_stem": 0.07,
+      "within": 91.0,
+      "sign": 92.73,
+      "false_kerns": 8.73,
+      "omitted": 0.38,
+      "omitted_either_side": 1.0,
+      "floor": 32.62,
+      "voice": [
+        1.18,
+        1.12,
+        1.45,
+        1.0,
+        0.8
+      ],
+      "shares": [
+        0.59,
+        0.56,
+        0.65,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 293,
+          "error": [
+            [
+              3.058,
+              2.737
+            ],
+            [
+              5.17,
+              2.752
+            ],
+            [
+              5.952,
+              2.013
+            ]
+          ],
+          "kinds": [
+            [
+              1.748,
+              0.55
+            ],
+            [
+              1.104,
+              0.341
+            ],
+            [
+              1.361,
+              1.33
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.514,
+              0.279
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/STIXGeneralBolIta.otf",
+      "face": "STIXGeneral Bold Italic",
+      "pairs": 389,
+      "fitted_on": 53,
+      "median_units": 14.0,
+      "median_of_stem": 0.11,
+      "within": 80.46,
+      "sign": 56.52,
+      "false_kerns": 6.85,
+      "omitted": 0.33,
+      "omitted_either_side": 0.95,
+      "floor": 42.68,
+      "voice": [
+        1.14,
+        0.97,
+        1.92,
+        1.0,
+        0.85
+      ],
+      "shares": [
+        0.57,
+        0.49,
+        0.86,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 296,
+          "error": [
+            [
+              2.289,
+              2.224
+            ],
+            [
+              4.082,
+              2.483
+            ],
+            [
+              5.474,
+              4.572
+            ]
+          ],
+          "kinds": [
+            [
+              1.632,
+              1.435
+            ],
+            [
+              0.874,
+              0.305
+            ],
+            [
+              1.051,
+              1.043
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.391,
+              0.311
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/STIXGeneralItalic.otf",
+      "face": "STIXGeneral Italic",
+      "pairs": 390,
+      "fitted_on": 52,
+      "median_units": 17.0,
+      "median_of_stem": 0.21,
+      "within": 71.79,
+      "sign": 56.0,
+      "false_kerns": 8.09,
+      "omitted": 0.35,
+      "omitted_either_side": 0.8,
+      "floor": 44.51,
+      "voice": [
+        1.1,
+        0.95,
+        1.34,
+        1.0,
+        1.12
+      ],
+      "shares": [
+        0.55,
+        0.48,
+        0.6,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 294,
+          "error": [
+            [
+              3.423,
+              3.224
+            ],
+            [
+              5.671,
+              3.38
+            ],
+            [
+              3.944,
+              3.076
+            ]
+          ],
+          "kinds": [
+            [
+              1.071,
+              0.832
+            ],
+            [
+              1.132,
+              0.364
+            ],
+            [
+              1.636,
+              1.592
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.508,
+              0.439
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/STIXTwoMath.otf",
+      "face": "STIX Two Math Regular",
+      "pairs": 2661,
+      "fitted_on": 308,
+      "median_units": 15.0,
+      "median_of_stem": 0.18,
+      "within": 78.24,
+      "sign": 50.35,
+      "false_kerns": 1.43,
+      "omitted": 0.15,
+      "omitted_either_side": 0.15,
+      "floor": 3.34,
+      "voice": [
+        1.42,
+        1.2,
+        1.54,
+        1.0,
+        0.88
+      ],
+      "shares": [
+        0.71,
+        0.6,
+        0.69,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 343,
+          "error": [
+            [
+              1.826,
+              1.626
+            ],
+            [
+              4.318,
+              3.092
+            ],
+            [
+              6.465,
+              3.458
+            ]
+          ],
+          "kinds": [
+            [
+              1.718,
+              0.915
+            ],
+            [
+              1.032,
+              0.654
+            ],
+            [
+              0.575,
+              0.621
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.879,
+              0.535
+            ]
+          ]
+        },
+        {
+          "script": "cyrillic",
+          "kerned_gaps": 321,
+          "error": [
+            [
+              1.92,
+              2.038
+            ],
+            [
+              4.411,
+              4.163
+            ],
+            [
+              6.053,
+              4.912
+            ]
+          ],
+          "kinds": [
+            [
+              1.7,
+              1.392
+            ],
+            [
+              1.076,
+              0.941
+            ],
+            [
+              0.738,
+              0.855
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.614,
+              0.516
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/STIXTwoText-Italic.ttf",
+      "face": "STIX Two Text Italic",
+      "pairs": 2695,
+      "fitted_on": 304,
+      "median_units": 20.0,
+      "median_of_stem": 0.25,
+      "within": 73.58,
+      "sign": 44.05,
+      "false_kerns": 1.66,
+      "omitted": 0.13,
+      "omitted_either_side": 0.13,
+      "floor": 10.05,
+      "voice": [
+        1.52,
+        1.19,
+        1.0,
+        1.0,
+        0.84
+      ],
+      "shares": [
+        0.76,
+        0.6,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 345,
+          "error": [
+            [
+              1.086,
+              1.051
+            ],
+            [
+              3.791,
+              2.073
+            ],
+            [
+              6.273,
+              3.936
+            ]
+          ],
+          "kinds": [
+            [
+              1.68,
+              1.087
+            ],
+            [
+              1.028,
+              0.432
+            ],
+            [
+              0.192,
+              0.308
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.817,
+              0.527
+            ]
+          ]
+        },
+        {
+          "script": "cyrillic",
+          "kerned_gaps": 296,
+          "error": [
+            [
+              1.689,
+              1.708
+            ],
+            [
+              3.723,
+              2.693
+            ],
+            [
+              6.03,
+              4.569
+            ]
+          ],
+          "kinds": [
+            [
+              1.745,
+              1.335
+            ],
+            [
+              0.856,
+              0.482
+            ],
+            [
+              0.761,
+              0.77
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.452,
+              0.404
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/STIXTwoText.ttf",
+      "face": "STIX Two Text Regular",
+      "pairs": 2665,
+      "fitted_on": 308,
+      "median_units": 15.0,
+      "median_of_stem": 0.18,
+      "within": 78.01,
+      "sign": 50.1,
+      "false_kerns": 1.46,
+      "omitted": 0.1,
+      "omitted_either_side": 0.1,
+      "floor": 3.33,
+      "voice": [
+        1.42,
+        1.22,
+        1.53,
+        1.0,
+        0.88
+      ],
+      "shares": [
+        0.71,
+        0.61,
+        0.69,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 343,
+          "error": [
+            [
+              1.826,
+              1.626
+            ],
+            [
+              4.318,
+              3.097
+            ],
+            [
+              6.465,
+              3.449
+            ]
+          ],
+          "kinds": [
+            [
+              1.718,
+              0.917
+            ],
+            [
+              1.032,
+              0.656
+            ],
+            [
+              0.575,
+              0.621
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.879,
+              0.53
+            ]
+          ]
+        },
+        {
+          "script": "cyrillic",
+          "kerned_gaps": 321,
+          "error": [
+            [
+              1.92,
+              2.038
+            ],
+            [
+              4.411,
+              4.163
+            ],
+            [
+              6.053,
+              4.913
+            ]
+          ],
+          "kinds": [
+            [
+              1.7,
+              1.392
+            ],
+            [
+              1.076,
+              0.941
+            ],
+            [
+              0.738,
+              0.855
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.614,
+              0.516
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Seravek.ttc",
+      "face": "Seravek Regular",
+      "pairs": 1358,
+      "fitted_on": 146,
+      "median_units": 13.0,
+      "median_of_stem": 0.14,
+      "within": 87.7,
+      "sign": 65.69,
+      "false_kerns": 2.81,
+      "omitted": 0.43,
+      "omitted_either_side": 0.69,
+      "floor": 32.68,
+      "voice": [
+        0.78,
+        0.94,
+        0.33,
+        1.0,
+        0.88
+      ],
+      "shares": [
+        0.39,
+        0.47,
+        0.15,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 497,
+          "error": [
+            [
+              1.858,
+              1.476
+            ],
+            [
+              3.551,
+              1.763
+            ],
+            [
+              5.348,
+              2.403
+            ]
+          ],
+          "kinds": [
+            [
+              1.33,
+              0.599
+            ],
+            [
+              0.765,
+              0.255
+            ],
+            [
+              0.578,
+              0.578
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.913,
+              0.448
+            ]
+          ]
+        },
+        {
+          "script": "cyrillic",
+          "kerned_gaps": 160,
+          "error": [
+            [
+              2.226,
+              2.043
+            ],
+            [
+              3.474,
+              2.272
+            ],
+            [
+              4.732,
+              2.313
+            ]
+          ],
+          "kinds": [
+            [
+              1.304,
+              0.627
+            ],
+            [
+              0.651,
+              0.271
+            ],
+            [
+              1.014,
+              0.95
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.508,
+              0.362
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/SignPainter.ttc",
+      "face": "SignPainter HouseScript",
+      "pairs": 2172,
+      "fitted_on": 245,
+      "median_units": 30.0,
+      "median_of_stem": 0.53,
+      "within": 51.34,
+      "sign": 53.99,
+      "false_kerns": 24.06,
+      "omitted": 4.76,
+      "omitted_either_side": 5.29,
+      "floor": 36.88,
+      "voice": [
+        1.0,
+        0.57,
+        0.64,
+        1.0,
+        0.77
+      ],
+      "shares": [
+        0.5,
+        0.28,
+        0.29,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 901,
+          "error": [
+            [
+              3.004,
+              9.361
+            ],
+            [
+              11.983,
+              17.94
+            ],
+            [
+              25.09,
+              20.543
+            ]
+          ],
+          "kinds": [
+            [
+              6.152,
+              5.68
+            ],
+            [
+              3.458,
+              3.48
+            ],
+            [
+              0.798,
+              0.919
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              2.95,
+              5.869
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Sinhala MN.ttc",
+      "face": "Sinhala MN Regular",
+      "pairs": 167,
+      "fitted_on": 24,
+      "median_units": 29.0,
+      "median_of_stem": 0.14,
+      "within": 69.46,
+      "sign": 67.03,
+      "false_kerns": 2.97,
+      "omitted": 0.17,
+      "omitted_either_side": 0.17,
+      "floor": 18.1,
+      "voice": [
+        0.97,
+        1.35,
+        1.0,
+        1.0,
+        0.95
+      ],
+      "shares": [
+        0.49,
+        0.68,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 168,
+          "error": [
+            [
+              2.201,
+              2.042
+            ],
+            [
+              4.377,
+              2.889
+            ],
+            [
+              5.851,
+              2.373
+            ]
+          ],
+          "kinds": [
+            [
+              1.501,
+              0.588
+            ],
+            [
+              0.925,
+              0.451
+            ],
+            [
+              0.582,
+              0.614
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.135,
+              0.781
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Sinhala Sangam MN.ttc",
+      "face": "Sinhala Sangam MN Regular",
+      "pairs": 98,
+      "fitted_on": 17,
+      "median_units": 31.0,
+      "median_of_stem": 0.2,
+      "within": 85.71,
+      "sign": 91.18,
+      "false_kerns": 5.43,
+      "omitted": 0.26,
+      "omitted_either_side": 0.26,
+      "floor": 27.16,
+      "voice": [
+        1.16,
+        1.12,
+        1.0,
+        1.0,
+        1.58
+      ],
+      "shares": [
+        0.58,
+        0.56,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 82,
+          "error": [
+            [
+              1.473,
+              1.233
+            ],
+            [
+              3.413,
+              2.043
+            ],
+            [
+              6.03,
+              2.72
+            ]
+          ],
+          "kinds": [
+            [
+              1.665,
+              0.664
+            ],
+            [
+              0.849,
+              0.429
+            ],
+            [
+              0.385,
+              0.385
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.74,
+              0.521
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/SukhumvitSet.ttc",
+      "face": "Sukhumvit Set Thin",
+      "pairs": 702,
+      "fitted_on": 93,
+      "median_units": 11.0,
+      "median_of_stem": 0.24,
+      "within": 83.9,
+      "sign": 39.13,
+      "false_kerns": 5.47,
+      "omitted": 0.0,
+      "omitted_either_side": 0.0,
+      "floor": 2.5,
+      "voice": [
+        0.89,
+        0.37,
+        0.59,
+        0.99,
+        2.11
+      ],
+      "shares": [
+        0.45,
+        0.19,
+        0.27,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 242,
+          "error": [
+            [
+              1.356,
+              1.711
+            ],
+            [
+              2.356,
+              2.491
+            ],
+            [
+              4.244,
+              2.875
+            ]
+          ],
+          "kinds": [
+            [
+              1.394,
+              0.598
+            ],
+            [
+              0.561,
+              0.449
+            ],
+            [
+              0.619,
+              0.619
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.078,
+              0.693
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/SuperClarendon.ttc",
+      "face": "Superclarendon Regular",
+      "pairs": 633,
+      "fitted_on": 64,
+      "median_units": 33.0,
+      "median_of_stem": 0.25,
+      "within": 50.24,
+      "sign": 49.33,
+      "false_kerns": 7.29,
+      "omitted": 0.89,
+      "omitted_either_side": 1.28,
+      "floor": 40.66,
+      "voice": [
+        1.94,
+        1.52,
+        2.07,
+        1.0,
+        1.73
+      ],
+      "shares": [
+        0.97,
+        0.76,
+        0.93,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 252,
+          "error": [
+            [
+              6.347,
+              5.813
+            ],
+            [
+              8.597,
+              6.681
+            ],
+            [
+              12.786,
+              8.383
+            ]
+          ],
+          "kinds": [
+            [
+              3.424,
+              2.256
+            ],
+            [
+              1.304,
+              0.79
+            ],
+            [
+              2.674,
+              2.674
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.843,
+              1.239
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Tahoma.ttf",
+      "face": "Tahoma Normal",
+      "pairs": 472,
+      "fitted_on": 62,
+      "median_units": 29.0,
+      "median_of_stem": 0.15,
+      "within": 76.69,
+      "sign": 63.86,
+      "false_kerns": 5.56,
+      "omitted": 0.61,
+      "omitted_either_side": 0.93,
+      "floor": 37.23,
+      "voice": [
+        0.47,
+        1.5,
+        0.51,
+        1.0,
+        1.01
+      ],
+      "shares": [
+        0.24,
+        0.75,
+        0.23,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 253,
+          "error": [
+            [
+              1.653,
+              1.131
+            ],
+            [
+              4.197,
+              2.332
+            ],
+            [
+              4.468,
+              2.605
+            ]
+          ],
+          "kinds": [
+            [
+              0.928,
+              0.657
+            ],
+            [
+              1.001,
+              0.516
+            ],
+            [
+              0.374,
+              0.415
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.136,
+              0.435
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Tamil MN.ttc",
+      "face": "Tamil MN Regular",
+      "pairs": 167,
+      "fitted_on": 24,
+      "median_units": 29.0,
+      "median_of_stem": 0.14,
+      "within": 68.86,
+      "sign": 68.13,
+      "false_kerns": 2.97,
+      "omitted": 0.17,
+      "omitted_either_side": 0.17,
+      "floor": 18.1,
+      "voice": [
+        0.98,
+        1.35,
+        1.0,
+        1.0,
+        0.95
+      ],
+      "shares": [
+        0.49,
+        0.68,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 168,
+          "error": [
+            [
+              2.195,
+              2.035
+            ],
+            [
+              4.374,
+              2.894
+            ],
+            [
+              5.869,
+              2.367
+            ]
+          ],
+          "kinds": [
+            [
+              1.507,
+              0.587
+            ],
+            [
+              0.925,
+              0.453
+            ],
+            [
+              0.577,
+              0.61
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.137,
+              0.783
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Tamil Sangam MN.ttc",
+      "face": "Tamil Sangam MN Regular",
+      "pairs": 858,
+      "fitted_on": 94,
+      "median_units": 24.0,
+      "median_of_stem": 0.16,
+      "within": 80.89,
+      "sign": 74.66,
+      "false_kerns": 0.38,
+      "omitted": 0.68,
+      "omitted_either_side": 0.68,
+      "floor": 11.38,
+      "voice": [
+        0.61,
+        0.88,
+        0.74,
+        1.29,
+        0.74
+      ],
+      "shares": [
+        0.31,
+        0.44,
+        0.33,
+        0.32
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 329,
+          "error": [
+            [
+              2.114,
+              1.872
+            ],
+            [
+              3.811,
+              2.061
+            ],
+            [
+              4.773,
+              2.47
+            ]
+          ],
+          "kinds": [
+            [
+              1.272,
+              0.631
+            ],
+            [
+              0.839,
+              0.296
+            ],
+            [
+              0.867,
+              0.851
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.588,
+              0.355
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Times New Roman Bold Italic.ttf",
+      "face": "Times New Roman Bold Italic",
+      "pairs": 481,
+      "fitted_on": 53,
+      "median_units": 42.0,
+      "median_of_stem": 0.15,
+      "within": 66.94,
+      "sign": 71.64,
+      "false_kerns": 9.4,
+      "omitted": 0.5,
+      "omitted_either_side": 0.71,
+      "floor": 41.78,
+      "voice": [
+        1.35,
+        1.16,
+        1.0,
+        1.0,
+        1.39
+      ],
+      "shares": [
+        0.68,
+        0.58,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 74,
+          "error": [
+            [
+              0.546,
+              0.591
+            ],
+            [
+              3.631,
+              2.172
+            ],
+            [
+              3.807,
+              1.752
+            ]
+          ],
+          "kinds": [
+            [
+              0.931,
+              0.394
+            ],
+            [
+              1.142,
+              0.602
+            ],
+            [
+              0.012,
+              0.061
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.577,
+              0.448
+            ]
+          ]
+        },
+        {
+          "script": "cyrillic",
+          "kerned_gaps": 271,
+          "error": [
+            [
+              4.734,
+              4.724
+            ],
+            [
+              5.156,
+              4.588
+            ],
+            [
+              6.514,
+              5.104
+            ]
+          ],
+          "kinds": [
+            [
+              2.084,
+              1.604
+            ],
+            [
+              0.636,
+              0.435
+            ],
+            [
+              2.552,
+              2.554
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.196,
+              0.212
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Times New Roman Bold.ttf",
+      "face": "Times New Roman Bold",
+      "pairs": 524,
+      "fitted_on": 55,
+      "median_units": 33.0,
+      "median_of_stem": 0.11,
+      "within": 79.96,
+      "sign": 83.7,
+      "false_kerns": 9.32,
+      "omitted": 0.89,
+      "omitted_either_side": 1.09,
+      "floor": 48.0,
+      "voice": [
+        1.5,
+        1.44,
+        2.14,
+        1.0,
+        1.18
+      ],
+      "shares": [
+        0.75,
+        0.72,
+        0.96,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 79,
+          "error": [
+            [
+              1.015,
+              0.79
+            ],
+            [
+              3.721,
+              2.093
+            ],
+            [
+              4.978,
+              2.915
+            ]
+          ],
+          "kinds": [
+            [
+              1.364,
+              0.85
+            ],
+            [
+              1.03,
+              0.502
+            ],
+            [
+              0.244,
+              0.262
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.599,
+              0.317
+            ]
+          ]
+        },
+        {
+          "script": "cyrillic",
+          "kerned_gaps": 291,
+          "error": [
+            [
+              5.079,
+              4.636
+            ],
+            [
+              6.32,
+              4.699
+            ],
+            [
+              8.139,
+              5.798
+            ]
+          ],
+          "kinds": [
+            [
+              2.508,
+              1.722
+            ],
+            [
+              0.913,
+              0.469
+            ],
+            [
+              2.617,
+              2.543
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.475,
+              0.31
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Times New Roman Italic.ttf",
+      "face": "Times New Roman Italic",
+      "pairs": 499,
+      "fitted_on": 58,
+      "median_units": 37.0,
+      "median_of_stem": 0.24,
+      "within": 69.34,
+      "sign": 63.37,
+      "false_kerns": 9.23,
+      "omitted": 0.52,
+      "omitted_either_side": 0.69,
+      "floor": 47.16,
+      "voice": [
+        0.87,
+        1.04,
+        2.62,
+        1.0,
+        1.37
+      ],
+      "shares": [
+        0.44,
+        0.52,
+        1.18,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 82,
+          "error": [
+            [
+              1.745,
+              1.693
+            ],
+            [
+              4.941,
+              3.122
+            ],
+            [
+              3.506,
+              2.332
+            ]
+          ],
+          "kinds": [
+            [
+              0.855,
+              0.528
+            ],
+            [
+              1.221,
+              0.575
+            ],
+            [
+              0.566,
+              0.625
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.755,
+              0.655
+            ]
+          ]
+        },
+        {
+          "script": "cyrillic",
+          "kerned_gaps": 278,
+          "error": [
+            [
+              4.843,
+              4.83
+            ],
+            [
+              5.228,
+              4.827
+            ],
+            [
+              6.4,
+              5.077
+            ]
+          ],
+          "kinds": [
+            [
+              2.046,
+              1.603
+            ],
+            [
+              0.624,
+              0.479
+            ],
+            [
+              2.625,
+              2.623
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.196,
+              0.206
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Times New Roman.ttf",
+      "face": "Times New Roman Regular",
+      "pairs": 527,
+      "fitted_on": 51,
+      "median_units": 31.0,
+      "median_of_stem": 0.19,
+      "within": 81.59,
+      "sign": 84.06,
+      "false_kerns": 9.98,
+      "omitted": 0.99,
+      "omitted_either_side": 1.25,
+      "floor": 46.08,
+      "voice": [
+        1.25,
+        1.29,
+        1.82,
+        1.0,
+        1.16
+      ],
+      "shares": [
+        0.63,
+        0.65,
+        0.82,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 77,
+          "error": [
+            [
+              0.576,
+              0.449
+            ],
+            [
+              3.431,
+              1.28
+            ],
+            [
+              5.746,
+              2.953
+            ]
+          ],
+          "kinds": [
+            [
+              1.599,
+              0.863
+            ],
+            [
+              1.06,
+              0.292
+            ],
+            [
+              0.018,
+              0.04
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.574,
+              0.366
+            ]
+          ]
+        },
+        {
+          "script": "cyrillic",
+          "kerned_gaps": 291,
+          "error": [
+            [
+              5.683,
+              5.101
+            ],
+            [
+              7.13,
+              5.178
+            ],
+            [
+              8.017,
+              5.491
+            ]
+          ],
+          "kinds": [
+            [
+              2.468,
+              1.581
+            ],
+            [
+              1.046,
+              0.505
+            ],
+            [
+              2.954,
+              2.758
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.475,
+              0.413
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Trattatello.ttf",
+      "face": "Trattatello Regular",
+      "pairs": 462,
+      "fitted_on": 53,
+      "median_units": 14.0,
+      "median_of_stem": 0.14,
+      "within": 83.33,
+      "sign": 33.33,
+      "false_kerns": 4.71,
+      "omitted": 0.02,
+      "omitted_either_side": 0.04,
+      "floor": 4.55,
+      "voice": [
+        0.61,
+        0.65,
+        1.0,
+        1.0,
+        0.34
+      ],
+      "shares": [
+        0.31,
+        0.33,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 269,
+          "error": [
+            [
+              1.048,
+              4.861
+            ],
+            [
+              4.79,
+              6.355
+            ],
+            [
+              3.431,
+              4.777
+            ]
+          ],
+          "kinds": [
+            [
+              1.069,
+              1.018
+            ],
+            [
+              1.497,
+              1.18
+            ],
+            [
+              0.331,
+              1.904
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.193,
+              1.23
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Trebuchet MS Bold Italic.ttf",
+      "face": "Trebuchet MS Bold Italic",
+      "pairs": 79,
+      "fitted_on": 11,
+      "median_units": 49.0,
+      "median_of_stem": 0.19,
+      "within": 68.35,
+      "sign": 84.62,
+      "false_kerns": 8.36,
+      "omitted": 0.24,
+      "omitted_either_side": 0.41,
+      "floor": 39.33,
+      "voice": [
+        1.0,
+        1.47,
+        1.0,
+        1.0,
+        1.62
+      ],
+      "shares": [
+        0.5,
+        0.74,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 69,
+          "error": [
+            [
+              0.899,
+              0.675
+            ],
+            [
+              4.093,
+              2.1
+            ],
+            [
+              7.484,
+              3.611
+            ]
+          ],
+          "kinds": [
+            [
+              1.928,
+              0.953
+            ],
+            [
+              1.168,
+              0.511
+            ],
+            [
+              0.029,
+              0.036
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.034,
+              0.628
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Trebuchet MS Bold.ttf",
+      "face": "Trebuchet MS Bold",
+      "pairs": 89,
+      "fitted_on": 13,
+      "median_units": 40.0,
+      "median_of_stem": 0.15,
+      "within": 66.29,
+      "sign": 76.32,
+      "false_kerns": 6.13,
+      "omitted": 0.12,
+      "omitted_either_side": 0.24,
+      "floor": 28.09,
+      "voice": [
+        1.0,
+        1.38,
+        1.0,
+        1.0,
+        1.09
+      ],
+      "shares": [
+        0.5,
+        0.69,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 81,
+          "error": [
+            [
+              0.975,
+              0.599
+            ],
+            [
+              4.088,
+              2.081
+            ],
+            [
+              5.49,
+              2.685
+            ]
+          ],
+          "kinds": [
+            [
+              1.436,
+              0.81
+            ],
+            [
+              1.148,
+              0.548
+            ],
+            [
+              0.073,
+              0.093
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.861,
+              0.336
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Trebuchet MS Italic.ttf",
+      "face": "Trebuchet MS Italic",
+      "pairs": 79,
+      "fitted_on": 11,
+      "median_units": 40.0,
+      "median_of_stem": 0.2,
+      "within": 70.89,
+      "sign": 77.78,
+      "false_kerns": 6.22,
+      "omitted": 0.22,
+      "omitted_either_side": 0.38,
+      "floor": 43.9,
+      "voice": [
+        1.0,
+        1.55,
+        1.0,
+        1.0,
+        1.56
+      ],
+      "shares": [
+        0.5,
+        0.78,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 71,
+          "error": [
+            [
+              0.971,
+              0.768
+            ],
+            [
+              3.88,
+              2.194
+            ],
+            [
+              6.985,
+              2.785
+            ]
+          ],
+          "kinds": [
+            [
+              1.81,
+              0.727
+            ],
+            [
+              1.076,
+              0.511
+            ],
+            [
+              0.0,
+              0.005
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.059,
+              0.672
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Trebuchet MS.ttf",
+      "face": "Trebuchet MS Regular",
+      "pairs": 98,
+      "fitted_on": 11,
+      "median_units": 48.0,
+      "median_of_stem": 0.24,
+      "within": 67.35,
+      "sign": 80.0,
+      "false_kerns": 7.89,
+      "omitted": 0.26,
+      "omitted_either_side": 0.48,
+      "floor": 39.6,
+      "voice": [
+        1.0,
+        1.93,
+        1.0,
+        1.0,
+        1.57
+      ],
+      "shares": [
+        0.5,
+        0.97,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 85,
+          "error": [
+            [
+              0.994,
+              0.628
+            ],
+            [
+              4.575,
+              2.938
+            ],
+            [
+              6.763,
+              2.913
+            ]
+          ],
+          "kinds": [
+            [
+              1.698,
+              0.75
+            ],
+            [
+              1.324,
+              0.835
+            ],
+            [
+              0.0,
+              0.022
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.088,
+              0.552
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Verdana.ttf",
+      "face": "Verdana Regular",
+      "pairs": 393,
+      "fitted_on": 50,
+      "median_units": 40.0,
+      "median_of_stem": 0.21,
+      "within": 74.3,
+      "sign": 60.13,
+      "false_kerns": 3.73,
+      "omitted": 0.49,
+      "omitted_either_side": 0.78,
+      "floor": 36.11,
+      "voice": [
+        0.39,
+        1.37,
+        0.41,
+        1.0,
+        1.06
+      ],
+      "shares": [
+        0.2,
+        0.69,
+        0.18,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 201,
+          "error": [
+            [
+              1.385,
+              0.764
+            ],
+            [
+              4.179,
+              2.193
+            ],
+            [
+              4.588,
+              2.645
+            ]
+          ],
+          "kinds": [
+            [
+              0.942,
+              0.675
+            ],
+            [
+              1.052,
+              0.558
+            ],
+            [
+              0.22,
+              0.22
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.169,
+              0.414
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Supplemental/Zapfino.ttf",
+      "face": "Zapfino Regular",
+      "pairs": 395,
+      "fitted_on": 54,
+      "median_units": 20.0,
+      "median_of_stem": 1.4,
+      "within": 41.27,
+      "sign": 65.4,
+      "false_kerns": 41.45,
+      "omitted": 1.17,
+      "omitted_either_side": 1.17,
+      "floor": 14.98,
+      "voice": [
+        1.67,
+        0.9,
+        0.59,
+        1.0,
+        1.07
+      ],
+      "shares": [
+        0.84,
+        0.45,
+        0.27,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 276,
+          "error": [
+            [
+              3.492,
+              10.061
+            ],
+            [
+              9.026,
+              17.893
+            ],
+            [
+              14.14,
+              30.366
+            ]
+          ],
+          "kinds": [
+            [
+              3.049,
+              8.593
+            ],
+            [
+              1.887,
+              3.524
+            ],
+            [
+              0.658,
+              1.688
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              3.292,
+              5.635
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/Times.ttc",
+      "face": "Times Regular",
+      "pairs": 87,
+      "fitted_on": 12,
+      "median_units": 46.0,
+      "median_of_stem": 0.26,
+      "within": 68.97,
+      "sign": 81.71,
+      "false_kerns": 7.56,
+      "omitted": 0.19,
+      "omitted_either_side": 0.37,
+      "floor": 40.43,
+      "voice": [
+        1.0,
+        1.57,
+        1.0,
+        1.0,
+        1.15
+      ],
+      "shares": [
+        0.5,
+        0.79,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 77,
+          "error": [
+            [
+              0.572,
+              0.314
+            ],
+            [
+              3.416,
+              1.133
+            ],
+            [
+              5.729,
+              3.001
+            ]
+          ],
+          "kinds": [
+            [
+              1.594,
+              0.865
+            ],
+            [
+              1.056,
+              0.287
+            ],
+            [
+              0.017,
+              0.025
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.572,
+              0.305
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/ヒラギノ丸ゴ ProN W4.ttc",
+      "face": "Hiragino Maru Gothic Pro W4",
+      "pairs": 130,
+      "fitted_on": 20,
+      "median_units": 10.0,
+      "median_of_stem": 0.11,
+      "within": 92.31,
+      "sign": 96.92,
+      "false_kerns": 10.9,
+      "omitted": 0.13,
+      "omitted_either_side": 0.23,
+      "floor": 22.0,
+      "voice": [
+        1.17,
+        1.12,
+        1.0,
+        1.0,
+        0.9
+      ],
+      "shares": [
+        0.59,
+        0.56,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 60,
+          "error": [
+            [
+              0.331,
+              0.435
+            ],
+            [
+              2.13,
+              1.762
+            ],
+            [
+              6.706,
+              2.516
+            ]
+          ],
+          "kinds": [
+            [
+              1.892,
+              0.773
+            ],
+            [
+              0.658,
+              0.478
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.506,
+              0.321
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/ヒラギノ明朝 ProN.ttc",
+      "face": "Hiragino Mincho ProN W3",
+      "pairs": 144,
+      "fitted_on": 15,
+      "median_units": 10.0,
+      "median_of_stem": 0.12,
+      "within": 84.72,
+      "sign": 88.89,
+      "false_kerns": 8.01,
+      "omitted": 0.0,
+      "omitted_either_side": 0.03,
+      "floor": 6.92,
+      "voice": [
+        1.23,
+        1.05,
+        1.0,
+        1.0,
+        0.9
+      ],
+      "shares": [
+        0.62,
+        0.53,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 69,
+          "error": [
+            [
+              0.441,
+              0.12
+            ],
+            [
+              2.202,
+              0.632
+            ],
+            [
+              5.012,
+              1.152
+            ]
+          ],
+          "kinds": [
+            [
+              1.379,
+              0.31
+            ],
+            [
+              0.653,
+              0.17
+            ],
+            [
+              0.0,
+              0.002
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.519,
+              0.153
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/ヒラギノ角ゴシック W0.ttc",
+      "face": "Hiragino Sans W0",
+      "pairs": 595,
+      "fitted_on": 67,
+      "median_units": 20.0,
+      "median_of_stem": 0.86,
+      "within": 61.85,
+      "sign": 44.65,
+      "false_kerns": 12.74,
+      "omitted": 0.47,
+      "omitted_either_side": 1.14,
+      "floor": 30.98,
+      "voice": [
+        0.73,
+        1.95,
+        1.0,
+        1.0,
+        1.03
+      ],
+      "shares": [
+        0.37,
+        0.98,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 279,
+          "error": [
+            [
+              2.656,
+              2.369
+            ],
+            [
+              5.83,
+              5.26
+            ],
+            [
+              6.286,
+              4.315
+            ]
+          ],
+          "kinds": [
+            [
+              1.614,
+              1.268
+            ],
+            [
+              1.268,
+              1.184
+            ],
+            [
+              0.943,
+              0.932
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              1.099,
+              0.597
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/ヒラギノ角ゴシック W1.ttc",
+      "face": "Hiragino Sans W1",
+      "pairs": 104,
+      "fitted_on": 15,
+      "median_units": 10.0,
+      "median_of_stem": 0.19,
+      "within": 92.31,
+      "sign": 95.19,
+      "false_kerns": 9.77,
+      "omitted": 0.13,
+      "omitted_either_side": 0.25,
+      "floor": 24.37,
+      "voice": [
+        1.0,
+        1.08,
+        1.0,
+        1.0,
+        0.74
+      ],
+      "shares": [
+        0.5,
+        0.54,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 53,
+          "error": [
+            [
+              0.545,
+              0.284
+            ],
+            [
+              2.393,
+              1.367
+            ],
+            [
+              4.099,
+              2.639
+            ]
+          ],
+          "kinds": [
+            [
+              1.062,
+              0.776
+            ],
+            [
+              0.682,
+              0.396
+            ],
+            [
+              0.0,
+              0.025
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.603,
+              0.233
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/ヒラギノ角ゴシック W2.ttc",
+      "face": "Hiragino Sans W2",
+      "pairs": 95,
+      "fitted_on": 13,
+      "median_units": 10.0,
+      "median_of_stem": 0.16,
+      "within": 92.63,
+      "sign": 96.84,
+      "false_kerns": 10.05,
+      "omitted": 0.13,
+      "omitted_either_side": 0.25,
+      "floor": 24.07,
+      "voice": [
+        1.0,
+        1.12,
+        1.0,
+        1.0,
+        0.74
+      ],
+      "shares": [
+        0.5,
+        0.56,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 49,
+          "error": [
+            [
+              0.33,
+              0.482
+            ],
+            [
+              2.238,
+              1.647
+            ],
+            [
+              4.322,
+              2.517
+            ]
+          ],
+          "kinds": [
+            [
+              1.15,
+              0.726
+            ],
+            [
+              0.697,
+              0.416
+            ],
+            [
+              0.0,
+              0.01
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.45,
+              0.397
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/ヒラギノ角ゴシック W3.ttc",
+      "face": "Hiragino Sans W3",
+      "pairs": 145,
+      "fitted_on": 18,
+      "median_units": 10.0,
+      "median_of_stem": 0.13,
+      "within": 91.03,
+      "sign": 95.86,
+      "false_kerns": 9.9,
+      "omitted": 0.13,
+      "omitted_either_side": 0.25,
+      "floor": 22.09,
+      "voice": [
+        1.06,
+        1.21,
+        1.0,
+        1.0,
+        0.75
+      ],
+      "shares": [
+        0.53,
+        0.61,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 66,
+          "error": [
+            [
+              0.408,
+              0.359
+            ],
+            [
+              2.217,
+              1.458
+            ],
+            [
+              5.311,
+              2.503
+            ]
+          ],
+          "kinds": [
+            [
+              1.457,
+              0.734
+            ],
+            [
+              0.664,
+              0.384
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.524,
+              0.322
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/ヒラギノ角ゴシック W4.ttc",
+      "face": "Hiragino Sans W4",
+      "pairs": 131,
+      "fitted_on": 17,
+      "median_units": 10.0,
+      "median_of_stem": 0.11,
+      "within": 90.08,
+      "sign": 93.89,
+      "false_kerns": 10.18,
+      "omitted": 0.1,
+      "omitted_either_side": 0.22,
+      "floor": 20.27,
+      "voice": [
+        1.13,
+        1.19,
+        1.0,
+        1.0,
+        0.77
+      ],
+      "shares": [
+        0.56,
+        0.6,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 62,
+          "error": [
+            [
+              0.339,
+              0.503
+            ],
+            [
+              2.198,
+              1.612
+            ],
+            [
+              5.175,
+              2.275
+            ]
+          ],
+          "kinds": [
+            [
+              1.431,
+              0.636
+            ],
+            [
+              0.687,
+              0.405
+            ],
+            [
+              0.0,
+              0.018
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.453,
+              0.405
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/ヒラギノ角ゴシック W5.ttc",
+      "face": "Hiragino Sans W5",
+      "pairs": 138,
+      "fitted_on": 18,
+      "median_units": 10.0,
+      "median_of_stem": 0.09,
+      "within": 89.13,
+      "sign": 93.48,
+      "false_kerns": 10.17,
+      "omitted": 0.06,
+      "omitted_either_side": 0.22,
+      "floor": 17.95,
+      "voice": [
+        1.05,
+        1.25,
+        1.0,
+        1.0,
+        0.74
+      ],
+      "shares": [
+        0.53,
+        0.63,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 63,
+          "error": [
+            [
+              0.34,
+              0.476
+            ],
+            [
+              2.204,
+              1.671
+            ],
+            [
+              5.376,
+              2.44
+            ]
+          ],
+          "kinds": [
+            [
+              1.498,
+              0.694
+            ],
+            [
+              0.687,
+              0.427
+            ],
+            [
+              0.0,
+              0.007
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.455,
+              0.401
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/ヒラギノ角ゴシック W6.ttc",
+      "face": "Hiragino Sans W6",
+      "pairs": 134,
+      "fitted_on": 17,
+      "median_units": 10.0,
+      "median_of_stem": 0.08,
+      "within": 86.57,
+      "sign": 91.79,
+      "false_kerns": 10.23,
+      "omitted": 0.06,
+      "omitted_either_side": 0.22,
+      "floor": 19.87,
+      "voice": [
+        1.08,
+        1.23,
+        1.0,
+        1.0,
+        0.71
+      ],
+      "shares": [
+        0.54,
+        0.62,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 64,
+          "error": [
+            [
+              0.488,
+              0.352
+            ],
+            [
+              2.358,
+              1.578
+            ],
+            [
+              5.389,
+              2.649
+            ]
+          ],
+          "kinds": [
+            [
+              1.514,
+              0.755
+            ],
+            [
+              0.69,
+              0.435
+            ],
+            [
+              0.0,
+              0.014
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.541,
+              0.322
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/ヒラギノ角ゴシック W7.ttc",
+      "face": "Hiragino Sans W7",
+      "pairs": 109,
+      "fitted_on": 18,
+      "median_units": 15.0,
+      "median_of_stem": 0.09,
+      "within": 87.16,
+      "sign": 97.25,
+      "false_kerns": 10.96,
+      "omitted": 0.06,
+      "omitted_either_side": 0.19,
+      "floor": 23.62,
+      "voice": [
+        1.23,
+        1.37,
+        1.0,
+        1.0,
+        0.78
+      ],
+      "shares": [
+        0.62,
+        0.69,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 58,
+          "error": [
+            [
+              0.621,
+              0.281
+            ],
+            [
+              2.613,
+              1.672
+            ],
+            [
+              4.721,
+              2.38
+            ]
+          ],
+          "kinds": [
+            [
+              1.279,
+              0.676
+            ],
+            [
+              0.731,
+              0.504
+            ],
+            [
+              0.0,
+              0.046
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.641,
+              0.218
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/ヒラギノ角ゴシック W8.ttc",
+      "face": "Hiragino Sans W8",
+      "pairs": 105,
+      "fitted_on": 17,
+      "median_units": 15.0,
+      "median_of_stem": 0.08,
+      "within": 80.0,
+      "sign": 94.29,
+      "false_kerns": 10.82,
+      "omitted": 0.06,
+      "omitted_either_side": 0.16,
+      "floor": 21.31,
+      "voice": [
+        1.32,
+        1.46,
+        1.0,
+        1.0,
+        0.8
+      ],
+      "shares": [
+        0.66,
+        0.73,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 56,
+          "error": [
+            [
+              0.621,
+              0.529
+            ],
+            [
+              2.627,
+              1.855
+            ],
+            [
+              4.522,
+              2.655
+            ]
+          ],
+          "kinds": [
+            [
+              1.234,
+              0.767
+            ],
+            [
+              0.736,
+              0.527
+            ],
+            [
+              0.0,
+              0.167
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.619,
+              0.218
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "font": "/System/Library/Fonts/ヒラギノ角ゴシック W9.ttc",
+      "face": "Hiragino Sans W9",
+      "pairs": 98,
+      "fitted_on": 13,
+      "median_units": 10.0,
+      "median_of_stem": 0.04,
+      "within": 94.9,
+      "sign": 95.92,
+      "false_kerns": 9.69,
+      "omitted": 0.03,
+      "omitted_either_side": 0.06,
+      "floor": 19.82,
+      "voice": [
+        1.14,
+        0.98,
+        1.0,
+        1.0,
+        0.86
+      ],
+      "shares": [
+        0.57,
+        0.49,
+        0.45,
+        0.25
+      ],
+      "text": [
+        {
+          "script": "latin",
+          "kerned_gaps": 54,
+          "error": [
+            [
+              0.653,
+              0.579
+            ],
+            [
+              2.125,
+              1.383
+            ],
+            [
+              4.583,
+              2.091
+            ]
+          ],
+          "kinds": [
+            [
+              1.273,
+              0.65
+            ],
+            [
+              0.549,
+              0.381
+            ],
+            [
+              0.0,
+              0.208
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.631,
+              0.111
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

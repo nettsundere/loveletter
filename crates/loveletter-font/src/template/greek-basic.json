@@ -1,0 +1,1645 @@
+{
+ "name": "greek-basic",
+ "script": "greek",
+ "frame": {
+  "upm": 1000,
+  "x_height": 500,
+  "cap_height": 700,
+  "ascender": 880,
+  "descender": -250,
+  "pen_width": 78
+ },
+ "pen": {
+  "shape": "ellipse",
+  "width": 78,
+  "contrast": 0.1
+ },
+ "rules": {
+  "terminal_default": {
+   "kind": "round"
+  },
+  "stem_scale": 1.0,
+  "hairline_ratio": 1.0,
+  "overshoot": 10.0,
+  "join_thinning": 0.15
+ },
+ "glyphs": [
+  {
+   "name": "Alpha",
+   "unicodes": [
+    "Α"
+   ],
+   "advance": 616,
+   "same_as": "A"
+  },
+  {
+   "name": "Beta",
+   "unicodes": [
+    "Β"
+   ],
+   "advance": 542,
+   "same_as": "B"
+  },
+  {
+   "name": "Gamma",
+   "unicodes": [
+    "Γ"
+   ],
+   "advance": 546,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 101 700 L 101 0",
+     "start": null,
+     "end": null
+    },
+    {
+     "id": "top",
+     "role": "arm",
+     "skeleton": "M 101 660 L 481 660"
+    }
+   ]
+  },
+  {
+   "name": "Delta",
+   "unicodes": [
+    "Δ"
+   ],
+   "advance": 667.9,
+   "strokes": [
+    {
+     "id": "legs",
+     "role": "arm",
+     "skeleton": "M 73.9 0 L 333.9 660 L 593.9 0"
+    },
+    {
+     "id": "base",
+     "role": "arm",
+     "skeleton": "M 63.9 40 L 603.9 40"
+    }
+   ]
+  },
+  {
+   "name": "Epsilon",
+   "unicodes": [
+    "Ε"
+   ],
+   "advance": 560,
+   "same_as": "E"
+  },
+  {
+   "name": "Zeta",
+   "unicodes": [
+    "Ζ"
+   ],
+   "advance": 542,
+   "same_as": "Z"
+  },
+  {
+   "name": "Eta",
+   "unicodes": [
+    "Η"
+   ],
+   "advance": 622,
+   "same_as": "H"
+  },
+  {
+   "name": "Theta",
+   "unicodes": [
+    "Θ"
+   ],
+   "advance": 780,
+   "strokes": [
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M80,350 C80,521.2 218.8,660 390,660 C561.2,660 700,521.2 700,350 C700,178.8 561.2,40 390,40 C218.8,40 80,178.8 80,350 Z"
+    },
+    {
+     "id": "bar",
+     "role": "crossbar",
+     "skeleton": "M250,350 L530,350"
+    }
+   ]
+  },
+  {
+   "name": "Iota",
+   "unicodes": [
+    "Ι"
+   ],
+   "advance": 202,
+   "same_as": "I"
+  },
+  {
+   "name": "Kappa",
+   "unicodes": [
+    "Κ"
+   ],
+   "advance": 578,
+   "same_as": "K"
+  },
+  {
+   "name": "Lambda",
+   "unicodes": [
+    "Λ"
+   ],
+   "advance": 616,
+   "strokes": [
+    {
+     "id": "legs",
+     "role": "arm",
+     "skeleton": "M 68 0 L 308 660 L 548 0",
+     "start": null,
+     "end": null
+    }
+   ]
+  },
+  {
+   "name": "Mu",
+   "unicodes": [
+    "Μ"
+   ],
+   "advance": 700,
+   "same_as": "M"
+  },
+  {
+   "name": "Nu",
+   "unicodes": [
+    "Ν"
+   ],
+   "advance": 630,
+   "same_as": "N"
+  },
+  {
+   "name": "Xi",
+   "unicodes": [
+    "Ξ"
+   ],
+   "advance": 540,
+   "strokes": [
+    {
+     "id": "top",
+     "role": "arm",
+     "skeleton": "M 70 660 L 470 660",
+     "width": {
+      "kind": "keyframes",
+      "keys": [
+       [
+        0.0,
+        1.083
+       ],
+       [
+        1.0,
+        1.083
+       ]
+      ]
+     }
+    },
+    {
+     "id": "mid",
+     "role": "crossbar",
+     "skeleton": "M 130 350 L 410 350",
+     "width": {
+      "kind": "keyframes",
+      "keys": [
+       [
+        0.0,
+        1.083
+       ],
+       [
+        1.0,
+        1.083
+       ]
+      ]
+     }
+    },
+    {
+     "id": "bottom",
+     "role": "arm",
+     "skeleton": "M 70 40 L 470 40",
+     "width": {
+      "kind": "keyframes",
+      "keys": [
+       [
+        0.0,
+        1.083
+       ],
+       [
+        1.0,
+        1.083
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Omicron",
+   "unicodes": [
+    "Ο"
+   ],
+   "advance": 780,
+   "same_as": "O"
+  },
+  {
+   "name": "Pi",
+   "unicodes": [
+    "Π"
+   ],
+   "advance": 622,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "stem",
+     "skeleton": "M 101 700 L 101 0",
+     "start": null,
+     "end": null
+    },
+    {
+     "id": "right",
+     "role": "stem",
+     "skeleton": "M 521 700 L 521 0",
+     "start": null,
+     "end": null
+    },
+    {
+     "id": "top",
+     "role": "arm",
+     "skeleton": "M 101 660 L 521 660"
+    }
+   ]
+  },
+  {
+   "name": "Rho",
+   "unicodes": [
+    "Ρ"
+   ],
+   "advance": 546,
+   "same_as": "P"
+  },
+  {
+   "name": "Sigma",
+   "unicodes": [
+    "Σ"
+   ],
+   "advance": 546,
+   "strokes": [
+    {
+     "id": "zig",
+     "role": "arm",
+     "skeleton": "M 477.1 660 L 67.1 660 L 287.1 350 L 67.1 40 L 477.1 40"
+    }
+   ]
+  },
+  {
+   "name": "Tau",
+   "unicodes": [
+    "Τ"
+   ],
+   "advance": 570,
+   "same_as": "T"
+  },
+  {
+   "name": "Upsilon",
+   "unicodes": [
+    "Υ"
+   ],
+   "advance": 594,
+   "same_as": "Y"
+  },
+  {
+   "name": "Phi",
+   "unicodes": [
+    "Φ"
+   ],
+   "advance": 768,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 384 700 L 384 0",
+     "start": null,
+     "end": null
+    },
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 74 350 C 74 470 204 560 384 560 C 564 560 694 470 694 350 C 694 230 564 140 384 140 C 204 140 74 230 74 350 Z"
+    }
+   ]
+  },
+  {
+   "name": "Chi",
+   "unicodes": [
+    "Χ"
+   ],
+   "advance": 571,
+   "same_as": "X"
+  },
+  {
+   "name": "Psi",
+   "unicodes": [
+    "Ψ"
+   ],
+   "advance": 744,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 372 700 L 372 0",
+     "start": null,
+     "end": null
+    },
+    {
+     "id": "cup",
+     "role": "bowl",
+     "skeleton": "M 82 700 L 82 470 C 82 320 202 240 372 240 C 542 240 662 320 662 470 L 662 700"
+    }
+   ]
+  },
+  {
+   "name": "Omega",
+   "unicodes": [
+    "Ω"
+   ],
+   "advance": 794,
+   "strokes": [
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 287 70 C 167 140 97 250 97 380 C 97 545 227 660 397 660 C 567 660 697 545 697 380 C 697 250 627 140 507 70"
+    },
+    {
+     "id": "left",
+     "role": "arm",
+     "skeleton": "M 77 40 L 287 40"
+    },
+    {
+     "id": "right",
+     "role": "arm",
+     "skeleton": "M 507 40 L 717 40"
+    }
+   ]
+  },
+  {
+   "name": "alpha",
+   "unicodes": [
+    "α"
+   ],
+   "advance": 629,
+   "strokes": [
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M494 500 C471 380 431 250 401 170 C361 70 321 40 256 40 C151 40 84 130 84 250 C84 360 151 460 256 460 C341 460 401 390 431 300 C461 210 481 120 501 60 C513 28 541 24 561 44",
+     "end": {
+      "kind": "round"
+     }
+    }
+   ]
+  },
+  {
+   "name": "beta",
+   "unicodes": [
+    "β"
+   ],
+   "advance": 570,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 101 -250 L 101 570",
+     "start": null,
+     "end": null
+    },
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 101 570 C 101 690 181 750 276 750 C 376 750 436 690 436 610 C 436 530 371 470 266 465 C 401 460 486 380 486 250 C 486 110 396 40 276 40 C 191 40 131 80 101 130"
+    }
+   ]
+  },
+  {
+   "name": "gamma",
+   "unicodes": [
+    "γ"
+   ],
+   "advance": 560,
+   "strokes": [
+    {
+     "id": "v",
+     "role": "arm",
+     "skeleton": "M 70 500 L 280 30 L 490 500",
+     "start": null,
+     "end": null
+    },
+    {
+     "id": "tail",
+     "role": "stem",
+     "skeleton": "M 280 30 L 280 -205",
+     "start": null,
+     "end": null
+    }
+   ]
+  },
+  {
+   "name": "delta",
+   "unicodes": [
+    "δ"
+   ],
+   "advance": 544,
+   "strokes": [
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 82 240 C 82 350 167 440 272 440 C 377 440 462 350 462 240 C 462 130 377 40 272 40 C 167 40 82 130 82 240 Z"
+    },
+    {
+     "id": "neck",
+     "role": "bowl",
+     "skeleton": "M 242 438 C 142 490 122 560 162 615 C 207 680 322 715 422 700"
+    }
+   ]
+  },
+  {
+   "name": "epsilon",
+   "unicodes": [
+    "ε"
+   ],
+   "advance": 513,
+   "strokes": [
+    {
+     "id": "upper",
+     "role": "bowl",
+     "skeleton": "M 434 420 C 384 458 324 470 264 470 C 164 470 109 425 109 362 C 109 298 169 265 264 265 L 324 265"
+    },
+    {
+     "id": "lower",
+     "role": "bowl",
+     "skeleton": "M 324 265 L 254 265 C 154 265 84 218 84 148 C 84 78 154 35 259 35 C 329 35 394 58 439 98"
+    }
+   ]
+  },
+  {
+   "name": "zeta",
+   "unicodes": [
+    "ζ"
+   ],
+   "advance": 464,
+   "strokes": [
+    {
+     "id": "top",
+     "role": "arm",
+     "skeleton": "M 105.1 710 L 415.1 710"
+    },
+    {
+     "id": "body",
+     "role": "bowl",
+     "skeleton": "M 415.1 710 C 225.1 580 85.1 450 85.1 270 C 85.1 125 175.1 75 305.1 55 C 395.1 40 425.1 -5 415.1 -65 C 405.1 -125 350.1 -175 295.1 -205"
+    }
+   ]
+  },
+  {
+   "name": "eta",
+   "unicodes": [
+    "η"
+   ],
+   "advance": 597,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 101 500 L 101 0"
+    },
+    {
+     "id": "arch",
+     "role": "bowl",
+     "skeleton": "M 101 300 C 101 400 180 462 300 462 C 410 462 501 420 501 320 L 501 -250"
+    }
+   ]
+  },
+  {
+   "name": "theta",
+   "unicodes": [
+    "θ"
+   ],
+   "advance": 558,
+   "strokes": [
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 89 375 C 89 580 169 710 279 710 C 389 710 469 580 469 375 C 469 170 389 40 279 40 C 169 40 89 170 89 375 Z"
+    },
+    {
+     "id": "bar",
+     "role": "crossbar",
+     "skeleton": "M 89 375 L 469 375"
+    }
+   ]
+  },
+  {
+   "name": "iota",
+   "unicodes": [
+    "ι"
+   ],
+   "advance": 300,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "bowl",
+     "skeleton": "M 98 500 L 98 120 C 98 60 133 40 193 40 L 233 45",
+     "start": null
+    }
+   ]
+  },
+  {
+   "name": "kappa",
+   "unicodes": [
+    "κ"
+   ],
+   "advance": 500,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 101 500 L 101 0"
+    },
+    {
+     "id": "arm",
+     "role": "arm",
+     "skeleton": "M 101 240 C 180 262 262 330 322 420 C 347 458 372 482 400 500"
+    },
+    {
+     "id": "leg",
+     "role": "arm",
+     "skeleton": "M 215 300 C 300 222 372 112 429 0"
+    }
+   ]
+  },
+  {
+   "name": "lambda",
+   "unicodes": [
+    "λ"
+   ],
+   "advance": 550,
+   "strokes": [
+    {
+     "id": "long",
+     "role": "arm",
+     "skeleton": "M 99.6 710 C 159.6 710 199.6 680 229.6 610 L 479.6 0",
+     "end": null
+    },
+    {
+     "id": "leg",
+     "role": "arm",
+     "skeleton": "M 309.6 420 L 69.6 0",
+     "end": null
+    }
+   ]
+  },
+  {
+   "name": "mu",
+   "unicodes": [
+    "μ"
+   ],
+   "advance": 602,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 101 500 L 101 -250"
+    },
+    {
+     "id": "cup",
+     "role": "bowl",
+     "skeleton": "M 101 200 C 101 100 160 40 270 40 C 385 40 501 70 501 180"
+    },
+    {
+     "id": "right",
+     "role": "stem",
+     "skeleton": "M 501 500 L 501 0"
+    }
+   ]
+  },
+  {
+   "name": "nu",
+   "unicodes": [
+    "ν"
+   ],
+   "advance": 540,
+   "strokes": [
+    {
+     "id": "v",
+     "role": "arm",
+     "skeleton": "M 69.88 500 L 269.88 40 L 469.88 500"
+    }
+   ]
+  },
+  {
+   "name": "xi",
+   "unicodes": [
+    "ξ"
+   ],
+   "advance": 461,
+   "strokes": [
+    {
+     "id": "top",
+     "role": "arm",
+     "skeleton": "M 102.1 710 L 412.1 710"
+    },
+    {
+     "id": "body",
+     "role": "bowl",
+     "skeleton": "M 382.1 710 C 242.1 710 142.1 660 142.1 585 C 142.1 505 222.1 465 322.1 465 C 192.1 465 82.1 400 82.1 280 C 82.1 140 172.1 75 302.1 55 C 392.1 40 422.1 -5 412.1 -65 C 402.1 -125 347.1 -175 292.1 -205"
+    }
+   ]
+  },
+  {
+   "name": "omicron",
+   "unicodes": [
+    "ο"
+   ],
+   "advance": 586,
+   "same_as": "o"
+  },
+  {
+   "name": "pi",
+   "unicodes": [
+    "π"
+   ],
+   "advance": 654,
+   "strokes": [
+    {
+     "id": "top",
+     "role": "arm",
+     "skeleton": "M 67 460 L 587 460"
+    },
+    {
+     "id": "left",
+     "role": "stem",
+     "skeleton": "M 197 460 L 197 0",
+     "start": null,
+     "end": null
+    },
+    {
+     "id": "right",
+     "role": "stem",
+     "skeleton": "M 457 460 L 457 0",
+     "start": null,
+     "end": null
+    }
+   ]
+  },
+  {
+   "name": "rho",
+   "unicodes": [
+    "ρ"
+   ],
+   "advance": 595,
+   "strokes": [
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 92 250 C 92 366 186 460 302 460 C 418 460 512 366 512 250 C 512 134 418 40 302 40 C 186 40 92 134 92 250 Z"
+    },
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 92 250 L 92 -250",
+     "start": null,
+     "end": null
+    }
+   ]
+  },
+  {
+   "name": "sigmafinal",
+   "unicodes": [
+    "ς"
+   ],
+   "advance": 501,
+   "strokes": [
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 432 430 C 382 465 322 472 262 465 C 152 455 82 370 82 260 C 82 150 152 92 262 72 C 362 54 402 22 402 -38 C 402 -108 352 -158 292 -198"
+    }
+   ]
+  },
+  {
+   "name": "sigma",
+   "unicodes": [
+    "σ"
+   ],
+   "advance": 629,
+   "strokes": [
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 82 230 C 82 346 172 440 282 440 C 392 440 472 346 472 230 C 472 114 392 40 282 40 C 172 40 82 114 82 230 Z"
+    },
+    {
+     "id": "bar",
+     "role": "arm",
+     "skeleton": "M 282 460 L 562 460"
+    }
+   ]
+  },
+  {
+   "name": "tau",
+   "unicodes": [
+    "τ"
+   ],
+   "advance": 515,
+   "strokes": [
+    {
+     "id": "bar",
+     "role": "arm",
+     "skeleton": "M 67 460 L 447 460"
+    },
+    {
+     "id": "stem",
+     "role": "bowl",
+     "skeleton": "M 247 460 L 247 120 C 247 60 282 40 342 40 L 382 45"
+    }
+   ]
+  },
+  {
+   "name": "upsilon",
+   "unicodes": [
+    "υ"
+   ],
+   "advance": 559,
+   "strokes": [
+    {
+     "id": "cup",
+     "role": "bowl",
+     "skeleton": "M 94 500 L 94 240 C 94 115 174 40 279 40 C 389 40 469 120 469 260 C 469 360 449 440 424 500",
+     "start": null
+    }
+   ]
+  },
+  {
+   "name": "phi",
+   "unicodes": [
+    "φ"
+   ],
+   "advance": 724,
+   "strokes": [
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 282 460 C 162 440 82 360 82 250 C 82 120 192 40 362 40 C 532 40 642 120 642 250 C 642 380 542 460 442 460 C 402 460 362 430 362 380 L 362 -250"
+    }
+   ]
+  },
+  {
+   "name": "chi",
+   "unicodes": [
+    "χ"
+   ],
+   "advance": 559,
+   "strokes": [
+    {
+     "id": "a",
+     "role": "arm",
+     "skeleton": "M 69.5 500 L 469.5 -210",
+     "start": null,
+     "end": null
+    },
+    {
+     "id": "b",
+     "role": "arm",
+     "skeleton": "M 489.5 500 L 89.5 -210",
+     "start": null,
+     "end": null
+    }
+   ]
+  },
+  {
+   "name": "psi",
+   "unicodes": [
+    "ψ"
+   ],
+   "advance": 738,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 369 620 L 369 -250",
+     "start": null,
+     "end": null
+    },
+    {
+     "id": "cup",
+     "role": "bowl",
+     "skeleton": "M 89 500 L 89 290 C 89 145 209 60 369 60 C 529 60 649 145 649 290 L 649 500",
+     "start": null,
+     "end": null
+    }
+   ]
+  },
+  {
+   "name": "omega",
+   "unicodes": [
+    "ω"
+   ],
+   "advance": 776,
+   "strokes": [
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 178 500 C 118 440 88 360 88 260 C 88 110 158 40 248 40 C 328 40 388 100 388 200 L 388 300"
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 388 300 L 388 200 C 388 100 448 40 528 40 C 618 40 688 110 688 260 C 688 360 658 440 598 500"
+    }
+   ]
+  },
+  {
+   "name": "acutecomb",
+   "unicodes": [
+    "́"
+   ],
+   "advance": 0,
+   "anchors": [
+    {
+     "name": "_top",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "strokes": [
+    {
+     "id": "stroke",
+     "role": "arm",
+     "skeleton": "M 40 150 L -30 40"
+    }
+   ]
+  },
+  {
+   "name": "dieresiscomb",
+   "unicodes": [
+    "̈"
+   ],
+   "advance": 0,
+   "anchors": [
+    {
+     "name": "_top",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "strokes": [
+    {
+     "id": "dot",
+     "role": "stem",
+     "skeleton": "M -70 80 L -70 81",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "dot2",
+     "role": "stem",
+     "skeleton": "M 70 80 L 70 81",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ]
+  },
+  {
+   "name": "tonos",
+   "unicodes": [
+    "΄"
+   ],
+   "advance": 184,
+   "strokes": [
+    {
+     "id": "stroke",
+     "role": "arm",
+     "skeleton": "M 128 720 L 68 600"
+    }
+   ]
+  },
+  {
+   "name": "alphatonos",
+   "unicodes": [
+    "ά"
+   ],
+   "advance": 601,
+   "components": [
+    {
+     "base": "alpha",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "acutecomb",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "epsilontonos",
+   "unicodes": [
+    "έ"
+   ],
+   "advance": 513,
+   "components": [
+    {
+     "base": "epsilon",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "acutecomb",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "etatonos",
+   "unicodes": [
+    "ή"
+   ],
+   "advance": 596,
+   "components": [
+    {
+     "base": "eta",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "acutecomb",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "iotatonos",
+   "unicodes": [
+    "ί"
+   ],
+   "advance": 300,
+   "components": [
+    {
+     "base": "iota",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "acutecomb",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "omicrontonos",
+   "unicodes": [
+    "ό"
+   ],
+   "advance": 586,
+   "components": [
+    {
+     "base": "omicron",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "acutecomb",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "upsilontonos",
+   "unicodes": [
+    "ύ"
+   ],
+   "advance": 559,
+   "components": [
+    {
+     "base": "upsilon",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "acutecomb",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "omegatonos",
+   "unicodes": [
+    "ώ"
+   ],
+   "advance": 776,
+   "components": [
+    {
+     "base": "omega",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "acutecomb",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Alphatonos",
+   "unicodes": [
+    "Ά"
+   ],
+   "advance": 697,
+   "components": [
+    {
+     "base": "tonos",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "Alpha",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      81.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Epsilontonos",
+   "unicodes": [
+    "Έ"
+   ],
+   "advance": 730,
+   "components": [
+    {
+     "base": "tonos",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "Epsilon",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      170.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Etatonos",
+   "unicodes": [
+    "Ή"
+   ],
+   "advance": 792,
+   "components": [
+    {
+     "base": "tonos",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "Eta",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      170.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Iotatonos",
+   "unicodes": [
+    "Ί"
+   ],
+   "advance": 372,
+   "components": [
+    {
+     "base": "tonos",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "Iota",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      170.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Omicrontonos",
+   "unicodes": [
+    "Ό"
+   ],
+   "advance": 930,
+   "components": [
+    {
+     "base": "tonos",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "Omicron",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      150.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Upsilontonos",
+   "unicodes": [
+    "Ύ"
+   ],
+   "advance": 764,
+   "components": [
+    {
+     "base": "tonos",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "Upsilon",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      170.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Omegatonos",
+   "unicodes": [
+    "Ώ"
+   ],
+   "advance": 944,
+   "components": [
+    {
+     "base": "tonos",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "Omega",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      150.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "iotadieresis",
+   "unicodes": [
+    "ϊ"
+   ],
+   "advance": 300,
+   "components": [
+    {
+     "base": "iota",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "dieresiscomb",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "upsilondieresis",
+   "unicodes": [
+    "ϋ"
+   ],
+   "advance": 559,
+   "components": [
+    {
+     "base": "upsilon",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "dieresiscomb",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "iotadieresistonos",
+   "unicodes": [
+    "ΐ"
+   ],
+   "advance": 300,
+   "components": [
+    {
+     "base": "iota",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "dieresiscomb",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "acutecomb",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "upsilondieresistonos",
+   "unicodes": [
+    "ΰ"
+   ],
+   "advance": 559,
+   "components": [
+    {
+     "base": "upsilon",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "dieresiscomb",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "acutecomb",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Iotadieresis",
+   "unicodes": [
+    "Ϊ"
+   ],
+   "advance": 202,
+   "components": [
+    {
+     "base": "Iota",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "dieresiscomb",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Upsilondieresis",
+   "unicodes": [
+    "Ϋ"
+   ],
+   "advance": 594,
+   "components": [
+    {
+     "base": "Upsilon",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "dieresiscomb",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "anoteleia",
+   "unicodes": [
+    "·"
+   ],
+   "advance": 159,
+   "strokes": [
+    {
+     "id": "dot",
+     "role": "stem",
+     "skeleton": "M 79.5 420 L 79.5 421",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ]
+  },
+  {
+   "name": "periodcentered",
+   "unicodes": [
+    "·"
+   ],
+   "advance": 159,
+   "strokes": [
+    {
+     "id": "dot",
+     "role": "stem",
+     "skeleton": "M 79.5 280 L 79.5 281",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ]
+  },
+  {
+   "name": "questiongreek",
+   "unicodes": [
+    ";"
+   ],
+   "advance": 172,
+   "strokes": [
+    {
+     "id": "dot2",
+     "role": "stem",
+     "skeleton": "M 85 420 L 85 421",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "tail",
+     "role": "stem",
+     "skeleton": "M 95 50 C 100 -10 75 -60 35 -100",
+     "start": {
+      "kind": "round"
+     }
+    }
+   ]
+  }
+ ]
+}

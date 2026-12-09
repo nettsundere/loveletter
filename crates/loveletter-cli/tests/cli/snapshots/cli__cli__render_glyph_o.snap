@@ -1,0 +1,14 @@
+---
+source: crates/loveletter-cli/tests/cli/cli.rs
+expression: result
+---
+{
+  "background": null,
+  "commands": 1,
+  "foreground": null,
+  "height": 256,
+  "outline_sha": "d88907e0c6cad5b2",
+  "path": "[path]",
+  "sha256": "571fed37633f0e2a167f64fc48307a7655055ca766e10e727fdeb7fde5d58bc0",
+  "width": 151
+}

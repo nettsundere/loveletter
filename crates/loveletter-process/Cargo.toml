@@ -1,0 +1,27 @@
+[package]
+name = "loveletter-process"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "Ask the operating system for loveletter: stop a command with everything it started, hear a request to stop, run a command line through the platform's shell, and find installed faces with the platform's font service"
+
+[target.'cfg(unix)'.dependencies]
+rustix.workspace = true
+signal-hook.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { workspace = true, features = [
+  "Win32_Foundation",
+  "Win32_Security",
+  "Win32_System_Console",
+  "Win32_System_Diagnostics_ToolHelp",
+  "Win32_System_JobObjects",
+  "Win32_System_Threading",
+] }
+windows = { workspace = true, features = ["Win32_Graphics_DirectWrite"] }
+
+[lints]
+workspace = true

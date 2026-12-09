@@ -1,0 +1,40 @@
+[alias]
+# xtask builds in `target/xtask` of the checkout that runs it, apart from
+# CARGO_TARGET_DIR. So a gate never waits for the builds in `target/debug`,
+# and each worktree runs its own xtask, never one uplifted from another.
+# The path is read from the current folder: run `cargo xtask` from the root.
+xtask = "run -q -p xtask --target-dir target/xtask --"
+
+# Windows builds with llvm-mingw, the open-source LLVM toolchain, so no
+# Microsoft build tools are needed. Put its `bin` folder on the PATH: these
+# are the names of its linker, C compiler and archiver, on a Mac and in
+# Windows alike. rustc and the cc crate pick the same names by themselves;
+# the lines say so where a person reads them. The C runtime is linked into
+# each program, so a program needs no DLL of llvm-mingw's (libunwind.dll)
+# beside it, only the ones that Windows has.
+#
+# A Windows program's main thread gets the stack that the program's header
+# asks for, 1 MB unless the linker says otherwise; macOS and Linux give a
+# main thread 8 MB. A debug build's command parser needs more than 2 MB, so
+# without the larger stack the CLI ended before it answered anything. Each
+# Windows program asks for 8 MB, as on the other systems.
+# Every program built for this Mac starts through tools/test-note.sh, which
+# notes the cargo that runs it beside the gates' notes, and names the other
+# heavy runs when there are any (item 372). A path with a slash is read from
+# the folder that holds `.cargo`.
+[target.aarch64-apple-darwin]
+runner = "tools/test-note.sh"
+
+[target.aarch64-pc-windows-gnullvm]
+linker = "aarch64-w64-mingw32-clang"
+rustflags = ["-C", "target-feature=+crt-static", "-C", "link-arg=-Wl,--stack,8388608"]
+
+[target.x86_64-pc-windows-gnullvm]
+linker = "x86_64-w64-mingw32-clang"
+rustflags = ["-C", "target-feature=+crt-static", "-C", "link-arg=-Wl,--stack,8388608"]
+
+[env]
+CC_aarch64_pc_windows_gnullvm = "aarch64-w64-mingw32-clang"
+CC_x86_64_pc_windows_gnullvm = "x86_64-w64-mingw32-clang"
+AR_aarch64_pc_windows_gnullvm = "llvm-ar"
+AR_x86_64_pc_windows_gnullvm = "llvm-ar"

@@ -1,0 +1,46 @@
+---
+source: crates/loveletter-cli/tests/cli/cli.rs
+expression: problems
+---
+{
+  "problems": [
+    {
+      "code": "zero_advance",
+      "fix": "glyph set-advance",
+      "glyph": "a",
+      "message": "advance is 0"
+    },
+    {
+      "code": "no_unicode",
+      "fix": "glyph set-unicodes",
+      "glyph": "a",
+      "message": "no code point"
+    },
+    {
+      "code": "duplicate_unicode",
+      "fix": "glyph set-unicodes",
+      "glyph": "b",
+      "message": "U+0061 is used by b, c"
+    }
+  ],
+  "warnings": [
+    {
+      "code": "no_copyright",
+      "fix": "font set-info --copyright 'Copyright (c) 2026, Your Name'",
+      "glyph": "",
+      "message": "the font names no copyright: say who made it and when"
+    },
+    {
+      "code": "no_license",
+      "fix": "font set-info --license 'SIL Open Font License 1.1'",
+      "glyph": "",
+      "message": "the font names no licence: say how it may be used"
+    },
+    {
+      "code": "no_version",
+      "fix": "font set-info --version '1.000'",
+      "glyph": "",
+      "message": "the font names no version: say which release this is"
+    }
+  ]
+}

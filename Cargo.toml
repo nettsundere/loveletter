@@ -1,0 +1,224 @@
+[workspace]
+resolver = "3"
+members = [
+  "crates/loveletter-font",
+  "crates/loveletter-format",
+  "crates/loveletter-compile",
+  "crates/loveletter-render",
+  "crates/loveletter-cli",
+  "crates/loveletter-process",
+  "crates/loveletter-ui-ids",
+  "crates/loveletter-ui-text",
+  "crates/loveletter-ocr",
+  "crates/loveletter-ui-macos",
+  "crates/loveletter-ui-gtk",
+  "crates/loveletter-ui-windows",
+  "crates/loveletter-ui-driver",
+  "tests/ui-blackbox",
+  "xtask",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+authors = ["Vladimir \"nettsundere\" Kiselev <nettsundere@gmail.com>"]
+rust-version = "1.98"
+repository = "https://github.com/nettsundere/loveletter"
+
+[workspace.dependencies]
+loveletter-font = { path = "crates/loveletter-font", version = "0.1.0" }
+loveletter-format = { path = "crates/loveletter-format", version = "0.1.0" }
+loveletter-compile = { path = "crates/loveletter-compile", version = "0.1.0" }
+loveletter-render = { path = "crates/loveletter-render", version = "0.1.0" }
+loveletter-ui-ids = { path = "crates/loveletter-ui-ids", version = "0.1.0" }
+loveletter-ui-text = { path = "crates/loveletter-ui-text", version = "0.1.0" }
+loveletter-ui-driver = { path = "crates/loveletter-ui-driver", version = "0.1.0" }
+loveletter-process = { path = "crates/loveletter-process", version = "0.1.0" }
+
+# font
+kurbo = { version = "0.13", features = ["serde"] }
+i_overlay = "9.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = { version = "1.0", features = ["float_roundtrip"] }
+schemars = "1.2"
+thiserror = "2.0"
+anyhow = "1.0"
+fd-lock = "4.0"
+sha2 = "0.11"
+hex = "0.4"
+time = { version = "0.3", features = ["formatting", "parsing", "serde"] }
+# Already in the tree through fontc, with the same features: it reads the
+# machine's time zone (the zone files on Unix, the system's answer on
+# Windows), which `time` refuses to do in a program with threads.
+chrono = { version = "0.4", default-features = false, features = ["std", "clock"] }
+
+# format / compile / render
+norad = { version = "0.19", features = ["rayon"] }
+plist = "1.10"
+fontc = { version = "1.0", default-features = false, features = ["rayon"] }
+# Already in the tree through fontc: tunes every letter's joins at once.
+rayon = "1.12"
+read-fonts = "0.46"
+skrifa = "0.49"
+write-fonts = "0.55"
+tiny-skia = "0.12"
+harfrust = "0.15"
+png = "0.18"
+# Already in the tree through png: compresses a built font's tables as
+# WOFF does, to say what a page would download.
+flate2 = "1.1"
+# Already in the tree through png: the zlib streams a WOFF web font holds.
+miniz_oxide = "0.9"
+# The Brotli stream a WOFF2 web font holds, and the packed changes of a long
+# history: pure Rust (Dropbox's port of Google's encoder), BSD-3-Clause AND
+# MIT, three small crates of its own.
+brotli = "9"
+# Already in the tree through fontc: the Unicode line-break class of each
+# character, so a paragraph wraps Han at any character and Latin at spaces.
+icu_properties = "2.1"
+
+# cli
+clap = { version = "4.6", features = ["derive", "env"] }
+# Already in the tree through tempfile: stops a reader's whole process group
+# and asks a command to stop, without unsafe code.
+rustix = { version = "1.1", features = ["process"] }
+# Lets `font reading read` stop its readers on Ctrl-C and SIGTERM. MIT or
+# Apache-2.0; its two dependencies, libc and signal-hook-registry, are
+# already in the tree.
+signal-hook = { version = "0.4", default-features = false }
+
+# windows
+# Microsoft's own bindings to the Windows API, already in the tree through
+# tempfile, rustix and anstream. MIT or Apache-2.0. `loveletter-process`
+# calls the job objects and the console's stop events through it.
+windows-sys = "0.61"
+# Microsoft's bindings with the COM and WinRT interfaces that windows-sys
+# leaves out. `loveletter-ocr` reads with Windows.Media.Ocr through it, and
+# `loveletter-process` asks DirectWrite for the installed faces. MIT or
+# Apache-2.0. windows-core is already in the tree. The four crates that it
+# adds (collections, future, numerics, threading) come from the same project
+# and build only for Windows.
+windows = "0.62"
+# The Windows file index, the counterpart of a Unix inode, without unsafe
+# code: the history tells a file written over it apart from a file appended
+# to. Unlicense or MIT; its one dependency is windows-sys.
+winapi-util = "0.1"
+
+# ui windows
+# WinUI 3, the Windows App SDK's own UI, reaches Rust through bindings that
+# windows-bindgen writes from the SDK's metadata (`cargo xtask
+# winappsdk-bindings`). The bindings need windows-core 0.100, which derives
+# from a WinRT class (the app's `Application`, the canvases' automation
+# peers); the `windows` crate that the other platform crates use has no
+# 0.100 release yet, so the tree holds both versions. All are Microsoft's
+# own, MIT or Apache-2.0.
+windows-core = "0.100"
+windows-collections = "0.100"
+windows-future = "0.100"
+windows-numerics = "0.100"
+windows-reference = "0.100"
+windows-time = "0.100"
+windows-bindgen = "0.100"
+
+# ui macos
+objc2 = "0.6"
+objc2-foundation = "0.3"
+objc2-app-kit = "0.3"
+objc2-core-graphics = "0.3"
+objc2-core-foundation = "0.3"
+objc2-application-services = "0.3"
+objc2-vision = "0.3"
+# Already in the tree through rustix, tempfile and the objc2 crates: the
+# macOS kernel's process list (libproc). `loveletter-ocr` asks it whether
+# Apple's model compiler runs, without starting `ps`. MIT or Apache-2.0.
+libc = "0.2"
+
+# ui linux
+gtk4 = { version = "0.11", features = ["v4_14"] }
+libadwaita = { version = "0.9", features = ["v1_5"] }
+atspi = { version = "0.30", default-features = false }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time"] }
+
+# tests
+assert_cmd = "2.2"
+insta = { version = "1.48", features = ["json", "redactions"] }
+tempfile = "3"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+vtracer = "1.0.0-alpha.4"
+
+# xtask
+xshell = "0.2"
+
+[workspace.lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+missing_debug_implementations = "warn"
+
+# Cargo's own lints are not clippy's, and `-D warnings` does not reach
+# them: two apps carried unused dependencies, and the merge gate printed
+# the warnings and passed (2026-11-22, item 395).
+[workspace.lints.cargo]
+unused_dependencies = "deny"
+
+[workspace.lints.clippy]
+unwrap_used = "warn"
+expect_used = "warn"
+# A lock taken in the head of a `while let` or `match` lives through the
+# whole body: `font reading read --parallel 4` read one sheet at a time for
+# that reason, and no test noticed, since the result was right (item 141).
+significant_drop_in_scrutinee = "warn"
+
+# Line tables only: a panic and a backtrace still name every file and line,
+# but the type and variable records full debug info adds (most of a test
+# binary's size, and every CLI test binary links the whole tool) are not
+# written. A debugger still steps by line; to inspect variables, build with
+# `CARGO_PROFILE_DEV_DEBUG=full`. `cargo test` inherits this profile.
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.release]
+debug = 1
+
+# Tests run the font crate's geometry. Optimised it runs them faster at no
+# extra rebuild time: level 1 took them from 413 s to 232 s, and level 3
+# took the CLI tests from 958 s to 821 s (7,418 to 6,392 s of processor
+# time), with a rebuild after an edit of 7 s against 6 s.
+[profile.dev.package.loveletter-font]
+opt-level = 3
+
+# The crates that read and write the font's files, draw its pictures and
+# build its binaries do the rest of the arithmetic that a CLI test waits
+# on. Measured on 2026-11-23: unoptimised, `font score` took 42 to 60 s in
+# a test and the test of a fresh template font 667 s; optimised, 3 s and
+# 78 s. The price is a build of the three of 99 s, once.
+[profile.dev.package.loveletter-format]
+opt-level = 3
+
+[profile.dev.package.loveletter-render]
+opt-level = 3
+
+[profile.dev.package.loveletter-compile]
+opt-level = 3
+
+# Every crate from outside the workspace is optimised in the test build
+# too. Such a crate is built once and never edited, so the extra build
+# time is paid once per compiler or version, and its results are exact at
+# any level. One crate at a time used to be named here as a profile found
+# it (libm and the boolean union under every outline, kurbo's path lexer,
+# norad and its XML writers under `font new`). The rule covers the next
+# one before a test pays for it. Measured on 2026-11-13 on a joined font
+# of 5,607 glyphs, in processor seconds: a TTF build 18.7 -> 5.4 (59% of
+# it was in read-fonts and write-fonts), a WOFF2 build 37.8 -> 16.0 (29%
+# in brotli), a web specimen 35.2 -> 16.2. The first build of the CLI took
+# 496 s against 192 s, with four jobs.
+[profile.dev.package."*"]
+opt-level = 3
+
+# xtask assembles the coverage report after every run of a scenario, and
+# that is arithmetic over the lines of every slice. Unoptimised it took
+# 55 s on one core; optimised it takes 7.5 s. Measured on 2026-11-13: a
+# run of one scenario in the macOS VM spent 0.9 of its 1.5 minutes there.
+# The price is a full build of xtask of 7.0 s against 3.5 s, and a rebuild
+# after an edit of 2.4 s against 0.8 s.
+[profile.dev.package.xtask]
+opt-level = 3

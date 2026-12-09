@@ -1,0 +1,142 @@
+{
+  "arabic-basic": {
+    "sample": "اٮںىےحدرسص",
+    "picture": "f1c391cb4ee1c648",
+    "characters": 92,
+    "glyphs": 239,
+    "findings": {}
+  },
+  "bengali-basic": {
+    "sample": "ংঃকখগঘঙচছজ",
+    "picture": "98d65b101760630d",
+    "characters": 74,
+    "glyphs": 115,
+    "findings": {}
+  },
+  "cjk-basic": {
+    "sample": "一是不了在人有我个中",
+    "picture": "60c689b085999849",
+    "characters": 1605,
+    "glyphs": 1894,
+    "findings": {}
+  },
+  "cyrillic-basic": {
+    "sample": "аѳувгджзик",
+    "picture": "394943d8079318d3",
+    "characters": 134,
+    "glyphs": 137,
+    "findings": {}
+  },
+  "cyrillic-cursive": {
+    "sample": "бвгжзклмнф",
+    "picture": "2f2dd37ee9e25aff",
+    "characters": 162,
+    "glyphs": 707,
+    "findings": {}
+  },
+  "devanagari-basic": {
+    "sample": "कखगघचछजझञट",
+    "picture": "470170bb55068353",
+    "characters": 87,
+    "glyphs": 131,
+    "findings": {}
+  },
+  "emoji-basic": {
+    "sample": "😀🔥⚡☀❤",
+    "picture": "4bfbb2b430f95fff",
+    "characters": 5,
+    "glyphs": 13,
+    "findings": {}
+  },
+  "greek-basic": {
+    "sample": "αβγδεζηθικ",
+    "picture": "691a8c4188c32282",
+    "characters": 75,
+    "glyphs": 76,
+    "findings": {}
+  },
+  "gujarati-basic": {
+    "sample": "ઃકખગઘઙચછજઝ",
+    "picture": "677d9d7311c480b8",
+    "characters": 71,
+    "glyphs": 109,
+    "findings": {}
+  },
+  "gurmukhi-basic": {
+    "sample": "ਃਕਖਗਘਙਚਛਜਝ",
+    "picture": "1b42bf31b915bc6a",
+    "characters": 75,
+    "glyphs": 79,
+    "findings": {}
+  },
+  "hangul-basic": {
+    "sample": "ᄀᄂᄃᄅᄆᄇᄉᄋᄌᄎ",
+    "picture": "3167204f6883b291",
+    "characters": 223,
+    "glyphs": 241,
+    "findings": {}
+  },
+  "kana-basic": {
+    "sample": "あいうえおかきくけこ",
+    "picture": "b14c0a35b7e94208",
+    "characters": 198,
+    "glyphs": 199,
+    "findings": {}
+  },
+  "kannada-basic": {
+    "sample": "ಂಃುೂೃಕಖಗಘಙ",
+    "picture": "55ff188454f49a62",
+    "characters": 76,
+    "glyphs": 112,
+    "findings": {}
+  },
+  "lao-basic": {
+    "sample": "ກຂງນມາິຸ່ ",
+    "picture": "8fa39fb800bbdf4f",
+    "characters": 10,
+    "glyphs": 11,
+    "findings": {}
+  },
+  "latin-basic": {
+    "sample": "abcdefghij",
+    "picture": "3d6c43a34d0c4c58",
+    "characters": 731,
+    "glyphs": 738,
+    "findings": {}
+  },
+  "latin-cursive": {
+    "sample": "abcdefghiı",
+    "picture": "b2ae6e05b86d189c",
+    "characters": 399,
+    "glyphs": 1558,
+    "findings": {}
+  },
+  "malayalam-basic": {
+    "sample": "ംഃിീുൂൃകഖഗ",
+    "picture": "bed8155ef81a9ebf",
+    "characters": 84,
+    "glyphs": 129,
+    "findings": {}
+  },
+  "tamil-basic": {
+    "sample": "ஃிுூகஙசஜஞட",
+    "picture": "d403816d43bbe825",
+    "characters": 61,
+    "glyphs": 62,
+    "findings": {}
+  },
+  "telugu-basic": {
+    "sample": "ఁంఃుూృకఖగఘ",
+    "picture": "028eedcaecd58149",
+    "characters": 77,
+    "glyphs": 114,
+    "findings": {}
+  },
+  "thai-basic": {
+    "sample": "กขฃชซคฅศดต",
+    "picture": "affec39865e96593",
+    "characters": 88,
+    "glyphs": 91,
+    "findings": {}
+  }
+}

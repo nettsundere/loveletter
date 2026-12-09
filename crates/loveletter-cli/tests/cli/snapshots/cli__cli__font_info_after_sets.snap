@@ -1,0 +1,87 @@
+---
+source: crates/loveletter-cli/tests/cli/cli.rs
+expression: info
+---
+{
+  "brief": "warm and condensed, for small sizes",
+  "classification": {
+    "category": "serif",
+    "class": "garalde",
+    "tags": [
+      "book",
+      "warm"
+    ]
+  },
+  "counts": {
+    "baked": 0,
+    "derived": 0,
+    "designed": 0,
+    "placeholder": 0,
+    "total": 0
+  },
+  "designspace": "[path]",
+  "draw_engine": 21,
+  "format": {
+    "reads": 31,
+    "written": 31
+  },
+  "han_style": "sans",
+  "info": {
+    "copyright": null,
+    "designer": null,
+    "designer_url": null,
+    "family": "Demo Sans",
+    "license": null,
+    "license_url": null,
+    "manufacturer": null,
+    "manufacturer_url": null,
+    "style_name": "Bold",
+    "version": null
+  },
+  "joined": false,
+  "joins": {
+    "engine": 2,
+    "stale": false,
+    "state": "apart"
+  },
+  "kerning": {
+    "follows": false,
+    "run": null,
+    "state": "stopped"
+  },
+  "metrics": {
+    "ascender": 750.0,
+    "cap_height": 700.0,
+    "descender": -220.0,
+    "italic_angle": 0.0,
+    "upm": 1000,
+    "x_height": 520.0
+  },
+  "monospace": null,
+  "natural_variation": null,
+  "proportional": 0,
+  "script_styles": {},
+  "spacing": null,
+  "style": {
+    "pen": {
+      "angle_deg": 20.0,
+      "contrast": 0.3,
+      "join": "round",
+      "shape": "ellipse",
+      "width": 90.0
+    },
+    "rules": {
+      "hairline_ratio": 1.0,
+      "join_thinning": 0.15,
+      "overshoot": 10.0,
+      "stem_scale": 1.0,
+      "terminal_default": {
+        "kind": "butt"
+      }
+    }
+  },
+  "target": null,
+  "template": "",
+  "ufo": "[path]",
+  "vertical": false
+}

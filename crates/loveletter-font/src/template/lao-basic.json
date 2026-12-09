@@ -1,0 +1,284 @@
+{
+ "name": "lao-basic",
+ "script": "lao",
+ "frame": {
+  "upm": 1000,
+  "x_height": 500,
+  "cap_height": 700,
+  "ascender": 880,
+  "descender": -250,
+  "pen_width": 80
+ },
+ "pen": {
+  "shape": "ellipse",
+  "width": 60,
+  "contrast": 0.1
+ },
+ "rules": {
+  "terminal_default": {
+   "kind": "round"
+  },
+  "stem_scale": 1.0,
+  "hairline_ratio": 1.0,
+  "overshoot": 10.0,
+  "join_thinning": 0.15
+ },
+ "glyphs": [
+  {
+   "name": "ko_lao",
+   "unicodes": [
+    "ກ"
+   ],
+   "advance": 600,
+   "strokes": [
+    {
+     "id": "arch",
+     "role": "bowl",
+     "skeleton": "M 140 0 L 140 380 C 140 468.4 211.6 540 300 540 C 388.4 540 460 468.4 460 380 L 460 0"
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 300.0,
+     "y": 620.0
+    },
+    {
+     "name": "bottom",
+     "x": 300.0,
+     "y": -40.0
+    }
+   ]
+  },
+  {
+   "name": "kho_lao",
+   "unicodes": [
+    "ຂ"
+   ],
+   "advance": 600,
+   "strokes": [
+    {
+     "id": "arch",
+     "role": "bowl",
+     "skeleton": "M 140 0 L 140 380 C 140 468.4 211.6 540 300 540 C 388.4 540 460 468.4 460 380 L 460 0"
+    },
+    {
+     "id": "tooth",
+     "role": "stem",
+     "skeleton": "M 240 380 L 240 470",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 300.0,
+     "y": 620.0
+    },
+    {
+     "name": "bottom",
+     "x": 300.0,
+     "y": -40.0
+    }
+   ]
+  },
+  {
+   "name": "ngo_lao",
+   "unicodes": [
+    "ງ"
+   ],
+   "advance": 600,
+   "strokes": [
+    {
+     "id": "cup",
+     "role": "bowl",
+     "skeleton": "M 140 560 L 140 180 C 140 91.6 211.6 20 300 20 C 388.4 20 460 91.6 460 180 L 460 560"
+    },
+    {
+     "id": "head",
+     "role": "bowl",
+     "skeleton": "M 100 520 C 100 542.1 117.9 560 140 560 C 162.1 560 180 542.1 180 520 C 180 497.9 162.1 480 140 480 C 117.9 480 100 497.9 100 520 Z"
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 300.0,
+     "y": 620.0
+    },
+    {
+     "name": "bottom",
+     "x": 300.0,
+     "y": -40.0
+    }
+   ]
+  },
+  {
+   "name": "no_lao",
+   "unicodes": [
+    "ນ"
+   ],
+   "advance": 600,
+   "strokes": [
+    {
+     "id": "arch",
+     "role": "bowl",
+     "skeleton": "M 140 0 L 140 380 C 140 468.4 211.6 540 300 540 C 388.4 540 460 468.4 460 380 L 460 0"
+    },
+    {
+     "id": "head",
+     "role": "bowl",
+     "skeleton": "M 160 40 C 160 62.1 177.9 80 200 80 C 222.1 80 240 62.1 240 40 C 240 17.9 222.1 0 200 0 C 177.9 0 160 17.9 160 40 Z"
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 300.0,
+     "y": 620.0
+    },
+    {
+     "name": "bottom",
+     "x": 300.0,
+     "y": -40.0
+    }
+   ]
+  },
+  {
+   "name": "mo_lao",
+   "unicodes": [
+    "ມ"
+   ],
+   "advance": 600,
+   "strokes": [
+    {
+     "id": "arch",
+     "role": "bowl",
+     "skeleton": "M 140 0 L 140 380 C 140 468.4 211.6 540 300 540 C 388.4 540 460 468.4 460 380 L 460 0"
+    },
+    {
+     "id": "head",
+     "role": "bowl",
+     "skeleton": "M 180 460 C 180 482.1 197.9 500 220 500 C 242.1 500 260 482.1 260 460 C 260 437.9 242.1 420 220 420 C 197.9 420 180 437.9 180 460 Z"
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 300.0,
+     "y": 620.0
+    },
+    {
+     "name": "bottom",
+     "x": 300.0,
+     "y": -40.0
+    }
+   ]
+  },
+  {
+   "name": "sara_aa_lao",
+   "unicodes": [
+    "າ"
+   ],
+   "advance": 420,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 320 0 L 320 500 C 320 538.7 288.7 570 250 570 C 211.3 570 180 538.7 180 500"
+    }
+   ]
+  },
+  {
+   "name": "sara_i_lao",
+   "unicodes": [
+    "ິ"
+   ],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M -70 730 C -70 691.3 -38.7 660 0 660 C 38.7 660 70 691.3 70 730"
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_top",
+     "x": 0.0,
+     "y": 620.0
+    },
+    {
+     "name": "top",
+     "x": 0.0,
+     "y": 800.0
+    }
+   ]
+  },
+  {
+   "name": "sara_u_lao",
+   "unicodes": [
+    "ຸ"
+   ],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "hook",
+     "role": "bowl",
+     "skeleton": "M -30 -80 L -30 -150 C -30 -166.6 -16.6 -180 0 -180 C 16.6 -180 30 -166.6 30 -150"
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": -40.0
+    }
+   ]
+  },
+  {
+   "name": "mai_ek_lao",
+   "unicodes": [
+    "່"
+   ],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "tick",
+     "role": "stem",
+     "skeleton": "M 0 660 L 0 740",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_top",
+     "x": 0.0,
+     "y": 620.0
+    }
+   ]
+  },
+  {
+   "name": "space",
+   "unicodes": [
+    " "
+   ],
+   "advance": 300,
+   "strokes": []
+  }
+ ]
+}

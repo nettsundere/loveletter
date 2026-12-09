@@ -1,0 +1,687 @@
+{
+ "about": "Нефтяночка's о and д (and the stems auto-kern measures its target from), copied read-only from ~/Fonts/Neftyanochka on 2026-09-30, for the owner's approved kern о·д = −140.",
+ "metrics": {
+  "ascender": 900.0,
+  "cap_height": 700.0,
+  "descender": -290.0,
+  "italic_angle": 0.0,
+  "upm": 1000,
+  "x_height": 530.0
+ },
+ "style": {
+  "pen": {
+   "angle_deg": 0.0,
+   "contrast": 0.1,
+   "join": "round",
+   "shape": "ellipse",
+   "width": 80.0
+  },
+  "rules": {
+   "hairline_ratio": 1.0,
+   "join_thinning": 0.15,
+   "overshoot": 10.0,
+   "stem_scale": 1.0,
+   "terminal_default": {
+    "kind": "butt"
+   }
+  }
+ },
+ "glyphs": [
+  {
+   "advance": 568.718334197998,
+   "anchors": [],
+   "baked": false,
+   "components": [],
+   "name": "o-cy",
+   "pen": {
+    "angle_deg": 12.0,
+    "contrast": 0.4,
+    "join": "round",
+    "shape": "ellipse",
+    "width": 92.0
+   },
+   "status": "designed",
+   "strokes": [
+    {
+     "end": {
+      "kind": "round"
+     },
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M284.359167098999,27.6 L297.359167098999,27.6 C400.259167098999,27.6 484.359167098999,134.4 484.359167098999,265 L484.359167098999,265 C484.359167098999,395.6 400.259167098999,502.4 297.359167098999,502.4 L271.359167098999,502.4 C168.45916709899902,502.4 84.35916709899902,395.6 84.35916709899902,265 L84.35916709899902,265 C84.35916709899902,134.4 168.45916709899902,27.6 271.359167098999,27.6 L284.359167098999,27.6 Z",
+     "start": {
+      "kind": "round"
+     },
+     "width": {
+      "kind": "uniform"
+     }
+    }
+   ],
+   "unicodes": [
+    "о"
+   ]
+  },
+  {
+   "advance": 714.7954254150391,
+   "anchors": [],
+   "baked": false,
+   "components": [],
+   "name": "de-cy",
+   "pen": {
+    "angle_deg": 12.0,
+    "contrast": 0.4,
+    "join": "round",
+    "shape": "ellipse",
+    "width": 92.0
+   },
+   "status": "designed",
+   "strokes": [
+    {
+     "end": {
+      "kind": "round"
+     },
+     "id": "legs",
+     "role": "arm",
+     "skeleton": "M187.39771264791477,27.6 L347.09771264791476,473.5 C352.6977126479148,489.5 362.09771264791476,489.5 367.6977126479148,473.5 L527.3977126479148,27.6",
+     "start": {
+      "kind": "round"
+     },
+     "width": {
+      "kind": "uniform"
+     }
+    },
+    {
+     "end": {
+      "angle_deg": 0.0,
+      "kind": "flat"
+     },
+     "id": "base",
+     "role": "arm",
+     "skeleton": "M107.39771264791477,-130.4 L107.39771264791477,-12.4 C107.39771264791477,9.6 125.39771264791477,27.6 147.39771264791477,27.6 L567.3977126479148,27.6 C589.3977126479148,27.6 607.3977126479148,9.6 607.3977126479148,-12.4 L607.3977126479148,-130.4",
+     "start": {
+      "angle_deg": 0.0,
+      "kind": "flat"
+     },
+     "width": {
+      "kind": "uniform"
+     }
+    },
+    {
+     "end": {
+      "kind": "butt"
+     },
+     "id": "base-start-cap",
+     "role": "crossbar",
+     "skeleton": "M23.397712647914773,-120.3 L191.39771264791477,-120.3",
+     "start": {
+      "kind": "butt"
+     },
+     "width": {
+      "keys": [
+       [
+        0.0,
+        0.35334107852581403
+       ],
+       [
+        1.0,
+        0.35334107852581403
+       ]
+      ],
+      "kind": "keyframes"
+     }
+    },
+    {
+     "end": {
+      "kind": "butt"
+     },
+     "id": "base-end-cap",
+     "role": "crossbar",
+     "skeleton": "M523.3977126479148,-120.3 L691.3977126479148,-120.3",
+     "start": {
+      "kind": "butt"
+     },
+     "width": {
+      "keys": [
+       [
+        0.0,
+        0.35334107852581376
+       ],
+       [
+        1.0,
+        0.35334107852581376
+       ]
+      ],
+      "kind": "keyframes"
+     }
+    }
+   ],
+   "unicodes": [
+    "д"
+   ]
+  },
+  {
+   "advance": 592.8800010681152,
+   "anchors": [],
+   "baked": false,
+   "components": [],
+   "name": "en-cy",
+   "pen": {
+    "angle_deg": 12.0,
+    "contrast": 0.4,
+    "join": "round",
+    "shape": "ellipse",
+    "width": 92.0
+   },
+   "status": "designed",
+   "strokes": [
+    {
+     "end": {
+      "depth": 0.22,
+      "kind": "serif",
+      "reach": 0.42
+     },
+     "id": "l",
+     "role": "stem",
+     "skeleton": "M125.94000083208084,530 L125.94000083208084,0",
+     "start": {
+      "depth": 0.22,
+      "kind": "serif",
+      "reach": 0.42
+     },
+     "width": {
+      "keys": [
+       [
+        0.0,
+        0.95
+       ],
+       [
+        1.0,
+        1.05
+       ]
+      ],
+      "kind": "keyframes"
+     }
+    },
+    {
+     "end": {
+      "depth": 0.22,
+      "kind": "serif",
+      "reach": 0.42
+     },
+     "id": "r",
+     "role": "stem",
+     "skeleton": "M465.94000083208084,530 L465.94000083208084,0",
+     "start": {
+      "depth": 0.22,
+      "kind": "serif",
+      "reach": 0.42
+     },
+     "width": {
+      "keys": [
+       [
+        0.0,
+        0.95
+       ],
+       [
+        1.0,
+        1.05
+       ]
+      ],
+      "kind": "keyframes"
+     }
+    },
+    {
+     "end": {
+      "kind": "round"
+     },
+     "id": "bar",
+     "role": "crossbar",
+     "skeleton": "M125.94000083208084,280.2 L465.94000083208084,280.2",
+     "start": {
+      "kind": "round"
+     },
+     "width": {
+      "kind": "uniform"
+     }
+    }
+   ],
+   "unicodes": [
+    "н"
+   ]
+  },
+  {
+   "advance": 682.8800010681152,
+   "anchors": [],
+   "baked": false,
+   "components": [],
+   "name": "En-cy",
+   "pen": {
+    "angle_deg": 12.0,
+    "contrast": 0.4,
+    "join": "round",
+    "shape": "ellipse",
+    "width": 92.0
+   },
+   "status": "designed",
+   "strokes": [
+    {
+     "end": {
+      "depth": 0.22,
+      "kind": "serif",
+      "reach": 0.42
+     },
+     "id": "l",
+     "role": "stem",
+     "skeleton": "M125.94000083208084,700 L125.94000083208084,0",
+     "start": {
+      "depth": 0.22,
+      "kind": "serif",
+      "reach": 0.42
+     },
+     "width": {
+      "keys": [
+       [
+        0.0,
+        0.95
+       ],
+       [
+        1.0,
+        1.05
+       ]
+      ],
+      "kind": "keyframes"
+     }
+    },
+    {
+     "end": {
+      "depth": 0.22,
+      "kind": "serif",
+      "reach": 0.42
+     },
+     "id": "r",
+     "role": "stem",
+     "skeleton": "M555.9400008320808,700 L555.9400008320808,0",
+     "start": {
+      "depth": 0.22,
+      "kind": "serif",
+      "reach": 0.42
+     },
+     "width": {
+      "keys": [
+       [
+        0.0,
+        0.95
+       ],
+       [
+        1.0,
+        1.05
+       ]
+      ],
+      "kind": "keyframes"
+     }
+    },
+    {
+     "end": {
+      "kind": "round"
+     },
+     "id": "bar",
+     "role": "crossbar",
+     "skeleton": "M125.94000083208084,350 L555.9400008320808,350",
+     "start": {
+      "kind": "round"
+     },
+     "width": {
+      "kind": "uniform"
+     }
+    }
+   ],
+   "unicodes": [
+    "Н"
+   ]
+  },
+  {
+   "advance": 589.8800010681152,
+   "anchors": [],
+   "baked": false,
+   "components": [],
+   "name": "n",
+   "pen": {
+    "angle_deg": 12.0,
+    "contrast": 0.4,
+    "join": "round",
+    "shape": "ellipse",
+    "width": 92.0
+   },
+   "status": "designed",
+   "strokes": [
+    {
+     "end": {
+      "depth": 0.22,
+      "kind": "serif",
+      "reach": 0.42
+     },
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M125.94000080258115,530 L125.94000080258115,0",
+     "start": {
+      "depth": 0.22,
+      "kind": "serif",
+      "reach": 0.42
+     },
+     "width": {
+      "keys": [
+       [
+        0.0,
+        0.95
+       ],
+       [
+        1.0,
+        1.05
+       ]
+      ],
+      "kind": "keyframes"
+     }
+    },
+    {
+     "end": null,
+     "id": "arch",
+     "role": "bowl",
+     "skeleton": "M125.94000080258115,390 C159.94000080258115,482.4 227.94000080258115,502.4 312.94000080258115,502.4 C414.94000080258115,502.4 465.94000080258115,442.4 465.94000080258115,360 L465.94000080258115,300",
+     "start": null,
+     "width": {
+      "keys": [
+       [
+        0.0,
+        0.45
+       ],
+       [
+        0.2,
+        1.0
+       ],
+       [
+        1.0,
+        1.0
+       ]
+      ],
+      "kind": "keyframes"
+     }
+    },
+    {
+     "end": {
+      "depth": 0.22,
+      "kind": "serif",
+      "reach": 0.42
+     },
+     "id": "leg",
+     "role": "stem",
+     "skeleton": "M465.94000080258115,380 L465.94000080258115,0",
+     "start": null,
+     "width": {
+      "keys": [
+       [
+        0.0,
+        0.95
+       ],
+       [
+        1.0,
+        1.05
+       ]
+      ],
+      "kind": "keyframes"
+     }
+    }
+   ],
+   "unicodes": [
+    "n"
+   ]
+  },
+  {
+   "advance": 251.88000106811523,
+   "anchors": [],
+   "baked": false,
+   "components": [],
+   "name": "l",
+   "pen": {
+    "angle_deg": 12.0,
+    "contrast": 0.4,
+    "join": "round",
+    "shape": "ellipse",
+    "width": 92.0
+   },
+   "status": "designed",
+   "strokes": [
+    {
+     "end": {
+      "depth": 0.22,
+      "kind": "serif",
+      "reach": 0.42
+     },
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M125.94000053405762,750 L125.94000053405762,0",
+     "start": {
+      "depth": 0.22,
+      "kind": "serif",
+      "reach": 0.42
+     },
+     "width": {
+      "keys": [
+       [
+        0.0,
+        0.95
+       ],
+       [
+        1.0,
+        1.05
+       ]
+      ],
+      "kind": "keyframes"
+     }
+    }
+   ],
+   "unicodes": [
+    "l"
+   ]
+  },
+  {
+   "advance": 245.88000106811523,
+   "anchors": [],
+   "baked": false,
+   "components": [],
+   "name": "i",
+   "pen": {
+    "angle_deg": 12.0,
+    "contrast": 0.4,
+    "join": "round",
+    "shape": "ellipse",
+    "width": 92.0
+   },
+   "status": "designed",
+   "strokes": [
+    {
+     "end": {
+      "depth": 0.22,
+      "kind": "serif",
+      "reach": 0.42
+     },
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M122.94000053405762,530 L122.94000053405762,0",
+     "start": {
+      "depth": 0.22,
+      "kind": "serif",
+      "reach": 0.42
+     },
+     "width": {
+      "keys": [
+       [
+        0.0,
+        0.95
+       ],
+       [
+        1.0,
+        1.05
+       ]
+      ],
+      "kind": "keyframes"
+     }
+    },
+    {
+     "end": {
+      "kind": "round"
+     },
+     "id": "dot",
+     "role": "stem",
+     "skeleton": "M122.94000053405762,681 L122.94000053405762,682",
+     "start": {
+      "kind": "round"
+     },
+     "width": {
+      "kind": "uniform"
+     }
+    }
+   ],
+   "unicodes": [
+    "i"
+   ]
+  },
+  {
+   "advance": 682.8800010681152,
+   "anchors": [],
+   "baked": false,
+   "components": [],
+   "name": "H",
+   "pen": {
+    "angle_deg": 12.0,
+    "contrast": 0.4,
+    "join": "round",
+    "shape": "ellipse",
+    "width": 92.0
+   },
+   "status": "designed",
+   "strokes": [
+    {
+     "end": {
+      "depth": 0.22,
+      "kind": "serif",
+      "reach": 0.42
+     },
+     "id": "l",
+     "role": "stem",
+     "skeleton": "M125.94000083208084,700 L125.94000083208084,0",
+     "start": {
+      "depth": 0.22,
+      "kind": "serif",
+      "reach": 0.42
+     },
+     "width": {
+      "keys": [
+       [
+        0.0,
+        0.95
+       ],
+       [
+        1.0,
+        1.05
+       ]
+      ],
+      "kind": "keyframes"
+     }
+    },
+    {
+     "end": {
+      "depth": 0.22,
+      "kind": "serif",
+      "reach": 0.42
+     },
+     "id": "r",
+     "role": "stem",
+     "skeleton": "M555.9400008320808,700 L555.9400008320808,0",
+     "start": {
+      "depth": 0.22,
+      "kind": "serif",
+      "reach": 0.42
+     },
+     "width": {
+      "keys": [
+       [
+        0.0,
+        0.95
+       ],
+       [
+        1.0,
+        1.05
+       ]
+      ],
+      "kind": "keyframes"
+     }
+    },
+    {
+     "end": {
+      "kind": "round"
+     },
+     "id": "bar",
+     "role": "crossbar",
+     "skeleton": "M125.94000083208084,350 L555.9400008320808,350",
+     "start": {
+      "kind": "round"
+     },
+     "width": {
+      "kind": "uniform"
+     }
+    }
+   ],
+   "unicodes": [
+    "H"
+   ]
+  },
+  {
+   "advance": 252.88000106811523,
+   "anchors": [],
+   "baked": false,
+   "components": [],
+   "name": "I",
+   "pen": {
+    "angle_deg": 12.0,
+    "contrast": 0.4,
+    "join": "round",
+    "shape": "ellipse",
+    "width": 92.0
+   },
+   "status": "designed",
+   "strokes": [
+    {
+     "end": {
+      "depth": 0.22,
+      "kind": "serif",
+      "reach": 0.42
+     },
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M125.94000053405762,700 L125.94000053405762,0",
+     "start": {
+      "depth": 0.22,
+      "kind": "serif",
+      "reach": 0.42
+     },
+     "width": {
+      "keys": [
+       [
+        0.0,
+        0.95
+       ],
+       [
+        1.0,
+        1.05
+       ]
+      ],
+      "kind": "keyframes"
+     }
+    }
+   ],
+   "unicodes": [
+    "I"
+   ]
+  }
+ ]
+}

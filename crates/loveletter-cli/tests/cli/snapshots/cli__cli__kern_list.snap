@@ -1,0 +1,29 @@
+---
+source: crates/loveletter-cli/tests/cli/cli.rs
+expression: pairs
+---
+{
+  "by_hand": 2,
+  "follows": false,
+  "pairs": [
+    {
+      "actor": "cli",
+      "by_hand": true,
+      "left": "n",
+      "right": "o",
+      "teaches": true,
+      "value": -12.0
+    },
+    {
+      "actor": "cli",
+      "by_hand": true,
+      "left": "public.kern1.round",
+      "right": "n",
+      "teaches": true,
+      "value": 4.0
+    }
+  ],
+  "run": null,
+  "state": "stopped",
+  "total": 2
+}

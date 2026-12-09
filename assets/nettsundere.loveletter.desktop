@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Loveletter
+GenericName=Font Editor
+Comment=A font design tool for humans and AI harnesses
+Exec=loveletter-gtk %f
+Icon=loveletter
+Terminal=false
+Categories=Graphics;Font;GTK;
+MimeType=application/x-designspace;
+StartupWMClass=nettsundere.loveletter

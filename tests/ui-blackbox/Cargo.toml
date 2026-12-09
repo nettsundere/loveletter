@@ -1,0 +1,41 @@
+[package]
+name = "loveletter-ui-blackbox"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+publish = false
+description = "Blackbox UI scenarios run against the real loveletter apps"
+
+[features]
+# Off by default so `cargo test --workspace` stays headless; on for the UI job.
+ui = []
+
+[dependencies]
+loveletter-font.workspace = true
+# A scenario reads the CLI's reading replies as the apps read them.
+loveletter-format.workspace = true
+serde_json.workspace = true
+loveletter-ui-driver.workspace = true
+loveletter-ui-ids.workspace = true
+loveletter-ui-text.workspace = true
+anyhow.workspace = true
+tempfile.workspace = true
+# A scenario makes a font an older Loveletter joined by editing its lib.
+plist.workspace = true
+
+# The scenarios compare what the apps draw with the shared renderer.
+[dev-dependencies]
+# The history scenario names tomorrow and yesterday.
+chrono.workspace = true
+loveletter-render.workspace = true
+
+# A scenario asks the kernel whether the processes that a reader started
+# still run.
+[target.'cfg(unix)'.dependencies]
+rustix.workspace = true
+
+[lints]
+workspace = true

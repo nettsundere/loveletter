@@ -1,0 +1,22 @@
+---
+source: crates/loveletter-cli/tests/cli/cli.rs
+expression: version
+---
+{
+  "ok": true,
+  "result": {
+    "author": "Vladimir \"nettsundere\" Kiselev",
+    "description": "A font design tool for humans and AI harnesses.",
+    "draw_engine": 21,
+    "font": "0.1.0",
+    "format": 31,
+    "join_engine": 2,
+    "kern_measure": 8,
+    "layout_engine": 3,
+    "name": "Loveletter",
+    "repository": "https://github.com/nettsundere/loveletter",
+    "sources": "[a stamp of each part of the code]",
+    "templates": "[one digest per template]",
+    "version": "0.1.0"
+  }
+}

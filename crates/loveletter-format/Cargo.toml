@@ -1,0 +1,31 @@
+[package]
+name = "loveletter-format"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "UFO 3 and designspace reading and writing for loveletter"
+
+[dependencies]
+loveletter-font.workspace = true
+norad.workspace = true
+rayon.workspace = true
+plist.workspace = true
+kurbo.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+loveletter-process.workspace = true
+
+[build-dependencies]
+# Stamps this crate's sources (see build.rs).
+sha2.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+kurbo.workspace = true
+norad.workspace = true
+
+[lints]
+workspace = true

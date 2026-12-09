@@ -1,0 +1,11 @@
+---
+source: crates/loveletter-cli/tests/cli/cli.rs
+expression: "ok(&ds, &[\"group\", \"list\"])"
+---
+{
+  "groups": {
+    "public.kern1.round": [
+      "o"
+    ]
+  }
+}

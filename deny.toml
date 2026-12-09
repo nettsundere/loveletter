@@ -1,0 +1,58 @@
+[graph]
+all-features = true
+
+[advisories]
+version = 2
+yanked = "deny"
+ignore = [
+  # ansi_term is pulled in by fea-rs (fontc). Terminal colouring only; no risk to font data.
+  { id = "RUSTSEC-2021-0139", reason = "transitive via fea-rs; cosmetic crate; revisit on next fontc release" },
+  # quick-xml 0.38 comes through fontc's ufo2fontir, which pins norad 0.18. loveletter's own
+  # norad is 0.19 (quick-xml 0.42, fixed). Both advisories are denial-of-service on hostile
+  # XML; fontc reads only the designspace and UFO files that loveletter itself wrote.
+  { id = "RUSTSEC-2026-0194", reason = "transitive via ufo2fontir (fontc) and its norad 0.18; reads only UFO files loveletter wrote; revisit when fontc moves to norad 0.19" },
+  { id = "RUSTSEC-2026-0195", reason = "transitive via ufo2fontir (fontc) and its norad 0.18; reads only UFO files loveletter wrote; revisit when fontc moves to norad 0.19" },
+  # chrono, declared unmaintained on 2026-11-23, comes through fontc (fontbe, fontir), which
+  # uses it to write the font's created and modified dates. The advisory names no flaw, and no
+  # maintained version exists; loveletter calls no chrono code of its own.
+  { id = "RUSTSEC-2026-0543", reason = "transitive via fontc (fontbe, fontir) for the font's dates; unmaintained, no known flaw; revisit when fontc moves to jiff or time" },
+  # unsafe-libyaml (archived upstream) comes through serde_yaml, which ufo2fontir (fontc) uses
+  # to read .designspace sources' YAML sidecars. loveletter never hands it untrusted YAML:
+  # fontc only reads the designspace loveletter itself wrote.
+  { id = "RUSTSEC-2024-0449", reason = "transitive via ufo2fontir (fontc); reads only YAML loveletter wrote; revisit when fontc drops serde_yaml" },
+  # zbus (and its zvariant/zbus_names crates) is the Linux AT-SPI driver's D-Bus binding,
+  # used only on Linux, never on macOS; archived upstream but the only mature Rust D-Bus
+  # binding atspi builds on. Local accessibility bus input only, not network. Revisit when
+  # atspi moves to a maintained binding or zbus is forked.
+  { id = "RUSTSEC-2026-0370", reason = "transitive via zbus (atspi); Linux AT-SPI driver only; local D-Bus; revisit when atspi changes binding" },
+  { id = "RUSTSEC-2026-0371", reason = "transitive via zbus (atspi); Linux AT-SPI driver only; local D-Bus; revisit when atspi changes binding" },
+  { id = "RUSTSEC-2026-0372", reason = "transitive via zbus (atspi); Linux AT-SPI driver only; local D-Bus; revisit when atspi changes binding" },
+]
+
+[licenses]
+version = 2
+allow = [
+  "MIT",
+  "Apache-2.0",
+  "Apache-2.0 WITH LLVM-exception",
+  "BSD-2-Clause",
+  "BSD-3-Clause",
+  "Zlib",
+  "ISC",
+  "CC0-1.0",
+  "Unicode-3.0",
+  "Unicode-DFS-2016",
+  "MPL-2.0",
+  "OFL-1.1",
+  "BSL-1.0",
+]
+confidence-threshold = 0.8
+
+[bans]
+multiple-versions = "allow"
+wildcards = "deny"
+allow-wildcard-paths = true
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"

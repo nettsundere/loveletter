@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="843" height="530" viewBox="0 0 843 530" role="img" aria-label="A terminal in which loveletter makes a font, changes a letter, and answers each command in JSON">
+<rect width="843" height="530" rx="10" fill="#1e1f24"/>
+<rect width="843" height="34" rx="10" fill="#2b2d33"/>
+<rect y="17" width="843" height="17" fill="#2b2d33"/>
+<circle cx="20" cy="17" r="6" fill="#ff5f57"/><circle cx="40" cy="17" r="6" fill="#febc2e"/><circle cx="60" cy="17" r="6" fill="#28c840"/>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" xml:space="preserve">
+<text x="18" y="66"><tspan fill="#7ee787">$ </tspan><tspan fill="#f0f0f0" font-weight="bold">loveletter font new ~/Fonts/Demo --family Demo</tspan></text>
+<text x="18" y="86"><tspan fill="#b9bcc4">{"ok":true,"result":{"counts":{"baked":0,"derived":0,"designed":0,"placeholder":737,"total":737}</tspan></text>
+<text x="18" y="106"><tspan fill="#b9bcc4">,"designspace":"~/Fonts/Demo/Demo.designspace","info":{"copyright":null,"designer":null,"designe</tspan></text>
+<text x="18" y="126"><tspan fill="#b9bcc4">r_url":null,"family":"Demo","license":null,"license_url":null,"manufacturer":null,"manufacturer_</tspan></text>
+<text x="18" y="146"><tspan fill="#b9bcc4">url":null,"style_name":"Regular","version":null},"metrics":{"ascender":800.0,"cap_height":700.0,</tspan></text>
+<text x="18" y="166"><tspan fill="#b9bcc4">"descender":-250.0,"italic_angle":0.0,"upm":1000,"x_height":500.0},"monospace":null,"template":"</tspan></text>
+<text x="18" y="186"><tspan fill="#b9bcc4">latin-basic","template_digest":"ce19a4d870ce6390","ufo":"~/Fonts/Demo/Demo-Regular.ufo"}}</tspan></text>
+<text x="18" y="206"><tspan fill="#7ee787">$ </tspan><tspan fill="#f0f0f0" font-weight="bold">export LOVELETTER_FONT=~/Fonts/Demo/Demo.designspace</tspan></text>
+<text x="18" y="226"><tspan fill="#7ee787">$ </tspan><tspan fill="#f0f0f0" font-weight="bold">loveletter glyph set-advance a --width 600</tspan></text>
+<text x="18" y="246"><tspan fill="#b9bcc4">{"ok":true,"result":{"glyph":{"advance":600.0,"anchors":[],"baked":false,"components":[],"name":</tspan></text>
+<text x="18" y="266"><tspan fill="#b9bcc4">"a","outline":[{"path":"M38.000183,127.032777 C38.000183,113.015103 40.139572,98.916264 44.03157</tspan></text>
+<text x="18" y="286"><tspan fill="#b9bcc4">8,85.461454 C60.579557,28.254482 108.374481,-13.015502 165.070502,-28.166013 C183.307021,-33.039</tspan></text>
+<text x="18" y="306"><tspan fill="#7d818c">…</tspan></text>
+<text x="18" y="326"><tspan fill="#7ee787">$ </tspan><tspan fill="#f0f0f0" font-weight="bold">loveletter undo</tspan></text>
+<text x="18" y="346"><tspan fill="#b9bcc4">{"ok":false,"error":{"code":"usage","message":"say which change to undo","hint":"The latest chan</tspan></text>
+<text x="18" y="366"><tspan fill="#b9bcc4">ge is #1 “set advance of a to 600” by cli: run `loveletter undo --id 1`."}}</tspan></text>
+<text x="18" y="386"><tspan fill="#7ee787">$ </tspan><tspan fill="#f0f0f0" font-weight="bold">loveletter check</tspan></text>
+<text x="18" y="406"><tspan fill="#b9bcc4">{"ok":true,"result":{"problems":[],"warnings":[{"code":"no_copyright","fix":"font set-info --cop</tspan></text>
+<text x="18" y="426"><tspan fill="#b9bcc4">yright 'Copyright (c) 2026, Your Name'","glyph":"","message":"the font names no copyright: say w</tspan></text>
+<text x="18" y="446"><tspan fill="#b9bcc4">ho made it and when"},{"code":"no_license","fix":"font set-info --license 'SIL Open Font License</tspan></text>
+<text x="18" y="466"><tspan fill="#b9bcc4"> 1.1'","glyph":"","message":"the font names no licence: say how it may be used"},{"code":"no_ver</tspan></text>
+<text x="18" y="486"><tspan fill="#b9bcc4">sion","fix":"font set-info --version '1.000'","glyph":"","message":"the font names no version: s</tspan></text>
+<text x="18" y="506"><tspan fill="#b9bcc4">ay which release this is"}]}}</tspan></text>
+</g>
+</svg>

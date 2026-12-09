@@ -1,0 +1,30 @@
+[package]
+name = "loveletter-ui-gtk"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "Native Linux (GTK 4 + libadwaita) UI for loveletter"
+
+[[bin]]
+name = "loveletter-gtk"
+path = "src/main.rs"
+
+# Windows has an app of its own, so the GTK app and everything that it uses
+# are left out there; built for Windows, the crate holds nothing.
+[target.'cfg(not(windows))'.dependencies]
+loveletter-font.workspace = true
+loveletter-format.workspace = true
+loveletter-render.workspace = true
+loveletter-ui-text.workspace = true
+kurbo.workspace = true
+serde_json.workspace = true
+loveletter-compile.workspace = true
+loveletter-ui-ids.workspace = true
+gtk4.workspace = true
+libadwaita.workspace = true
+
+[lints]
+workspace = true

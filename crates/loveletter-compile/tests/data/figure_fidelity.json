@@ -1,0 +1,3332 @@
+{
+  "fonts": [
+    {
+      "font": "ADTNumeric.ttc",
+      "tabular": false,
+      "kerns": true,
+      "within": 90.11,
+      "sign": 50.0,
+      "false_kerns": 3.55,
+      "text": [
+        7.284,
+        5.719
+      ],
+      "one_one": [
+        0.0,
+        9.77
+      ]
+    },
+    {
+      "font": "Apple Color Emoji.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 2.0,
+      "text": [
+        0.0,
+        1.43
+      ],
+      "one_one": [
+        -75.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Apple Symbols.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        0.804
+      ],
+      "one_one": [
+        -63.48,
+        0.0
+      ]
+    },
+    {
+      "font": "AppleSDGothicNeo.ttc",
+      "tabular": false,
+      "kerns": true,
+      "within": 77.08,
+      "sign": 19.23,
+      "false_kerns": 2.11,
+      "text": [
+        5.908,
+        6.917
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "AquaKana.ttc",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 4.74,
+      "text": [
+        0.0,
+        5.081
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "ArialHB.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        0.696
+      ],
+      "one_one": [
+        -55.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Avenir Next Condensed.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Avenir Next.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Avenir.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        0.886
+      ],
+      "one_one": [
+        -70.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Courier.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "DecoTypeNastaleeqUrdu.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Geneva.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        1.113
+      ],
+      "one_one": [
+        -87.89,
+        0.0
+      ]
+    },
+    {
+      "font": "Helvetica.ttc",
+      "tabular": true,
+      "kerns": true,
+      "within": 100.0,
+      "sign": 100.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.933,
+        0.056
+      ],
+      "one_one": [
+        -78.13,
+        -73.73
+      ]
+    },
+    {
+      "font": "HelveticaNeue.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        0.886
+      ],
+      "one_one": [
+        -70.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Hiragino Sans GB.ttc",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 5.26,
+      "text": [
+        0.0,
+        5.081
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Keyboard.ttf",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 4.17,
+      "text": [
+        0.0,
+        1.014
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Kohinoor.ttc",
+      "tabular": false,
+      "kerns": true,
+      "within": 56.1,
+      "sign": 11.76,
+      "false_kerns": 0.0,
+      "text": [
+        1.554,
+        2.614
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "KohinoorBangla.ttc",
+      "tabular": false,
+      "kerns": true,
+      "within": 56.1,
+      "sign": 11.76,
+      "false_kerns": 0.0,
+      "text": [
+        1.554,
+        2.614
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "KohinoorGujarati.ttc",
+      "tabular": false,
+      "kerns": true,
+      "within": 38.1,
+      "sign": 13.33,
+      "false_kerns": 0.56,
+      "text": [
+        3.185,
+        2.118
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "KohinoorTelugu.ttc",
+      "tabular": false,
+      "kerns": true,
+      "within": 100.0,
+      "sign": 0.0,
+      "false_kerns": 1.09,
+      "text": [
+        0.212,
+        2.606
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "LastResort.otf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "LucidaGrande.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "MarkerFelt.ttc",
+      "tabular": true,
+      "kerns": true,
+      "within": 12.23,
+      "sign": 0.0,
+      "false_kerns": 1.04,
+      "text": [
+        28.802,
+        29.638
+      ],
+      "one_one": [
+        -60.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Menlo.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Monaco.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "MuktaMahee.ttc",
+      "tabular": false,
+      "kerns": true,
+      "within": 86.92,
+      "sign": 15.0,
+      "false_kerns": 1.6,
+      "text": [
+        8.555,
+        9.02
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "NewYork.ttf",
+      "tabular": false,
+      "kerns": true,
+      "within": 57.5,
+      "sign": 53.33,
+      "false_kerns": 4.12,
+      "text": [
+        6.653,
+        5.091
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "NewYorkItalic.ttf",
+      "tabular": false,
+      "kerns": true,
+      "within": 75.0,
+      "sign": 60.0,
+      "false_kerns": 5.0,
+      "text": [
+        5.794,
+        4.053
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Noteworthy.ttc",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 12.37,
+      "text": [
+        0.0,
+        6.807
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "NotoNastaliq.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.31,
+      "text": [
+        0.0,
+        0.748
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "NotoSansKannada.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.79,
+      "text": [
+        0.0,
+        2.388
+      ],
+      "one_one": [
+        -80.0,
+        0.0
+      ]
+    },
+    {
+      "font": "NotoSansOriya.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Optima.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Palatino.ttc",
+      "tabular": true,
+      "kerns": true,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.692,
+        0.692
+      ],
+      "one_one": [
+        0.0,
+        -54.69
+      ]
+    },
+    {
+      "font": "SFCamera.ttf",
+      "tabular": false,
+      "kerns": true,
+      "within": 67.12,
+      "sign": 23.08,
+      "false_kerns": 0.33,
+      "text": [
+        6.319,
+        5.484
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "SFCompact.ttf",
+      "tabular": false,
+      "kerns": true,
+      "within": 92.75,
+      "sign": 71.43,
+      "false_kerns": 0.0,
+      "text": [
+        4.544,
+        3.023
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "SFCompactItalic.ttf",
+      "tabular": false,
+      "kerns": true,
+      "within": 90.36,
+      "sign": 50.0,
+      "false_kerns": 0.0,
+      "text": [
+        4.738,
+        4.025
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "SFCompactRounded.ttf",
+      "tabular": false,
+      "kerns": true,
+      "within": 58.75,
+      "sign": 16.22,
+      "false_kerns": 0.67,
+      "text": [
+        6.514,
+        4.014
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "SFNS.ttf",
+      "tabular": false,
+      "kerns": true,
+      "within": 75.0,
+      "sign": 83.33,
+      "false_kerns": 3.45,
+      "text": [
+        3.882,
+        3.052
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "SFNSItalic.ttf",
+      "tabular": false,
+      "kerns": true,
+      "within": 67.27,
+      "sign": 27.78,
+      "false_kerns": 2.46,
+      "text": [
+        6.743,
+        4.435
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "SFNSMono.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "SFNSMonoItalic.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "SFNSRounded.ttf",
+      "tabular": false,
+      "kerns": true,
+      "within": 78.13,
+      "sign": 62.5,
+      "false_kerns": 3.74,
+      "text": [
+        4.479,
+        2.788
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "STHeiti Light.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.53,
+      "text": [
+        0.0,
+        1.907
+      ],
+      "one_one": [
+        -100.0,
+        0.0
+      ]
+    },
+    {
+      "font": "STHeiti Medium.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 1.05,
+      "text": [
+        0.0,
+        2.776
+      ],
+      "one_one": [
+        -100.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Academy Engraved LET Fonts.ttf",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 12.63,
+      "text": [
+        0.0,
+        5.494
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Al Nile.ttc",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 19.23,
+      "text": [
+        0.0,
+        10.623
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Al Tarikh.ttc",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 20.77,
+      "text": [
+        0.0,
+        10.649
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "AmericanTypewriter.ttc",
+      "tabular": true,
+      "kerns": true,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        19.21,
+        19.21
+      ],
+      "one_one": [
+        0.0,
+        -78.0
+      ]
+    },
+    {
+      "font": "Andale Mono.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Apple Chancery.ttf",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 2.63,
+      "text": [
+        0.0,
+        1.774
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "AppleGothic.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.79,
+      "text": [
+        0.0,
+        1.479
+      ],
+      "one_one": [
+        -95.0,
+        0.0
+      ]
+    },
+    {
+      "font": "AppleMyungjo.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Arial Black.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        0.773
+      ],
+      "one_one": [
+        -61.04,
+        0.0
+      ]
+    },
+    {
+      "font": "Arial Bold Italic.ttf",
+      "tabular": true,
+      "kerns": true,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.94,
+        0.94
+      ],
+      "one_one": [
+        0.0,
+        -74.22
+      ]
+    },
+    {
+      "font": "Arial Bold.ttf",
+      "tabular": true,
+      "kerns": true,
+      "within": 100.0,
+      "sign": 100.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.698,
+        0.019
+      ],
+      "one_one": [
+        -53.71,
+        -55.18
+      ]
+    },
+    {
+      "font": "Arial Italic.ttf",
+      "tabular": true,
+      "kerns": true,
+      "within": 100.0,
+      "sign": 100.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.94,
+        0.105
+      ],
+      "one_one": [
+        -65.92,
+        -74.22
+      ]
+    },
+    {
+      "font": "Arial Narrow Bold Italic.ttf",
+      "tabular": true,
+      "kerns": true,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.698,
+        0.698
+      ],
+      "one_one": [
+        0.0,
+        -55.18
+      ]
+    },
+    {
+      "font": "Arial Narrow Bold.ttf",
+      "tabular": true,
+      "kerns": true,
+      "within": 100.0,
+      "sign": 100.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.569,
+        0.012
+      ],
+      "one_one": [
+        -43.95,
+        -44.92
+      ]
+    },
+    {
+      "font": "Arial Narrow Italic.ttf",
+      "tabular": true,
+      "kerns": true,
+      "within": 100.0,
+      "sign": 100.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.94,
+        0.26
+      ],
+      "one_one": [
+        -53.71,
+        -74.22
+      ]
+    },
+    {
+      "font": "Arial Narrow.ttf",
+      "tabular": true,
+      "kerns": true,
+      "within": 100.0,
+      "sign": 100.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.76,
+        0.019
+      ],
+      "one_one": [
+        -58.59,
+        -60.06
+      ]
+    },
+    {
+      "font": "Arial Rounded Bold.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Arial Unicode.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        0.896
+      ],
+      "one_one": [
+        -70.8,
+        0.0
+      ]
+    },
+    {
+      "font": "Arial.ttf",
+      "tabular": true,
+      "kerns": true,
+      "within": 100.0,
+      "sign": 100.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.94,
+        0.043
+      ],
+      "one_one": [
+        -70.8,
+        -74.22
+      ]
+    },
+    {
+      "font": "Athelas.ttc",
+      "tabular": false,
+      "kerns": true,
+      "within": 79.25,
+      "sign": 0.0,
+      "false_kerns": 0.92,
+      "text": [
+        3.916,
+        5.27
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Ayuthaya.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Bangla MN.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        1.16
+      ],
+      "one_one": [
+        -91.67,
+        0.0
+      ]
+    },
+    {
+      "font": "Bangla Sangam MN.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Baskerville.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        1.453
+      ],
+      "one_one": [
+        -114.75,
+        0.0
+      ]
+    },
+    {
+      "font": "Beirut.ttc",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.77,
+      "text": [
+        0.0,
+        0.479
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "BigCaslon.ttf",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 10.53,
+      "text": [
+        0.0,
+        0.987
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Bodoni 72 OS.ttc",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 8.95,
+      "text": [
+        0.0,
+        1.421
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Bodoni 72 Smallcaps Book.ttf",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.53,
+      "text": [
+        0.0,
+        1.888
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Bodoni 72.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        1.013
+      ],
+      "one_one": [
+        -80.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Bodoni Ornaments.ttf",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Bradley Hand Bold.ttf",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 5.79,
+      "text": [
+        0.0,
+        4.326
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Brush Script.ttf",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 83.95,
+      "text": [
+        0.0,
+        75.99
+      ],
+      "one_one": [
+        -68.36,
+        0.0
+      ]
+    },
+    {
+      "font": "Chalkboard.ttc",
+      "tabular": false,
+      "kerns": true,
+      "within": 13.51,
+      "sign": 11.11,
+      "false_kerns": 0.0,
+      "text": [
+        15.251,
+        13.576
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "ChalkboardSE.ttc",
+      "tabular": true,
+      "kerns": true,
+      "within": 6.76,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        15.251,
+        15.251
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Chalkduster.ttf",
+      "tabular": false,
+      "kerns": true,
+      "within": 12.99,
+      "sign": 1.56,
+      "false_kerns": 0.66,
+      "text": [
+        19.068,
+        19.038
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Charter.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Cochin.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Comic Sans MS Bold.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        0.773
+      ],
+      "one_one": [
+        -61.04,
+        0.0
+      ]
+    },
+    {
+      "font": "Comic Sans MS.ttf",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 4.21,
+      "text": [
+        0.0,
+        3.615
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Copperplate.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Corsiva.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Courier New Bold Italic.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Courier New Bold.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Courier New Italic.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Courier New.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "DIN Alternate Bold.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        0.896
+      ],
+      "one_one": [
+        -70.8,
+        0.0
+      ]
+    },
+    {
+      "font": "DIN Condensed Bold.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        0.443
+      ],
+      "one_one": [
+        -35.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Devanagari Sangam MN.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "DevanagariMT.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.28,
+      "text": [
+        0.0,
+        0.618
+      ],
+      "one_one": [
+        -48.83,
+        0.0
+      ]
+    },
+    {
+      "font": "Didot.ttc",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 2.37,
+      "text": [
+        0.0,
+        0.343
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Diwan Kufi.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.38,
+      "text": [
+        0.0,
+        0.865
+      ],
+      "one_one": [
+        -68.36,
+        0.0
+      ]
+    },
+    {
+      "font": "Diwan Thuluth.ttf",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 11.36,
+      "text": [
+        0.0,
+        3.656
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "EuphemiaCAS.ttc",
+      "tabular": true,
+      "kerns": true,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        12.158,
+        12.158
+      ],
+      "one_one": [
+        0.0,
+        -117.19
+      ]
+    },
+    {
+      "font": "Farah.ttc",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 21.92,
+      "text": [
+        0.0,
+        13.97
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Farisi.ttf",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 30.0,
+      "text": [
+        0.0,
+        10.568
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Futura.ttc",
+      "tabular": true,
+      "kerns": true,
+      "within": 19.05,
+      "sign": 3.03,
+      "false_kerns": 0.0,
+      "text": [
+        24.62,
+        23.508
+      ],
+      "one_one": [
+        -87.89,
+        -146.0
+      ]
+    },
+    {
+      "font": "Galvji.ttc",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 1.32,
+      "text": [
+        0.0,
+        2.589
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Georgia Bold Italic.ttf",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 1.32,
+      "text": [
+        0.0,
+        0.818
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Georgia Bold.ttf",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 1.58,
+      "text": [
+        0.0,
+        1.088
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Georgia Italic.ttf",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 1.05,
+      "text": [
+        0.0,
+        0.792
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Georgia.ttf",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 1.05,
+      "text": [
+        0.0,
+        0.904
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "GillSans.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.79,
+      "text": [
+        0.0,
+        1.885
+      ],
+      "one_one": [
+        -112.3,
+        0.0
+      ]
+    },
+    {
+      "font": "Gujarati Sangam MN.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "GujaratiMT.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.28,
+      "text": [
+        0.0,
+        0.618
+      ],
+      "one_one": [
+        -48.83,
+        0.0
+      ]
+    },
+    {
+      "font": "Gurmukhi MN.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        1.02
+      ],
+      "one_one": [
+        -80.57,
+        0.0
+      ]
+    },
+    {
+      "font": "Gurmukhi Sangam MN.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Gurmukhi.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.28,
+      "text": [
+        0.0,
+        0.618
+      ],
+      "one_one": [
+        -48.83,
+        0.0
+      ]
+    },
+    {
+      "font": "Herculanum.ttf",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.53,
+      "text": [
+        0.0,
+        0.988
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Hoefler Text.ttc",
+      "tabular": false,
+      "kerns": true,
+      "within": 44.44,
+      "sign": 40.0,
+      "false_kerns": 2.16,
+      "text": [
+        1.555,
+        2.245
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "ITFDevanagari.ttc",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 18.95,
+      "text": [
+        0.0,
+        11.796
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Impact.ttf",
+      "tabular": false,
+      "kerns": true,
+      "within": 84.62,
+      "sign": 0.0,
+      "false_kerns": 1.36,
+      "text": [
+        0.696,
+        1.723
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "InaiMathi-MN.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        0.823
+      ],
+      "one_one": [
+        -65.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Iowan Old Style.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Kannada MN.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        1.02
+      ],
+      "one_one": [
+        -80.57,
+        0.0
+      ]
+    },
+    {
+      "font": "Kannada Sangam MN.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "KefaIII.ttf",
+      "tabular": false,
+      "kerns": true,
+      "within": 43.32,
+      "sign": 6.5,
+      "false_kerns": 0.0,
+      "text": [
+        15.387,
+        14.104
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Khmer MN.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.53,
+      "text": [
+        0.0,
+        1.1
+      ],
+      "one_one": [
+        -73.24,
+        0.0
+      ]
+    },
+    {
+      "font": "Khmer Sangam MN.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        0.649
+      ],
+      "one_one": [
+        -51.27,
+        0.0
+      ]
+    },
+    {
+      "font": "Krungthep.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        1.113
+      ],
+      "one_one": [
+        -87.89,
+        0.0
+      ]
+    },
+    {
+      "font": "Lao MN.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        1.02
+      ],
+      "one_one": [
+        -80.57,
+        0.0
+      ]
+    },
+    {
+      "font": "Lao Sangam MN.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Luminari.ttf",
+      "tabular": false,
+      "kerns": true,
+      "within": 41.25,
+      "sign": 36.92,
+      "false_kerns": 2.0,
+      "text": [
+        11.596,
+        8.729
+      ],
+      "one_one": [
+        0.0,
+        -10.0
+      ]
+    },
+    {
+      "font": "Malayalam MN.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        1.02
+      ],
+      "one_one": [
+        -80.57,
+        0.0
+      ]
+    },
+    {
+      "font": "Malayalam Sangam MN.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Marion.ttc",
+      "tabular": false,
+      "kerns": true,
+      "within": 0.0,
+      "sign": 20.0,
+      "false_kerns": 0.53,
+      "text": [
+        1.149,
+        1.588
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Microsoft Sans Serif.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        0.896
+      ],
+      "one_one": [
+        -70.8,
+        0.0
+      ]
+    },
+    {
+      "font": "Mishafi Gold.ttf",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 11.82,
+      "text": [
+        0.0,
+        4.723
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Mishafi.ttf",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 11.82,
+      "text": [
+        0.0,
+        4.723
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Mshtakan.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        0.649
+      ],
+      "one_one": [
+        -51.27,
+        0.0
+      ]
+    },
+    {
+      "font": "Muna.ttc",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 20.77,
+      "text": [
+        0.0,
+        10.808
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Myanmar MN.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        1.02
+      ],
+      "one_one": [
+        -80.57,
+        0.0
+      ]
+    },
+    {
+      "font": "Myanmar Sangam MN.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "NewPeninimMT.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        0.433
+      ],
+      "one_one": [
+        -34.18,
+        0.0
+      ]
+    },
+    {
+      "font": "NotoSansNagMundari-Regular.ttf",
+      "tabular": false,
+      "kerns": true,
+      "within": 100.0,
+      "sign": 100.0,
+      "false_kerns": 14.53,
+      "text": [
+        0.181,
+        5.739
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Oriya MN.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        0.865
+      ],
+      "one_one": [
+        -68.36,
+        0.0
+      ]
+    },
+    {
+      "font": "Oriya Sangam MN.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "PTMono.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "PTSans.ttc",
+      "tabular": true,
+      "kerns": true,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        1.164,
+        1.164
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "PTSerif.ttc",
+      "tabular": true,
+      "kerns": true,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        1.059,
+        1.059
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "PTSerifCaption.ttc",
+      "tabular": true,
+      "kerns": true,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        1.154,
+        1.154
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Papyrus.ttc",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 8.95,
+      "text": [
+        0.0,
+        4.98
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "PartyLET-plain.ttf",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 11.32,
+      "text": [
+        0.0,
+        9.169
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Phosphate.ttc",
+      "tabular": false,
+      "kerns": true,
+      "within": 74.26,
+      "sign": 10.53,
+      "false_kerns": 0.0,
+      "text": [
+        14.431,
+        13.047
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "PlantagenetCherokee.ttf",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 1.58,
+      "text": [
+        0.0,
+        2.64
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Raanana.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Rockwell.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.53,
+      "text": [
+        0.0,
+        1.958
+      ],
+      "one_one": [
+        -131.84,
+        0.0
+      ]
+    },
+    {
+      "font": "STIXGeneral.otf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "STIXGeneralBol.otf",
+      "tabular": true,
+      "kerns": true,
+      "within": 100.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.024,
+        0.024
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "STIXGeneralBolIta.otf",
+      "tabular": true,
+      "kerns": true,
+      "within": 100.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.022,
+        0.022
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "STIXGeneralItalic.otf",
+      "tabular": true,
+      "kerns": true,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.066,
+        0.952
+      ],
+      "one_one": [
+        -70.0,
+        0.0
+      ]
+    },
+    {
+      "font": "STIXTwoMath.otf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "STIXTwoText-Italic.ttf",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.53,
+      "text": [
+        0.0,
+        0.794
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "STIXTwoText.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Sana.ttc",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 21.15,
+      "text": [
+        0.0,
+        4.325
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Sathu.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        1.093
+      ],
+      "one_one": [
+        -86.34,
+        0.0
+      ]
+    },
+    {
+      "font": "Savoye LET.ttc",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 13.95,
+      "text": [
+        0.0,
+        1.849
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Seravek.ttc",
+      "tabular": false,
+      "kerns": true,
+      "within": 84.0,
+      "sign": 9.52,
+      "false_kerns": 0.0,
+      "text": [
+        5.364,
+        4.673
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Shree714.ttc",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 4.74,
+      "text": [
+        0.0,
+        4.649
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "SignPainter.ttc",
+      "tabular": false,
+      "kerns": true,
+      "within": 39.71,
+      "sign": 73.65,
+      "false_kerns": 54.97,
+      "text": [
+        26.87,
+        35.712
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Silom.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        1.139
+      ],
+      "one_one": [
+        -90.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Sinhala MN.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        1.02
+      ],
+      "one_one": [
+        -80.57,
+        0.0
+      ]
+    },
+    {
+      "font": "Sinhala Sangam MN.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        0.618
+      ],
+      "one_one": [
+        -48.83,
+        0.0
+      ]
+    },
+    {
+      "font": "Skia.ttf",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 1.32,
+      "text": [
+        0.0,
+        1.709
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "SnellRoundhand.ttc",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 55.0,
+      "text": [
+        0.0,
+        70.337
+      ],
+      "one_one": [
+        -70.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Songti.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "SukhumvitSet.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "SuperClarendon.ttc",
+      "tabular": false,
+      "kerns": true,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.56,
+      "text": [
+        5.395,
+        6.295
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Tahoma Bold.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Tahoma.ttf",
+      "tabular": true,
+      "kerns": true,
+      "within": 76.92,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.974,
+        0.974
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Tamil MN.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        1.02
+      ],
+      "one_one": [
+        -80.57,
+        0.0
+      ]
+    },
+    {
+      "font": "Tamil Sangam MN.ttc",
+      "tabular": true,
+      "kerns": true,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Telugu MN.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        0.865
+      ],
+      "one_one": [
+        -68.36,
+        0.0
+      ]
+    },
+    {
+      "font": "Telugu Sangam MN.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Thonburi.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        1.113
+      ],
+      "one_one": [
+        -87.89,
+        0.0
+      ]
+    },
+    {
+      "font": "Times New Roman Bold Italic.ttf",
+      "tabular": true,
+      "kerns": true,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.698,
+        0.698
+      ],
+      "one_one": [
+        0.0,
+        -55.18
+      ]
+    },
+    {
+      "font": "Times New Roman Bold.ttf",
+      "tabular": true,
+      "kerns": true,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.698,
+        0.698
+      ],
+      "one_one": [
+        0.0,
+        -55.18
+      ]
+    },
+    {
+      "font": "Times New Roman Italic.ttf",
+      "tabular": true,
+      "kerns": true,
+      "within": 100.0,
+      "sign": 100.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.94,
+        0.521
+      ],
+      "one_one": [
+        -100.1,
+        -74.22
+      ]
+    },
+    {
+      "font": "Times New Roman.ttf",
+      "tabular": true,
+      "kerns": true,
+      "within": 0.0,
+      "sign": 100.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.47,
+        1.171
+      ],
+      "one_one": [
+        -112.3,
+        -37.11
+      ]
+    },
+    {
+      "font": "Trattatello.ttf",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 1.58,
+      "text": [
+        0.0,
+        1.809
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Trebuchet MS Bold Italic.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        0.896
+      ],
+      "one_one": [
+        -70.8,
+        0.0
+      ]
+    },
+    {
+      "font": "Trebuchet MS Bold.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        0.834
+      ],
+      "one_one": [
+        -65.92,
+        0.0
+      ]
+    },
+    {
+      "font": "Trebuchet MS Italic.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Trebuchet MS.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        0.865
+      ],
+      "one_one": [
+        -68.36,
+        0.0
+      ]
+    },
+    {
+      "font": "Verdana Bold Italic.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Verdana Bold.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Verdana Italic.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Verdana.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Waseem.ttc",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 22.73,
+      "text": [
+        0.0,
+        13.231
+      ],
+      "one_one": [
+        -36.62,
+        0.0
+      ]
+    },
+    {
+      "font": "Zapfino.ttf",
+      "tabular": false,
+      "kerns": true,
+      "within": 0.0,
+      "sign": 100.0,
+      "false_kerns": 56.15,
+      "text": [
+        1.156,
+        67.546
+      ],
+      "one_one": [
+        -75.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Symbol.ttf",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.0,
+        0.0
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "Times.ttc",
+      "tabular": true,
+      "kerns": true,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.0,
+      "text": [
+        0.464,
+        0.464
+      ],
+      "one_one": [
+        0.0,
+        -36.62
+      ]
+    },
+    {
+      "font": "ヒラギノ丸ゴ ProN W4.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        1.266
+      ],
+      "one_one": [
+        -100.0,
+        0.0
+      ]
+    },
+    {
+      "font": "ヒラギノ明朝 ProN.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        1.772
+      ],
+      "one_one": [
+        -140.0,
+        0.0
+      ]
+    },
+    {
+      "font": "ヒラギノ角ゴシック W0.ttc",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 13.16,
+      "text": [
+        0.0,
+        5.807
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "ヒラギノ角ゴシック W1.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        1.392
+      ],
+      "one_one": [
+        -110.0,
+        0.0
+      ]
+    },
+    {
+      "font": "ヒラギノ角ゴシック W2.ttc",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 4.74,
+      "text": [
+        0.0,
+        4.428
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "ヒラギノ角ゴシック W3.ttc",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 4.74,
+      "text": [
+        0.0,
+        5.081
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "ヒラギノ角ゴシック W4.ttc",
+      "tabular": false,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 4.47,
+      "text": [
+        0.0,
+        4.764
+      ],
+      "one_one": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "font": "ヒラギノ角ゴシック W5.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        1.392
+      ],
+      "one_one": [
+        -110.0,
+        0.0
+      ]
+    },
+    {
+      "font": "ヒラギノ角ゴシック W6.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        1.392
+      ],
+      "one_one": [
+        -110.0,
+        0.0
+      ]
+    },
+    {
+      "font": "ヒラギノ角ゴシック W7.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        1.392
+      ],
+      "one_one": [
+        -110.0,
+        0.0
+      ]
+    },
+    {
+      "font": "ヒラギノ角ゴシック W8.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        1.392
+      ],
+      "one_one": [
+        -110.0,
+        0.0
+      ]
+    },
+    {
+      "font": "ヒラギノ角ゴシック W9.ttc",
+      "tabular": true,
+      "kerns": false,
+      "within": 0.0,
+      "sign": 0.0,
+      "false_kerns": 0.26,
+      "text": [
+        0.0,
+        1.392
+      ],
+      "one_one": [
+        -110.0,
+        0.0
+      ]
+    }
+  ]
+}

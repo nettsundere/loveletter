@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  The window manager for the blackbox UI runs under Xvfb. It exists so that
+  window focus is real: a window the app presents is the window `xdotool key`
+  types into, the way it is on a desktop.
+
+  Its keyboard section is deliberately empty. Openbox's stock configuration
+  binds Shift+Alt+arrows, Ctrl+Alt+arrows, Alt+Tab, Alt+F4 and more for
+  itself, and a chord the window manager grabs never reaches the app under
+  test: a scenario that sends `alt+shift+right` to break a smooth handle
+  would move the window to the next desktop instead. Nothing in a test needs
+  a window-manager shortcut, so there are none. The mouse bindings are left at
+  their defaults, which is what gives a clicked window focus.
+
+  Start openbox with this file's absolute path: given a relative one it
+  silently falls back to its stock configuration, shortcuts and all.
+-->
+<openbox_config xmlns="http://openbox.org/3.4/rc">
+  <focus>
+    <focusNew>yes</focusNew>
+    <followMouse>no</followMouse>
+    <focusLast>yes</focusLast>
+  </focus>
+  <desktops>
+    <number>1</number>
+  </desktops>
+  <keyboard/>
+</openbox_config>

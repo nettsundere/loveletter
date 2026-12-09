@@ -1,0 +1,54 @@
+[package]
+name = "loveletter-ui-driver"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "Blackbox driver for the loveletter native UIs through platform accessibility APIs"
+
+[dependencies]
+loveletter-ui-ids.workspace = true
+thiserror.workspace = true
+image.workspace = true
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2.workspace = true
+objc2-core-foundation = { workspace = true, features = ["CFBase", "CFString", "CFArray", "CFNumber", "CFDictionary", "CFCGTypes", "CFDate"] }
+# Names the noon of a day on this machine's clock, for a date field.
+chrono.workspace = true
+objc2-core-graphics = { workspace = true, features = ["CGEvent", "CGEventTypes", "libc"] }
+objc2-application-services = { workspace = true, features = ["HIServices", "AXError", "libc"] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+# Without atspi's connection: its list of peers reads the bus's signals in
+# a task that stops reading them, and then the whole connection stops (see
+# `AccessibilityBus` in src/linux.rs).
+atspi = { workspace = true, features = ["proxies", "tokio"] }
+tokio.workspace = true
+
+# UI Automation, the accessibility API that Narrator reads, and the input,
+# clipboard and window calls that a scenario needs. The test window that the
+# driver's own scenario drives uses the same crate.
+[target.'cfg(windows)'.dependencies]
+windows = { workspace = true, features = [
+  "Win32_Foundation",
+  "Win32_Graphics_Dwm",
+  "Win32_Graphics_Gdi",
+  "Win32_Storage_Xps",
+  "Win32_System_Com",
+  "Win32_System_DataExchange",
+  "Win32_System_LibraryLoader",
+  "Win32_System_Memory",
+  "Win32_System_Ole",
+  "Win32_System_Threading",
+  "Win32_System_Variant",
+  "Win32_UI_Accessibility",
+  "Win32_UI_HiDpi",
+  "Win32_UI_Input_KeyboardAndMouse",
+  "Win32_UI_WindowsAndMessaging",
+] }
+
+[lints]
+workspace = true

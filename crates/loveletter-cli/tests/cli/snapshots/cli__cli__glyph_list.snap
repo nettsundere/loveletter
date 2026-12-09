@@ -1,0 +1,35 @@
+---
+source: crates/loveletter-cli/tests/cli/cli.rs
+expression: list
+---
+{
+  "glyphs": [
+    {
+      "advance": 540.0,
+      "baked": false,
+      "contours": 1,
+      "name": "n",
+      "parts": 0,
+      "script": "latin",
+      "status": "designed",
+      "strokes": 2,
+      "unicodes": [
+        "U+006E",
+        "U+0146"
+      ]
+    },
+    {
+      "advance": 500.0,
+      "baked": false,
+      "contours": 0,
+      "name": "o",
+      "parts": 0,
+      "script": "latin",
+      "status": "placeholder",
+      "strokes": 0,
+      "unicodes": [
+        "U+006F"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <title>loveletter (simple)</title>
+  <desc>Flat small-size mark: envelope silhouette with a filled heart-shaped red wax seal. Three colours, no filters or gradients; recolour the three fills for monochrome use.</desc>
+  <!-- paper -->
+  <rect x="2.5" y="6.5" width="27" height="19" rx="2" fill="#f3e7cb" stroke="#6b4a1e" stroke-width="1"/>
+  <!-- flap crease -->
+  <path d="M3 7.5 L16 18 L29 7.5" fill="none" stroke="#6b4a1e" stroke-width="1" stroke-linejoin="round"/>
+  <!-- bottom creases -->
+  <path d="M3 24.5 L16 18 M29 24.5 L16 18" fill="none" stroke="#6b4a1e" stroke-width="1" stroke-opacity="0.5" stroke-linecap="round"/>
+  <!-- heart-shaped wax seal -->
+  <path d="M16 25 C13.8 22.8 9.5 19.6 9.5 15.8 C9.5 13.3 11.4 11.6 13.3 11.6 C14.7 11.6 15.6 12.5 16 13.3 C16.4 12.5 17.3 11.6 18.7 11.6 C20.6 11.6 22.5 13.3 22.5 15.8 C22.5 19.6 18.2 22.8 16 25 Z" fill="#c2181f"/>
+</svg>

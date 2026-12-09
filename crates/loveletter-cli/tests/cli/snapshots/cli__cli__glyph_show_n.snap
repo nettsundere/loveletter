@@ -1,0 +1,116 @@
+---
+source: crates/loveletter-cli/tests/cli/cli.rs
+expression: shown
+---
+{
+  "glyph": {
+    "advance": 540.0,
+    "alternate": null,
+    "anchors": [
+      {
+        "name": "top",
+        "x": 270.0,
+        "y": 520.0
+      }
+    ],
+    "apex": null,
+    "background": null,
+    "baked": false,
+    "components": [],
+    "composed": false,
+    "effective_pen": {
+      "angle_deg": 0.0,
+      "contrast": 0.1,
+      "join": "round",
+      "shape": "ellipse",
+      "width": 80.0
+    },
+    "foreground": null,
+    "join_form_by_hand": null,
+    "joins": null,
+    "joins_drawn_from": null,
+    "layers": [],
+    "layout_engine": 0,
+    "ligature_by_hand": null,
+    "ligature_kind": "liga",
+    "ligature_of": [],
+    "name": "n",
+    "outline": [
+      {
+        "path": "M20,500 L20,0 L100,0 L100.047437,351.878104 C100.050764,376.559247 133.51379,391.928559 152.543119,398.444452 C156.008182,399.630935 159.514476,400.699202 163.039825,401.692334 C167.376994,402.914165 171.758496,403.982701 176.15983,404.948183 C185.434214,406.982622 195.104481,408.503039 204.534858,409.558622 C216.303653,410.875955 228.155288,411.500018 239.995859,411.500018 C250.416484,411.500018 260.870587,411.013958 271.243026,409.999084 C280.777793,409.066172 290.548056,407.670986 299.942105,405.765985 C304.420835,404.857751 308.881428,403.846882 313.300734,402.683419 C317.487777,401.581103 321.651348,400.377304 325.760581,399.013252 C347.693585,391.732637 380.000652,377.256637 380.000605,349.802072 L380,0 C379.999963,-21.209857 399.975836,-36 420,-36 C440.022672,-36 460.001977,-21.209867 460,0 L459.96713,352.594382 C459.966186,362.720411 457.829656,373.092312 454.488403,382.616925 C436.337641,434.357695 380.109441,460.996896 330.483335,473.122187 C316.502585,476.538144 302.291503,479.004305 288.002845,480.701889 C272.079539,482.593679 256.035177,483.500009 240.001407,483.500009 C192.828415,483.500009 143.087022,476.168506 100,456.10561 L100,500 Z"
+      }
+    ],
+    "overrides": [],
+    "pen": null,
+    "pen_scale": null,
+    "pen_scale_at_most": false,
+    "position_form": null,
+    "reordering": null,
+    "run_piece": null,
+    "shapes": [],
+    "shaping": null,
+    "status": "designed",
+    "strokes": [
+      {
+        "end": null,
+        "id": "stem",
+        "role": "stem",
+        "skeleton": "M 60 0 L 60 500",
+        "start": null,
+        "width": {
+          "kind": "uniform"
+        }
+      },
+      {
+        "end": {
+          "kind": "round"
+        },
+        "id": "arch",
+        "role": "bowl",
+        "skeleton": "M 60 350 C 60 480 420 480 420 350 L 420 0",
+        "start": null,
+        "width": {
+          "kind": "uniform"
+        }
+      }
+    ],
+    "structure": null,
+    "terminal_symbol": null,
+    "unicodes": [
+      "n",
+      "ņ"
+    ]
+  },
+  "terminals": [
+    {
+      "end": {
+        "from": "default",
+        "terminal": {
+          "kind": "butt"
+        }
+      },
+      "start": {
+        "from": "default",
+        "terminal": {
+          "kind": "butt"
+        }
+      },
+      "stroke": "stem"
+    },
+    {
+      "end": {
+        "from": "stroke",
+        "terminal": {
+          "kind": "round"
+        }
+      },
+      "start": {
+        "from": "default",
+        "terminal": {
+          "kind": "butt"
+        }
+      },
+      "stroke": "arch"
+    }
+  ]
+}

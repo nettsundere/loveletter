@@ -1,0 +1,39 @@
+[package]
+name = "loveletter-ui-windows"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "Native Windows (WinUI 3) UI for loveletter"
+
+[[bin]]
+name = "loveletter-windows"
+path = "src/main.rs"
+
+# Off Windows the program only says that it runs on Windows, so every crate
+# that it uses is a dependency on Windows alone.
+[target.'cfg(windows)'.dependencies]
+loveletter-font.workspace = true
+loveletter-format.workspace = true
+loveletter-render.workspace = true
+loveletter-compile.workspace = true
+loveletter-ui-ids.workspace = true
+loveletter-ui-text.workspace = true
+kurbo.workspace = true
+chrono.workspace = true
+serde_json.workspace = true
+# The WinUI 3 bindings in src/bindings.rs are written by windows-bindgen from
+# the Windows App SDK's metadata (`cargo xtask winappsdk-bindings`; the types
+# they hold are listed in winappsdk-filter.txt). They build on windows-core
+# and its companion crates, which the other systems do not need.
+windows-core.workspace = true
+windows-collections.workspace = true
+windows-future.workspace = true
+windows-numerics.workspace = true
+windows-reference.workspace = true
+windows-time.workspace = true
+
+[lints]
+workspace = true

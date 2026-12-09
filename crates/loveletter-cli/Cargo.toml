@@ -1,0 +1,59 @@
+[package]
+name = "loveletter-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "loveletter command line: every operation as a subcommand with JSON in and out"
+
+[[bin]]
+name = "loveletter"
+path = "src/main.rs"
+
+[dependencies]
+loveletter-font.workspace = true
+loveletter-format.workspace = true
+loveletter-compile.workspace = true
+tempfile.workspace = true
+loveletter-render.workspace = true
+clap.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+shlex = "2"
+schemars.workspace = true
+kurbo.workspace = true
+sha2.workspace = true
+hex.workspace = true
+image.workspace = true
+vtracer.workspace = true
+flate2.workspace = true
+time.workspace = true
+chrono.workspace = true
+loveletter-process.workspace = true
+
+[build-dependencies]
+# Stamps the sources of the commands (see build.rs).
+sha2.workspace = true
+
+# The read-stop test signals the command and asks the kernel which of its
+# readers still run.
+[target.'cfg(unix)'.dev-dependencies]
+rustix.workspace = true
+
+[dev-dependencies]
+assert_cmd.workspace = true
+harfrust.workspace = true
+read-fonts.workspace = true
+fd-lock.workspace = true
+insta.workspace = true
+plist.workspace = true
+tempfile.workspace = true
+skrifa.workspace = true
+tiny-skia.workspace = true
+flate2.workspace = true
+brotli.workspace = true
+
+[lints]
+workspace = true

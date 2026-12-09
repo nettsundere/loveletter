@@ -1,0 +1,7 @@
+[toolchain]
+channel = "1.100.0"
+components = ["rustfmt", "clippy", "llvm-tools-preview", "rust-src"]
+# Both Windows machines, so that every checkout and the Windows VM get their
+# standard libraries with the pinned version. The VM had x86_64 only for an
+# earlier version, and the x86_64 app did not build there (2026-11-17).
+targets = ["aarch64-pc-windows-gnullvm", "x86_64-pc-windows-gnullvm"]

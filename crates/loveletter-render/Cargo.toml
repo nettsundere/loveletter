@@ -1,0 +1,28 @@
+[package]
+name = "loveletter-render"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "Device-neutral scene and PNG raster for loveletter"
+
+[dependencies]
+loveletter-font.workspace = true
+kurbo.workspace = true
+tiny-skia.workspace = true
+png.workspace = true
+sha2.workspace = true
+hex.workspace = true
+serde.workspace = true
+icu_properties.workspace = true
+rayon.workspace = true
+serde_json.workspace = true
+schemars.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+
+[lints]
+workspace = true

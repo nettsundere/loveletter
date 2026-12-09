@@ -1,0 +1,453 @@
+# Han structures the tool hand-encodes, to close the gap the hfhchan data
+# leaves whole: every character of the CJK Unified Ideographs block that
+# `font compose --han --missing` still found whole after `han_ids.txt`.
+#
+# Each row is written by hand from the character's structure as shown by
+# GlyphWiki (https://glyphwiki.org) and CHISE
+# (https://chise.nijl.ac.jp/ids-find, https://gitlab.chise.org/CHISE/ids),
+# used as references only; nothing is copied from those data files. The
+# decomposition of a character is a fact (氵 + 替 = 澘), not an expression.
+# Where a structure names a part Unicode encodes only as a variant or
+# compatibility ideograph, the row names the unified ideograph the font
+# already draws (𣈅 as 替, 穀 as 穀). A character whose needed part exists
+# nowhere the font draws is left out of this file, not guessed.
+#
+# character<TAB>its structure
+#
+# MIT License
+#
+# Copyright (c) 2026 the loveletter authors
+#
+# Permission is hereby granted, free of charge, to any person obtaining a copy
+# of this software and associated documentation files (the "Software"), to deal
+# in the Software without restriction, including without limitation the rights
+# to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+# copies of the Software, and to permit persons to whom the Software is
+# furnished to do so, subject to the following conditions:
+#
+# The above copyright notice and this permission notice shall be included in all
+# copies or substantial portions of the Software.
+#
+# THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+# IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+# FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+# AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+# LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+# OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+# SOFTWARE.
+丆	⿱一丿
+丒	⿱⿻刀丶一
+丠	⿱北一
+丷	⿰丶丿
+亝	⿱厽二
+亴	⿳⿳亠口冖土九
+仧	⿱上人
+仭	⿰亻⿹刀丿
+仺	⿱𠆢⿷匸一
+佱	⿱亼正
+俢	⿰亻⿱攵彡
+俻	⿰亻备
+倂	⿰亻⿰⿱丿干⿱丿干
+倶	⿰亻⿱目⿱一八
+偹	⿸攸田
+傘	⿱人⿱⿰仌仌十
+傡	⿰亻竝
+兏	⿸厂⿱上儿
+兠	⿱北皃
+兦	⿺𠃊入
+兯	⿱丷⿹𠃌丨
+兿	⿱䒑⿱执云
+冦	⿱冖⿺元攴
+冩	⿱冖舄
+凈	⿰冫爭
+凖	⿱准十
+凢	⿱丿几
+凣	⿱丨几
+凩	⿵𠘨木
+凾	⿶凵⿸⿹了口又
+刄	⿹刀丿
+刉	⿰乞刂
+剱	⿰㑒刃
+劔	⿰僉⿹刀丿
+勗	⿱曰助
+勲	⿱動灬
+匄	⿹勹亡
+匇	⿹勹夕
+卄	⿱一⿰丨丨
+卨	⿱卜咼
+卪	⿴卩丶
+厁	⿱斜⿹𠃌丨
+厑	⿸厂叱
+厰	⿸厂敞
+叐	⿱丿友
+叓	⿱⿻一中又
+叞	⿰⿸尸示又
+叧	⿱口刀
+呑	⿱夭口
+咶	⿰口舌
+哛	⿱叱分
+唕	⿰口皁
+喦	⿻品山
+噐	⿴㗊工
+嚔	⿰口⿳⿱十冖田⿱厶龰
+嚺	⿰口⿺遂罒
+囘	⿵冂巳
+圎	⿴囗貟
+圏	⿴囗巻
+圗	⿴囗⿳厶十囬
+坙	⿱⿱一巛土
+埓	⿰土⿳爫丿寸
+堶	⿰土⿱左月
+増	⿰土曽
+壊	⿰土⿱⿱十⺫衣
+壥	⿰土⿸厂墨
+壭	⿱士⿹𠃌丨
+壼	⿳士冖亞
+夁	⿳士⺫固
+夑	⿶⿱炏夂言
+夛	⿱彐夕
+夣	⿱⿳𠫓⺫冖夕
+夶	⿰大大
+奍	⿱⿱丷夫⿰丿丨
+姡	⿰女舌
+媠	⿰女⿱左月
+媮	⿰女俞
+媯	⿰女為
+嫓	⿰女⿱⿱刀⿵冂㐅比
+嬔	⿺婏生
+孶	⿱茲子
+宍	⿱宀六
+宼	⿷完女
+寎	⿸⿱宀爿丙
+寕	⿳宀⿱⿱一丿⺫丁
+寛	⿱宀莧
+寱	⿸⿱宀爿臬
+寳	⿷⿱⿱宀𡈼貝⿱𠂉小
+尓	⿱𠂉小
+岀	⿱山山
+峕	⿱⿱山亠日
+巬	⿱⿰工几夫
+巺	⿱⿰巳巳⿱一八
+帲	⿰巾⿰⿱丿干⿱丿干
+幑	⿵⿲彳⿱山一攵巾
+幤	⿰敞巾
+幷	⿰⿱丿干⿱丿干
+庒	⿸广圡
+庻	⿸⿸广廿从
+弌	⿹弋一
+弖	⿱弓一
+弚	⿱丷弔
+彚	⿴⿱⿱彐冖木田
+彛	⿱彐⿺⿱米廾分
+彞	⿱彐⿺⿱米廾糸
+徔	⿰彳芝
+徳	⿰彳⿱十⿱罒心
+徴	⿰彳⿰⿱山王攵
+徾	⿵⿲彳㞢攵言
+忁	⿱彳⿳日出⿱大氺
+怸	⿱术心
+悮	⿰忄吴
+惪	⿱直心
+懐	⿰忄⿱⿱十⺫衣
+懖	⿱銛心
+戯	⿰虚戈
+戱	⿰虛戈
+扗	⿰扌土
+扵	⿰扌仒
+捝	⿰扌兑
+掻	⿰扌⿱又虫
+揑	⿰扌⿱臼工
+揷	⿰扌臿
+揺	⿰扌⿱爫缶
+揾	⿰扌昷
+摂	⿰扌⿱耳双
+摿	⿰扌⿱𠆢音
+撃	⿱軗手
+擕	⿰扌雋
+敚	⿰兑攵
+斚	⿳厸冖斗
+斻	⿸𭤨几
+旀	⿰方厼
+昻	⿱日卭
+晩	⿰日免
+暜	⿱竝日
+曵	⿺曳丶
+曻	⿱曰舛
+朂	⿸⿱日耳力
+枤	⿰木犬
+枴	⿰木⿱口刀
+柡	⿰木汞
+栚	⿰木关
+桒	⿱卉木
+桳	⿰木⿱厶夲
+梎	⿰木皀
+梷	⿱⿰占又木
+楕	⿰木⿱左月
+榋	⿰木⿱彐⿰彐彐
+榝	⿰木⿰杀殳
+槑	⿰呆呆
+槖	⿴⿳士冖木石
+様	⿰木⿱⿱䒑土水
+橷	⿰木⿱北皃
+櫜	⿳⿱⿻一中冖咎木
+欳	⿰⿱卜⿵冂⿱一⿰丨丨欠
+歳	⿱止⿵戌小
+毻	⿰⿱左月毛
+浂	⿰氵关
+涚	⿰氵兑
+渆	⿲氵并刂
+渕	⿰氵⿰关刂
+湇	⿰氵⿱立月
+湽	⿰氵⿱⿻巛一田
+満	⿰氵㒼
+溄	⿰氵⿱山⿱夂⿻二丨
+溈	⿰氵為
+潃	⿲氵彳⿱攵月
+澘	⿰氵替
+澚	⿰氵奥
+濲	⿰氵穀
+炿	⿰火⿴⿻⿱丿冂一丶
+烉	⿱⿱刀⿵冂人火
+烪	⿰火关
+焏	⿱⿲口了又灬
+燞	⿺焦欠
+爕	⿱⿲火言火火
+犱	⿰犭丸
+獣	⿰⿱⿱⿰丶丶⿱田一口犬
+玊	⿷王丶
+玍	⿱午一
+瓡	⿰幸瓜
+甁	⿰⿰⿱丿干⿱丿干瓦
+畄	⿱⿰丶丶田
+畵	⿱聿⿶凵田
+痩	⿸疒⿱申又
+皼	⿰壹皮
+盫	⿱⿱合酉皿
+眹	⿰目关
+瞮	⿰目⿰育攵
+秳	⿰禾舌
+稁	⿱⿳亠口冖禾
+稥	⿳禾灬日
+穂	⿰禾恵
+穏	⿰禾⿳爫彐心
+穯	⿰禾⿱⿻土吅回
+窛	⿱穴⿺元女
+窽	⿱穴欵
+竊	⿱穴⿰釆⿳卜⿵冂人禸
+競	⿰竞竞
+笇	⿱竹卞
+笻	⿱竹卭
+筈	⿱竹舌
+箆	⿱竹⿱⿵冂人比
+簈	⿱竹屛
+簒	⿱⿳竹目大么
+簔	⿱竹衰
+簱	⿱竹⿰方其
+籑	⿱⿳竹目大良
+絋	⿰糸広
+絬	⿰糸舌
+綂	⿰糸⿱⿱亠口儿
+緼	⿰糸昷
+繈	⿰糸強
+繋	⿱軗糸
+繌	⿰糸𡕩
+繤	⿱⿱艹⿱目大糸
+纒	⿰糸⿸厂墨
+罓	⿵冂㐅
+罖	⿱罒亽
+羀	⿱网畱
+羐	⿳艹土久
+羙	⿱⿱䒑土火
+翤	⿰⿱口⿵冂⿱一⿰丨丨羽
+耉	⿹考口
+耴	⿰耳乚
+聓	⿰巩耳
+肍	⿰⺼九
+脵	⿰⺼吴
+腁	⿰⺼⿰⿱丿干⿱丿干
+腗	⿰⺼畁
+舗	⿰舎甫
+舧	⿰舟⿵⿱丿几丶
+芲	⿱艹仑
+茒	⿱艹邜
+萛	⿱艹⿱目廾
+萞	⿳艹⿵冂人比
+葘	⿱艹⿱⿻巛一田
+蒀	⿱艹昷
+蒆	⿳艹巩女
+蒍	⿱艹為
+蓘	⿱艹衮
+蕚	⿱艹⿱品亏
+薓	⿱艹⿰氵𠬶
+薫	⿱艹⿱重灬
+藴	⿱艹⿰糸昷
+蘃	⿳艹歮木
+蘷	⿱艹夒
+虁	⿱⿻鿓⿰止巳夂
+蝋	⿰虫⿱⿰丶丶⿵𠘨⿻二丨
+蟗	⿱⿱⿻一中冖⿱出虫
+蠫	⿱⿰豸刂䖵
+蠺	⿳⿰天天日䖵
+衟	⿴行⿱巛𦣻
+褁	⿱果𧘇
+覇	⿱覀䩗
+觽	⿰角嶲
+訙	⿰言丸
+訮	⿰言开
+話	⿰言舌
+説	⿰言兑
+諙	⿰言昏
+謈	⿱暴言
+謡	⿰言䍃
+豜	⿰豕开
+貭	⿸𠂆⿱十貝
+賘	⿰貝⿸广圡
+趏	⿺走舌
+輧	⿰車⿰⿱丿干⿱丿干
+輺	⿰車⿱⿻巛一田
+輼	⿰車昷
+轍	⿰車⿰育攵
+辪	⿰⿱止𠂤辛
+迬	⿺辶主
+逬	⿺辶⿰⿱丿干⿱丿干
+逰	⿺辶⿰扌⿱𠂉子
+逹	⿺辶幸
+邍	⿺辶⿱备录
+郉	⿰幵邑
+醖	⿰酉昷
+釠	⿰金几
+釻	⿰金丸
+鉓	⿰金⿱𠂉巾
+銢	⿰金⿱亠水
+鋄	⿰金⿳一火又
+鋭	⿰金兑
+鍐	⿰金㚇
+鍿	⿰金⿱⿻巛一田
+鎼	⿰金⿸虍手
+鐢	⿱棥金
+鐣	⿰金掌
+鑙	⿰金⿱⿰𥝌尤旨
+閙	⿵門市
+閲	⿵門兑
+隠	⿰阝⿳爫彐心
+隷	⿰⿱士示隶
+霊	⿱雨⿱一亚
+霿	⿱雨⿸敄目
+靌	⿱雨⿷⿱⿱宀𡈼貝⿱𠂉小
+靱	⿰革⿹刀丿
+頢	⿰舌頁
+頽	⿰秃頁
+颳	⿺風舌
+飬	⿱⿱丷夫良
+餠	⿰飠⿰⿱丿干⿱丿干
+騈	⿰馬⿰⿱丿干⿱丿干
+騒	⿰馬⿱又虫
+驝	⿰馬⿴⿳士冖木石
+骪	⿰骨凡
+髺	⿱髟舌
+鬌	⿱髟⿱左月
+鬰	⿱⿱林⿱爻冖⿰鬯彡
+鮝	⿱⿱丷夫魚
+鮺	⿱⺶魚
+鰖	⿰魚⿱左月
+鰛	⿰魚昷
+鰴	⿵⿲彳⿱山一攵魚
+鳯	⿵几鳥
+鴧	⿰宂鳥
+鴰	⿰舌鳥
+鶑	⿰炏鳥
+麫	⿰麥丐
+黙	⿺黒犬
+鼑	⿱卜鼎
+鼡	⿱⿰丶丶⿵𠘨⿻二丨
+齀	⿰鼻瓦
+龫	⿰車⿱𠆢干
+龷	⿱⿱一⿰丨丨一
+龹	⿱丷夫
+龺	⿳十日十
+龻	⿲糸言糸
+鿄	⿱⿰氵刃木
+鿯	⿱物籴
+#
+# China's list of 8,105 general-use characters reaches past the main block.
+# On 2026-11-07 Sea of Love lacked 24 of them that the release has no
+# structure for. The release has no row at all for 23 of them (㧐 𥻗 …), and
+# it gives the 24th (㬚) a part that Unicode cannot encode. The rows below
+# decompose these 24, in the order of the list. Most of them are simplified
+# forms of a traditional character that the release decomposes. Such a row is
+# the traditional structure with each part in its simplified form: 㩳 is 扌
+# beside 雙, so 㧐 is 扌 beside 双. The other rows follow the shape that
+# Hiragino Sans GB draws (𥻗 is 米 beside 查).
+#
+# The release writes the right half of 㬚 (育 beside 攵, as in 徹 and 撤) as
+# a variant that Unicode cannot encode. So the row names 育 and 攵 apart, the
+# closest structure that Unicode can encode, as the row of 轍 above does.
+㧐	⿰扌双
+㧟	⿰扌汇
+𥻗	⿰米查
+𬇕	⿰氵万
+𬘓	⿰纟川
+𣲘	⿰氵无
+𬇙	⿰氵贝
+𬮿	⿰阝岂
+𬍛	⿰王乐
+𬜬	⿱艹问
+𪾢	⿰目见
+𪨰	⿰山曲
+𦙶	⿰⺼古
+𬟽	⿰虫东
+𡎚	⿰土扁
+𫓶	⿰钅肙
+𤧛	⿰王帝
+𫫇	⿰口恶
+𪤗	⿰土翏
+𩾃	⿰鱼免
+𬞟	⿱艹频
+㬚	⿰日⿰育攵
+𬟁	⿱艹鹝
+𦒍	⿰童羽
+#
+# Corrections: a row here stands for the one han_ids.txt gives, where that
+# one composes another character (阶 is 阝 beside 介, not beside 皆), or
+# leaves its inner part no room (the 二 of 弍 fills the corner that 貝
+# needs in 貳, where 二 stands over 貝).
+阶	⿰阝介
+箫	⿱竹肃
+簘	⿱竹粛
+簫	⿱竹肅
+萧	⿱艹肃
+实	⿱宀头
+貳	⿹弋⿱二貝
+贰	⿹弋⿱二贝
+#
+# 希 is a cross over 布, as Heiti and Hiragino draw it, not 爻 over 巾. The
+# meat radical keeps its narrow left form ⺼ only on the left; over or under
+# another part it is drawn as 月, the way the published typefaces draw 胃 and
+# 臂. Each of these rows was read by Vision or compared with Hiragino Sans GB
+# before it was kept: the new structure read better, or drew a shape nearer
+# the reference.
+希	⿱㐅布
+肙	⿱口月
+膚	⿸虍⿱田月
+䏌	⿱八月
+胥	⿱疋月
+厭	⿸厂⿰⿱曰月犬
+肯	⿱止月
+胃	⿱田月
+脅	⿱劦月
+肩	⿸戶月
+脣	⿱辰月
+猒	⿰⿱曰月犬
+甧	⿱甡月
+肎	⿱冖月
+肓	⿱亡月
+胷	⿱匈月
+脀	⿱丞月
+脋	⿱刕月
+腎	⿱臤月
+膂	⿱旅月
+膋	⿱𤇾月
+膺	⿸䧹月
+臀	⿱殿月
+臂	⿱辟月
+臖	⿱興月
