@@ -3873,6 +3873,11 @@ names the stems and zones each glyph was hinted by, and `font hint preview`
 draws a glyph's pixels unhinted and hinted at 11 to 16 px (**Font ›
 Hinting Check…**); `--no-hint` builds without hints.
 
+The hints put the tops and bottoms of letters on whole pixels. Where the screen
+smooths edges up and down, as Linux does, strokes keep the width that was
+drawn, so no letter of a word looks bolder than the others. Where it does not,
+strokes become a whole number of pixels wide.
+
 ### Release
 
 ```sh

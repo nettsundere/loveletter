@@ -1,8 +1,9 @@
 //! CLI blackbox tests: TrueType hints written from the skeleton. A built
 //! font carries `cvt`, `fpgm`, `prep`, `gasp` and glyph programs. The tests
 //! run it through skrifa's TrueType interpreter, which ports FreeType's
-//! behaviour. At text sizes, the zone edges land on whole pixels and the
-//! stems are a whole number of pixels wide. At every size from 9 to 24
+//! behaviour. At text sizes, the zone edges land on whole pixels. The stems
+//! are a whole number of pixels wide where nothing smooths them, and keep the
+//! width that was drawn where the rasteriser smooths. At every size from 9 to 24
 //! pixels, no glyph program fails or throws a point far away.
 //!
 //! CLI e2e rather than a blackbox UI scenario: what is checked is the font
@@ -334,11 +335,11 @@ fn at_text_sizes_edges_land_on_pixels_and_stems_are_whole_pixels() {
             let rows = pts.iter().all(|p| whole(p.1));
             let columns = matches!(c, 'E' | 'T') || pts.iter().all(|p| whole(p.0));
             assert!(rows && columns, "{c} at {ppem}px: {pts:?}");
-            let pts = points(&font, gid(&font, c), ppem, Some(&smooth));
-            assert!(
-                pts.iter().all(|p| whole(p.1)),
-                "{c} smooth at {ppem}px: {pts:?}"
-            );
+            // Where the rasteriser smooths, the letter's top and bottom are
+            // on the grid, and its bars keep their width (see the test of
+            // the ink below).
+            let ys = extent(&points(&font, gid(&font, c), ppem, Some(&smooth)), true);
+            assert!(whole(ys.0) && whole(ys.1), "{c} smooth at {ppem}px: {ys:?}");
         }
         // Round and diagonal letters: the edges at the baseline and x-height
         // (with their overshoots) land on pixel rows. At these sizes, round
@@ -396,6 +397,173 @@ fn every_glyph_program_runs_cleanly_from_nine_to_twenty_four_pixels() {
     // round it (half a pixel more) and set its far edge at the rounded width
     // (half a pixel more). Any larger move means that a hint went wrong.
     assert!(worst.0 <= 1.5, "a point moved {} px: {}", worst.0, worst.1);
+}
+
+/// One contour's points in pixels, without hints and with them.
+struct Contour {
+    plain: Vec<(f32, f32)>,
+    hinted: Vec<(f32, f32)>,
+}
+
+/// Collects a glyph's points contour by contour.
+#[derive(Default)]
+struct Contours(Vec<Vec<(f32, f32)>>);
+
+impl Contours {
+    fn add(&mut self, points: &[(f32, f32)]) {
+        self.0
+            .last_mut()
+            .expect("a contour starts with a move")
+            .extend(points);
+    }
+}
+
+impl OutlinePen for Contours {
+    fn move_to(&mut self, x: f32, y: f32) {
+        self.0.push(vec![(x, y)]);
+    }
+    fn line_to(&mut self, x: f32, y: f32) {
+        self.add(&[(x, y)]);
+    }
+    fn quad_to(&mut self, cx0: f32, cy0: f32, x: f32, y: f32) {
+        self.add(&[(cx0, cy0), (x, y)]);
+    }
+    fn curve_to(&mut self, cx0: f32, cy0: f32, cx1: f32, cy1: f32, x: f32, y: f32) {
+        self.add(&[(cx0, cy0), (cx1, cy1), (x, y)]);
+    }
+    fn close(&mut self) {}
+}
+
+fn contours(font: &FontRef, gid: GlyphId, ppem: f32, hinter: &HintingInstance) -> Vec<Contour> {
+    let glyph = font.outline_glyphs().get(gid).unwrap();
+    let (mut plain, mut hinted) = (Contours::default(), Contours::default());
+    glyph
+        .draw(
+            DrawSettings::unhinted(Size::new(ppem), LocationRef::default()),
+            &mut plain,
+        )
+        .unwrap();
+    glyph
+        .draw(DrawSettings::hinted(hinter, true), &mut hinted)
+        .unwrap();
+    plain
+        .0
+        .into_iter()
+        .zip(hinted.0)
+        .map(|(plain, hinted)| Contour { plain, hinted })
+        .collect()
+}
+
+/// The bowl of an `a` is a contour of its own, and only its lower edge lies
+/// on a stem that the hints move. Its upper edge follows the outline around
+/// it, so the stroke between the two keeps its thickness. Before, the whole
+/// bowl moved with its lower edge, and the stroke above it filled the bowl.
+#[test]
+fn the_stroke_over_the_bowl_of_an_a_keeps_its_thickness() {
+    let (dir, ds) = derived_font();
+    let (_, bytes) = built(dir.path(), &ds, &[]);
+    let font = FontRef::new(&bytes).unwrap();
+    let mut worst = (0.0f32, String::new());
+    for step in 0..=60 {
+        // Every quarter of a pixel: a page that scales its text with the
+        // window asks for sizes between whole pixels.
+        let ppem = 9.0 + step as f32 * 0.25;
+        let hinter = instance(&font, ppem, smooth());
+        let parts = contours(&font, gid(&font, 'a'), ppem, &hinter);
+        assert_eq!(parts.len(), 2, "an outline and its bowl");
+        let height = |c: &Contour| {
+            let (low, high) = extent(&c.plain, true);
+            high - low
+        };
+        let (outer, bowl) = if height(&parts[0]) > height(&parts[1]) {
+            (&parts[0], &parts[1])
+        } else {
+            (&parts[1], &parts[0])
+        };
+        let top = (0..bowl.plain.len())
+            .max_by(|a, b| bowl.plain[*a].1.total_cmp(&bowl.plain[*b].1))
+            .unwrap();
+        let (x, y) = bowl.plain[top];
+        // The point of the outline that is nearest above the bowl's top.
+        let above = (0..outer.plain.len())
+            .filter(|i| outer.plain[*i].1 > y)
+            .min_by(|a, b| {
+                let far = |i: usize| (outer.plain[i].0 - x).hypot(outer.plain[i].1 - y);
+                far(*a).total_cmp(&far(*b))
+            })
+            .unwrap();
+        let before = outer.plain[above].1 - y;
+        let after = outer.hinted[above].1 - bowl.hinted[top].1;
+        if (after - before).abs() > worst.0 {
+            worst = (
+                (after - before).abs(),
+                format!("{before} px became {after} px at {ppem} px"),
+            );
+        }
+    }
+    // Rounding a stem to whole pixels changes its width by half a pixel at
+    // most, so no other stroke may change by more.
+    assert!(worst.0 <= 0.5, "the stroke over the bowl: {}", worst.1);
+}
+
+/// The area that a glyph's contours enclose, in square pixels: the ink that
+/// a smoothing rasteriser draws.
+fn ink(contours: &[Vec<(f32, f32)>]) -> f32 {
+    contours
+        .iter()
+        .map(|c| {
+            (0..c.len())
+                .map(|i| {
+                    let (a, b) = (c[i], c[(i + 1) % c.len()]);
+                    (a.0 * b.1 - b.0 * a.1) / 2.0
+                })
+                .sum::<f32>()
+        })
+        .sum::<f32>()
+        .abs()
+}
+
+/// Hints may make a word darker or lighter, but every letter of it by about
+/// as much. Before, they rounded the bars of `E` and `T` down and left the
+/// slanted strokes of `A` and `N` alone, and those two stood out as bolder.
+#[test]
+fn hints_leave_the_letters_of_a_word_equally_dark() {
+    let (dir, ds) = derived_font();
+    let (_, bytes) = built(dir.path(), &ds, &[]);
+    let font = FontRef::new(&bytes).unwrap();
+    let mut worst = (0.0f32, String::new());
+    for step in 0..=32 {
+        let ppem = 12.0 + step as f32 * 0.25;
+        let hinter = instance(&font, ppem, smooth());
+        let mut shares: Vec<(f32, char)> = "AELNTXV"
+            .chars()
+            .map(|c| {
+                let parts = contours(&font, gid(&font, c), ppem, &hinter);
+                let (plain, hinted): (Vec<_>, Vec<_>) =
+                    parts.into_iter().map(|p| (p.plain, p.hinted)).unzip();
+                (ink(&hinted) / ink(&plain), c)
+            })
+            .collect();
+        shares.sort_by(|a, b| a.0.total_cmp(&b.0));
+        let spread = shares[shares.len() - 1].0 - shares[0].0;
+        if spread > worst.0 {
+            worst = (spread, format!("at {ppem} px: {shares:?}"));
+        }
+    }
+    // A ceiling, to be lowered only. What is left comes from the height of the
+    // letters, which the hints still round to whole pixels.
+    assert!(worst.0 <= 0.12, "{} {}", worst.0, worst.1);
+}
+
+/// A page may ask for 17.4 px. With the flag that forces whole pixels per em,
+/// a rasteriser draws the letters of 17 px at the spacing of 17.4 px.
+#[test]
+fn a_hinted_font_is_drawn_at_the_size_asked_for() {
+    let (dir, ds) = derived_font();
+    let (_, bytes) = built(dir.path(), &ds, &[]);
+    let font = FontRef::new(&bytes).unwrap();
+    let flags = font.head().unwrap().flags().bits();
+    assert_eq!(flags & (1 << 3), 0, "head.flags: {flags:#018b}");
 }
 
 #[test]

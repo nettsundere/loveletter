@@ -6,15 +6,19 @@
 //!
 //! - `cvt` holds each zone's line and overshoot, then the stem widths that
 //!   the font's strokes share (horizontal, then vertical);
-//! - `prep` rounds every stem width to whole pixels (one at least), rounds
-//!   every line, and lets an overshoot show only once it reaches half a pixel
-//!   past its rounded line, so round and flat letters stand on one pixel row
-//!   at text sizes;
+//! - `prep` rounds every stem width to whole pixels (one at least), but only
+//!   where the rasteriser does not smooth up and down. Where it does, the stem
+//!   keeps the width that was drawn: rounded bars would make an E lighter than
+//!   an A, whose slanted strokes no hint rounds. `prep` also rounds every line,
+//!   and lets an overshoot show only once it reaches half a pixel past its
+//!   rounded line, so round and flat letters stand on one pixel row at text
+//!   sizes;
 //! - each glyph's program anchors its zone edges to their lines (`MIAP`),
 //!   links the far edge of each stem at the shared width (`MIRP`), places a
-//!   free stem (a crossbar) between the anchored edges and rounds it, then
-//!   smooths every other point in between (`IUP`). Upright stems are linked
-//!   sideways the same way.
+//!   free stem (a crossbar) between the anchored edges and rounds it, unless
+//!   it meets a slanted stroke, as the bar of an `A` does. It places the ends of each contour that no edge holds between the edges
+//!   around them (`IP`), then smooths every other point in between (`IUP`).
+//!   Upright stems are linked sideways the same way.
 //!
 //! `fpgm` holds the three routines that `prep` runs. Nothing is guessed from
 //! the outline. The plan lists which edges exist and on which line. The
@@ -376,8 +380,10 @@ pub fn hint_with(
         LocaFormat::Short => 0,
         LocaFormat::Long => 1,
     };
-    // Hints are written for whole-pixel sizes.
-    head.flags |= HeadFlags::FORCE_INTEGER_PPEM;
+    // The hints round at any size, so the font is drawn at the size that a
+    // page asks for. Forced to a whole size, the letters of 17 px would stand
+    // at the spacing of 17.4 px.
+    head.flags &= !HeadFlags::FORCE_INTEGER_PPEM;
     let mut maxp: Maxp = built.maxp().map_err(read_error)?.to_owned_table();
     maxp.max_zones = Some(2);
     maxp.max_twilight_points = Some(0);
@@ -532,10 +538,13 @@ mod op {
     pub const DUP: u8 = 0x20;
     pub const POP: u8 = 0x21;
     pub const SWAP: u8 = 0x23;
+    pub const ELSE: u8 = 0x1B;
     pub const CINDEX: u8 = 0x25;
     pub const CALL: u8 = 0x2B;
     pub const FDEF: u8 = 0x2C;
     pub const ENDF: u8 = 0x2D;
+    /// Touch a point where it is.
+    pub const MDAP: u8 = 0x2E;
     /// Touch a point, rounding it to the grid.
     pub const MDAP_ROUND: u8 = 0x2F;
     pub const IUP_Y: u8 = 0x30;
@@ -556,11 +565,14 @@ mod op {
     /// Round a distance (grey).
     pub const ROUND: u8 = 0x68;
     pub const SCANCTRL: u8 = 0x85;
+    /// Ask the rasteriser how it draws.
+    pub const GETINFO: u8 = 0x88;
     pub const SCANTYPE: u8 = 0x8D;
     pub const PUSHB_1: u8 = 0xB0;
-    /// Link a point to rp0 at a control value: set rp0 to it, keep at least
-    /// the minimum distance, round, grey.
-    pub const MIRP_LINK: u8 = 0xFC;
+    /// Link a point to rp0 at a control value: set rp0 to it, grey. It
+    /// neither rounds nor keeps a minimum distance, because `prep` has already
+    /// set the width that the stem takes.
+    pub const MIRP_LINK: u8 = 0xF0;
 }
 
 const F_STEM: i32 = 0;
@@ -568,13 +580,22 @@ const F_OVERSHOOT: i32 = 1;
 const F_ROUND: i32 = 2;
 const FUNCTIONS: u16 = 3;
 
+/// What `prep` asks `GETINFO`: does the rasteriser smooth with grey (bit 5),
+/// or smooth up and down as well as sideways (bit 11)? It answers nought when
+/// horizontal edges are drawn as whole pixels.
+const SMOOTHED_UP_AND_DOWN: i32 = (1 << 5) | (1 << 11);
+
 /// The font program: the three routines that `prep` calls.
 fn font_program() -> Vec<u8> {
     let mut p = Program::default();
-    // 0: a stem width in the cvt, rounded to whole pixels, one at least.
+    // 0: a stem width in the cvt. Where the rasteriser smooths up and down,
+    // the width stays as drawn. Elsewhere it becomes whole pixels, one at
+    // least.
     p.push(&[F_STEM]);
-    p.code
-        .extend([op::FDEF, op::DUP, op::RCVT, op::ROUND, op::DUP]);
+    p.code.push(op::FDEF);
+    p.push(&[SMOOTHED_UP_AND_DOWN]);
+    p.code.extend([op::GETINFO, op::IF, op::POP, op::ELSE]);
+    p.code.extend([op::DUP, op::RCVT, op::ROUND, op::DUP]);
     p.code.extend([
         op::PUSHB_1,
         64,
@@ -585,7 +606,7 @@ fn font_program() -> Vec<u8> {
         64,
         op::EIF,
     ]);
-    p.code.extend([op::WCVTP, op::ENDF]);
+    p.code.extend([op::WCVTP, op::EIF, op::ENDF]);
     // 1: [overshoot, flat] → overshoot = round(flat) + round(overshoot - flat):
     // the overshoot shows once it reaches half a pixel past the rounded line.
     p.push(&[F_OVERSHOOT]);
@@ -737,6 +758,26 @@ impl Outline {
     }
 }
 
+impl Outline {
+    /// Whether the outline leaves the points of a level edge along a slanted
+    /// line that is longer than the edge's stem is `wide`. The bar of an `A`
+    /// meets such lines; the bar of an `H` meets upright ones.
+    fn meets_a_slant(&self, edge: &[usize], wide: f64) -> bool {
+        /// Units across for each unit up: 0.15 leans by about 9 degrees.
+        const SLANT: std::ops::RangeInclusive<f64> = 0.15..=4.0;
+        edge.iter().any(|&i| {
+            let (first, last) = self.contour_of(i);
+            let before = if i == first { last } else { i - 1 };
+            let after = if i == last { first } else { i + 1 };
+            [before, after].iter().any(|n| {
+                let (a, b) = (self.points[i], self.points[*n]);
+                let (across, up) = ((b.0 - a.0).abs(), (b.1 - a.1).abs());
+                up > wide && SLANT.contains(&(across / up))
+            })
+        })
+    }
+}
+
 struct GlyphProgram {
     code: Vec<u8>,
     stack: usize,
@@ -872,7 +913,12 @@ fn glyph_program(
             continue;
         }
         // Keep the stem where it sits between the anchored edges, then round
-        // it. A stem outside them is only rounded where it is.
+        // it. A stem outside them is only rounded where it is. A stem that
+        // meets a slanted stroke is not rounded: its ends are points of that
+        // stroke's edge, and moving them alone would thicken the stroke.
+        let slanted = [stem.low, stem.high]
+            .iter()
+            .any(|e| outline.meets_a_slant(&points[*e], stem.width));
         let y = outline.points[seed].1;
         if let (Some(lo), Some(hi)) = (lowest, highest)
             && lo.2 < y
@@ -882,7 +928,8 @@ fn glyph_program(
             y_steps.add(&[hi.1 as i32], op::SRP2);
             y_steps.add(&[seed as i32], op::IP);
         }
-        y_steps.add(&[seed as i32], op::MDAP_ROUND);
+        let touch = if slanted { op::MDAP } else { op::MDAP_ROUND };
+        y_steps.add(&[seed as i32], touch);
         let rest: Vec<usize> = rest
             .iter()
             .copied()
@@ -906,6 +953,7 @@ fn glyph_program(
             hinted_edges.insert(stem.high);
         }
     }
+    hold_contour_ends(&mut y_steps, &mut touched, outline, true);
     let any_y = !y_steps.steps.is_empty();
 
     // Sideways: each upright stem's left edge rounded, its right edge linked.
@@ -943,6 +991,7 @@ fn glyph_program(
             linked_stems.insert(si);
         }
     }
+    hold_contour_ends(&mut x_steps, &mut touched_x, outline, false);
     let any_x = !x_steps.steps.is_empty();
     if !any_y && !any_x {
         return (row, None);
@@ -978,6 +1027,65 @@ fn glyph_program(
         GlyphHintState::Partly
     };
     (row, Some(GlyphProgram { code, stack }))
+}
+
+/// Place the two ends of every contour (its highest and lowest points, or its
+/// rightmost and leftmost) between the hinted edges around them, where no
+/// hint has placed them yet.
+///
+/// `IUP` works on one contour at a time, and it moves a contour whole when
+/// hints hold it at one edge alone. The bowl of an `a` is such a contour: its
+/// lower edge is a stem's, its upper edge is not. The bowl then moved with
+/// its lower edge while the outline around it did not, and the stroke between
+/// them grew or shrank by up to a pixel. An end beyond the outermost hinted
+/// edge has no edge on its far side, so `IUP` still moves it.
+fn hold_contour_ends(
+    steps: &mut Steps,
+    touched: &mut BTreeSet<usize>,
+    outline: &Outline,
+    vertical: bool,
+) {
+    /// Closer than this to a hinted edge, an end is on that edge.
+    const ON_EDGE: f64 = 1.0;
+    let at = |i: usize| {
+        let p = outline.points[i];
+        if vertical { p.1 } else { p.0 }
+    };
+    let edges: Vec<usize> = touched.iter().copied().collect();
+    let mut start = 0;
+    for &last in &outline.ends {
+        let contour = start..last + 1;
+        start = last + 1;
+        let ends = [
+            contour.clone().min_by(|a, b| at(*a).total_cmp(&at(*b))),
+            contour.max_by(|a, b| at(*a).total_cmp(&at(*b))),
+        ];
+        for end in ends.into_iter().flatten() {
+            let below = edges
+                .iter()
+                .copied()
+                .filter(|e| at(*e) <= at(end))
+                .max_by(|a, b| at(*a).total_cmp(&at(*b)));
+            let above = edges
+                .iter()
+                .copied()
+                .filter(|e| at(*e) >= at(end))
+                .min_by(|a, b| at(*a).total_cmp(&at(*b)));
+            let (Some(below), Some(above)) = (below, above) else {
+                continue;
+            };
+            if touched.contains(&end)
+                || at(end) - at(below) <= ON_EDGE
+                || at(above) - at(end) <= ON_EDGE
+            {
+                continue;
+            }
+            steps.add(&[below as i32], op::SRP1);
+            steps.add(&[above as i32], op::SRP2);
+            steps.add(&[end as i32], op::IP);
+            touched.insert(end);
+        }
+    }
 }
 
 /// Link the far edge `to` of a stem to the point `from` at the stem's shared
