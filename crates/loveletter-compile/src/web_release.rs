@@ -388,6 +388,21 @@ pub fn asked(request: &Request) -> Result<Asked> {
     })
 }
 
+/// The characters that a cut of a font keeps: those of `asked` that the font
+/// `draws`, and the parts that a text engine splits them into (Bengali ো is
+/// ে and া). A page never names such a part, but without it the reader sees
+/// an empty box in the middle of the word.
+fn kept(asked: &BTreeSet<char>, draws: impl Fn(char) -> bool) -> BTreeSet<char> {
+    asked
+        .iter()
+        .filter(|c| draws(**c))
+        .flat_map(|c| {
+            std::iter::once(*c).chain(loveletter_font::layout::parts_engines_look_for(*c))
+        })
+        .filter(|c| draws(*c))
+        .collect()
+}
+
 /// Whether a character is one that a page shows: not a control character.
 fn shown(c: char) -> bool {
     !c.is_control()
@@ -896,11 +911,7 @@ pub fn plan(
             .values()
             .flat_map(|g| g.unicodes.iter().copied())
             .collect();
-        let drawn: BTreeSet<char> = asked
-            .characters
-            .intersection(&drawn_by_font)
-            .copied()
-            .collect();
+        let drawn = kept(&asked.characters, |c| drawn_by_font.contains(&c));
         let missing: String = asked.characters.difference(&drawn_by_font).collect();
         let missing_from_files: String = missing
             .chars()
@@ -925,10 +936,7 @@ pub fn plan(
         // The plan decides as the release does: the same check of the tag,
         // and no file when the cut leaves nothing out.
         let the_rest = rest_tag(request.the_rest.as_deref())?.and_then(|tag| {
-            let left: BTreeSet<char> = drawn_by_font
-                .difference(&asked.characters)
-                .copied()
-                .collect();
+            let left: BTreeSet<char> = drawn_by_font.difference(&drawn).copied().collect();
             (!left.is_empty()).then(|| PlannedFile {
                 file: format!("{stem}-{tag}.woff2"),
                 slice: tag.to_owned(),
@@ -1337,12 +1345,7 @@ fn cut_style(
     the_rest: Option<&str>,
 ) -> Result<Cut> {
     let subsetter = Subsetter::new(ttf)?;
-    let drawn: BTreeSet<char> = asked
-        .characters
-        .iter()
-        .copied()
-        .filter(|c| subsetter.draws(*c))
-        .collect();
+    let drawn = kept(&asked.characters, |c| subsetter.draws(c));
     let missing: Vec<char> = asked
         .characters
         .iter()
@@ -1408,7 +1411,7 @@ fn cut_style(
         None => None,
         Some(tag) => {
             let all: BTreeSet<char> = subsetter.characters().collect();
-            let left: BTreeSet<char> = all.difference(&asked.characters).copied().collect();
+            let left: BTreeSet<char> = all.difference(&drawn).copied().collect();
             if left.is_empty() {
                 None
             } else {

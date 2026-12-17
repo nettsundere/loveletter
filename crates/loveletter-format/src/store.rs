@@ -2915,7 +2915,7 @@ fn with_new_spec(tag: &'static str) -> Vec<&'static str> {
         "deva" => vec!["deva", "dev2"],
         "beng" => vec!["beng", "bng2"],
         "guru" => vec!["guru", "gur2"],
-        "gujr" => vec!["gujr", "guj2"],
+        "gujr" => vec!["gujr", "gjr2"],
         "taml" => vec!["taml", "tml2"],
         "telu" => vec!["telu", "tel2"],
         "knda" => vec!["knda", "knd2"],

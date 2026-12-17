@@ -418,6 +418,53 @@ fn two_part_vowel(c: char) -> Option<(char, char)> {
     Some((char::from_u32(a)?, char::from_u32(b)?))
 }
 
+/// The characters that a text engine may look for in the place of `c`: the
+/// parts of a two-part vowel sign, of Thai ำ and Lao ຳ, and the letter and
+/// the nukta of an Indic letter with a dot (ড় is ড and ়). Core Text splits
+/// them even when the font lacks a part, and then draws an empty box for it.
+/// So a cut of a font keeps these parts beside `c`. A character that no
+/// engine splits has none.
+pub fn parts_engines_look_for(c: char) -> Vec<char> {
+    let split = two_part_vowel(c).or_else(|| {
+        let (a, b) = match u32::from(c) {
+            // Devanagari
+            0x0929 => (0x0928, 0x093C),
+            0x0931 => (0x0930, 0x093C),
+            0x0934 => (0x0933, 0x093C),
+            0x0958 => (0x0915, 0x093C),
+            0x0959 => (0x0916, 0x093C),
+            0x095A => (0x0917, 0x093C),
+            0x095B => (0x091C, 0x093C),
+            0x095C => (0x0921, 0x093C),
+            0x095D => (0x0922, 0x093C),
+            0x095E => (0x092B, 0x093C),
+            0x095F => (0x092F, 0x093C),
+            // Bengali
+            0x09DC => (0x09A1, 0x09BC),
+            0x09DD => (0x09A2, 0x09BC),
+            0x09DF => (0x09AF, 0x09BC),
+            // Gurmukhi
+            0x0A33 => (0x0A32, 0x0A3C),
+            0x0A36 => (0x0A38, 0x0A3C),
+            0x0A59 => (0x0A16, 0x0A3C),
+            0x0A5A => (0x0A17, 0x0A3C),
+            0x0A5B => (0x0A1C, 0x0A3C),
+            0x0A5E => (0x0A2B, 0x0A3C),
+            // Thai and Lao
+            0x0E33 => (0x0E4D, 0x0E32),
+            0x0EB3 => (0x0ECD, 0x0EB2),
+            _ => return None,
+        };
+        Some((char::from_u32(a)?, char::from_u32(b)?))
+    });
+    let Some((a, b)) = split else {
+        return Vec::new();
+    };
+    let mut parts = vec![a, b];
+    parts.extend(parts_engines_look_for(a));
+    parts
+}
+
 /// A two-part vowel sign as a text engine sets it: its parts, when the font
 /// draws them. The engine decomposes the sign before it shapes the cluster
 /// and never composes it again, so a font that draws both parts sets the

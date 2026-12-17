@@ -167,21 +167,21 @@ const TAMIL_ALPHABET: &[u32] = &[
 ];
 const TELUGU_ALPHABET: &[u32] = &[
     0x0C01, 0x0C02, 0x0C03, 0x0C3C, 0x0C4D, 0x0C3F, 0x0C40, 0x0C41, 0x0C42, 0x0C43, 0x0C46, 0x0C47,
-    0x0C48, 0x0C15, 0x0C16, 0x0C17, 0x0C18, 0x0C19, 0x0C1A, 0x0C1B, 0x0C1C, 0x0C1D, 0x0C1E, 0x0C1F,
-    0x0C20, 0x0C21, 0x0C22, 0x0C23, 0x0C24, 0x0C25, 0x0C26, 0x0C27, 0x0C28, 0x0C2A, 0x0C2B, 0x0C2C,
-    0x0C2D, 0x0C2E, 0x0C2F, 0x0C30, 0x0C31, 0x0C32, 0x0C33, 0x0C34, 0x0C35, 0x0C36, 0x0C37, 0x0C38,
-    0x0C39, 0x0C05, 0x0C06, 0x0C07, 0x0C08, 0x0C09, 0x0C0A, 0x0C0B, 0x0C0E, 0x0C0F, 0x0C10, 0x0C12,
-    0x0C13, 0x0C14, 0x0C3E, 0x0C4A, 0x0C4B, 0x0C4C, 0x0C66, 0x0C67, 0x0C68, 0x0C69, 0x0C6A, 0x0C6B,
-    0x0C6C, 0x0C6D, 0x0C6E, 0x0C6F,
+    0x0C48, 0x0C56, 0x0C15, 0x0C16, 0x0C17, 0x0C18, 0x0C19, 0x0C1A, 0x0C1B, 0x0C1C, 0x0C1D, 0x0C1E,
+    0x0C1F, 0x0C20, 0x0C21, 0x0C22, 0x0C23, 0x0C24, 0x0C25, 0x0C26, 0x0C27, 0x0C28, 0x0C2A, 0x0C2B,
+    0x0C2C, 0x0C2D, 0x0C2E, 0x0C2F, 0x0C30, 0x0C31, 0x0C32, 0x0C33, 0x0C34, 0x0C35, 0x0C36, 0x0C37,
+    0x0C38, 0x0C39, 0x0C05, 0x0C06, 0x0C07, 0x0C08, 0x0C09, 0x0C0A, 0x0C0B, 0x0C0E, 0x0C0F, 0x0C10,
+    0x0C12, 0x0C13, 0x0C14, 0x0C3E, 0x0C4A, 0x0C4B, 0x0C4C, 0x0C66, 0x0C67, 0x0C68, 0x0C69, 0x0C6A,
+    0x0C6B, 0x0C6C, 0x0C6D, 0x0C6E, 0x0C6F,
 ];
 const KANNADA_ALPHABET: &[u32] = &[
     0x0C81, 0x0C82, 0x0C83, 0x0CBC, 0x0CCD, 0x0CBF, 0x0CC0, 0x0CC1, 0x0CC2, 0x0CC3, 0x0CC6, 0x0CC7,
-    0x0CC8, 0x0C95, 0x0C96, 0x0C97, 0x0C98, 0x0C99, 0x0C9A, 0x0C9B, 0x0C9C, 0x0C9D, 0x0C9E, 0x0C9F,
-    0x0CA0, 0x0CA1, 0x0CA2, 0x0CA3, 0x0CA4, 0x0CA5, 0x0CA6, 0x0CA7, 0x0CA8, 0x0CAA, 0x0CAB, 0x0CAC,
-    0x0CAD, 0x0CAE, 0x0CAF, 0x0CB0, 0x0CB1, 0x0CB2, 0x0CB3, 0x0CB5, 0x0CB6, 0x0CB7, 0x0CB8, 0x0CB9,
-    0x0C85, 0x0C86, 0x0C87, 0x0C88, 0x0C89, 0x0C8A, 0x0C8B, 0x0C8E, 0x0C8F, 0x0C90, 0x0C92, 0x0C93,
-    0x0C94, 0x0CBE, 0x0CCA, 0x0CCB, 0x0CCC, 0x0CE6, 0x0CE7, 0x0CE8, 0x0CE9, 0x0CEA, 0x0CEB, 0x0CEC,
-    0x0CED, 0x0CEE, 0x0CEF,
+    0x0CC8, 0x0CD5, 0x0CD6, 0x0C95, 0x0C96, 0x0C97, 0x0C98, 0x0C99, 0x0C9A, 0x0C9B, 0x0C9C, 0x0C9D,
+    0x0C9E, 0x0C9F, 0x0CA0, 0x0CA1, 0x0CA2, 0x0CA3, 0x0CA4, 0x0CA5, 0x0CA6, 0x0CA7, 0x0CA8, 0x0CAA,
+    0x0CAB, 0x0CAC, 0x0CAD, 0x0CAE, 0x0CAF, 0x0CB0, 0x0CB1, 0x0CB2, 0x0CB3, 0x0CB5, 0x0CB6, 0x0CB7,
+    0x0CB8, 0x0CB9, 0x0C85, 0x0C86, 0x0C87, 0x0C88, 0x0C89, 0x0C8A, 0x0C8B, 0x0C8E, 0x0C8F, 0x0C90,
+    0x0C92, 0x0C93, 0x0C94, 0x0CBE, 0x0CCA, 0x0CCB, 0x0CCC, 0x0CE6, 0x0CE7, 0x0CE8, 0x0CE9, 0x0CEA,
+    0x0CEB, 0x0CEC, 0x0CED, 0x0CEE, 0x0CEF,
 ];
 const MALAYALAM_ALPHABET: &[u32] = &[
     0x0D01, 0x0D02, 0x0D03, 0x0D3C, 0x0D4D, 0x0D3F, 0x0D40, 0x0D41, 0x0D42, 0x0D43, 0x0D15, 0x0D16,
@@ -190,7 +190,7 @@ const MALAYALAM_ALPHABET: &[u32] = &[
     0x0D2F, 0x0D30, 0x0D31, 0x0D32, 0x0D33, 0x0D34, 0x0D35, 0x0D36, 0x0D37, 0x0D38, 0x0D39, 0x0D7A,
     0x0D7B, 0x0D7C, 0x0D7D, 0x0D7E, 0x0D7F, 0x0D05, 0x0D06, 0x0D07, 0x0D08, 0x0D09, 0x0D0A, 0x0D0B,
     0x0D0E, 0x0D0F, 0x0D10, 0x0D12, 0x0D13, 0x0D14, 0x0D3E, 0x0D46, 0x0D47, 0x0D48, 0x0D4A, 0x0D4B,
-    0x0D4C, 0x0D66, 0x0D67, 0x0D68, 0x0D69, 0x0D6A, 0x0D6B, 0x0D6C, 0x0D6D, 0x0D6E, 0x0D6F,
+    0x0D4C, 0x0D57, 0x0D66, 0x0D67, 0x0D68, 0x0D69, 0x0D6A, 0x0D6B, 0x0D6C, 0x0D6D, 0x0D6E, 0x0D6F,
 ];
 
 /// The test data for one script: its template, its alphabet, and the words
@@ -214,6 +214,11 @@ const SCRIPTS: &[Script] = &[
         words: &[
             ("ক্ষমা", &["beng_ka_ssa", "beng_ma", "beng_aa_matra"]),
             ("কর্ম", &["beng_ka", "beng_ma", "beng_ra.reph"]),
+            // য after a consonant is the ya-phala, a form after the base.
+            (
+                "মূল্য",
+                &["beng_ma", "beng_uu_matra", "beng_la", "beng_ya.post"],
+            ),
             (
                 "প্রেম",
                 &["beng_e_matra", "beng_pa", "beng_ra.below", "beng_ma"],
@@ -306,9 +311,9 @@ const SCRIPTS: &[Script] = &[
                 ],
             ),
             ("అమ్మ", &["tel_a", "tel_ma", "tel_ma.below"]),
+            ("కై", &["tel_ka", "tel_e_matra", "tel_ai_length_mark"]),
         ],
-        // ై is ె and the length mark ౖ, which the template does not draw.
-        in_parts: &[],
+        in_parts: &[('\u{0C48}', 2)],
     },
     Script {
         template: "kannada-basic",
@@ -319,11 +324,22 @@ const SCRIPTS: &[Script] = &[
             ("ಕನ್ನಡ", &["knd_ka", "knd_na", "knd_na.below", "knd_dda"]),
             ("ಅಮ್ಮ", &["knd_a", "knd_ma", "knd_ma.below"]),
             // ೊ is ೆ and ೂ, both after the consonant; ೋ adds the length mark
-            // ೕ, which the template does not draw, so it stays whole.
+            // ೕ, as ೀ and ೇ do.
             ("ಕೊ", &["knd_ka", "knd_e_matra", "knd_uu_matra"]),
-            ("ಕೋ", &["knd_ka", "knd_oo_matra"]),
+            (
+                "ಕೋ",
+                &["knd_ka", "knd_e_matra", "knd_uu_matra", "knd_length_mark"],
+            ),
+            ("ಕೀ", &["knd_ka", "knd_i_matra", "knd_length_mark"]),
+            ("ಕೈ", &["knd_ka", "knd_e_matra", "knd_ai_length_mark"]),
         ],
-        in_parts: &[('\u{0CCA}', 2)],
+        in_parts: &[
+            ('\u{0CC0}', 2),
+            ('\u{0CC7}', 2),
+            ('\u{0CC8}', 2),
+            ('\u{0CCA}', 2),
+            ('\u{0CCB}', 3),
+        ],
     },
     Script {
         template: "malayalam-basic",
@@ -354,9 +370,10 @@ const SCRIPTS: &[Script] = &[
             ),
             ("കൊ", &["mlm_e_matra", "mlm_ka", "mlm_aa_matra"]),
             ("കോ", &["mlm_ee_matra", "mlm_ka", "mlm_aa_matra"]),
+            ("കൌ", &["mlm_e_matra", "mlm_ka", "mlm_au_length_mark"]),
+            ("അമ്മ", &["mlm_a", "mlm_ma_ma"]),
         ],
-        // ൌ is െ and the length mark ൗ, which the template does not draw.
-        in_parts: &[('\u{0D4A}', 2), ('\u{0D4B}', 2)],
+        in_parts: &[('\u{0D4A}', 2), ('\u{0D4B}', 2), ('\u{0D4C}', 2)],
     },
 ];
 
@@ -411,6 +428,49 @@ fn every_indic_template_covers_its_basic_block_and_reviews_clean() {
         let check = ok(&ds, &["check"]);
         let problems = check["problems"].as_array().unwrap();
         assert!(problems.is_empty(), "{}: {problems:?}", script.template);
+    }
+}
+
+/// Core Text applies a script's rules only under the tags that OpenType
+/// registers. The newer Gujarati tag is `gjr2`. Under any other tag Safari
+/// leaves the conjuncts of a word apart.
+#[test]
+fn a_gujarati_font_carries_its_rules_under_the_registered_tags() {
+    use read_fonts::TableProvider;
+    let (_dir, ds) = seeded("gujarati-basic");
+    let (_path, ttf) = build(&ds);
+    let font = read_fonts::FontRef::new(&ttf).unwrap();
+    let gsub = font.gsub().unwrap();
+    let tags: Vec<String> = gsub
+        .script_list()
+        .unwrap()
+        .script_records()
+        .iter()
+        .map(|r| r.script_tag().to_string())
+        .collect();
+    for tag in ["gujr", "gjr2"] {
+        assert!(tags.iter().any(|t| t == tag), "{tag}: {tags:?}");
+    }
+}
+
+/// A cluster that the font has no drawing for keeps the sign that joins it.
+/// Before, the first letter was only drawn narrower, so ন্ম read as নম.
+#[test]
+fn a_cluster_without_a_drawing_keeps_its_joining_sign() {
+    for (template, half, sign) in [
+        ("bengali-basic", "beng_na.half", "beng_halant"),
+        ("malayalam-basic", "mlm_sa.half", "mlm_halant"),
+        ("gujarati-basic", "gjr_da.half", "gjr_halant"),
+    ] {
+        let (_dir, ds) = seeded(template);
+        let glyph = ok(&ds, &["glyph", "show", half]);
+        let parts: Vec<&str> = glyph["glyph"]["components"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .map(|c| c["base"].as_str().unwrap())
+            .collect();
+        assert_eq!(parts.last(), Some(&sign), "{half}: {parts:?}");
     }
 }
 

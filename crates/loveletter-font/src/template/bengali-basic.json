@@ -54,7 +54,7 @@
     {
      "id": "cup",
      "role": "bowl",
-     "skeleton": "M -110 740 C -90 680 90 680 110 740",
+     "skeleton": "M -128 784.4 C -117.1 741.4 -63.1 710 0 710 C 63.1 710 117.1 741.4 128 784.4",
      "start": {
       "kind": "round"
      },
@@ -65,7 +65,7 @@
     {
      "id": "dot",
      "role": "stem",
-     "skeleton": "M 0 800 L 0 801",
+     "skeleton": "M 0 830 L 0 831",
      "start": {
       "kind": "round"
      },
@@ -87,17 +87,17 @@
    "unicodes": [
     "ং"
    ],
-   "advance": 440,
+   "advance": 420,
    "strokes": [
     {
      "id": "ring",
      "role": "bowl",
-     "skeleton": "M 230 585 C 183.054 585 145 546.946 145 500 C 145 453.055 183.054 415 230 415 C 276.945 415 315 453.055 315 500 C 315 546.946 276.945 585 230 585 Z"
+     "skeleton": "M 210 585 C 152 585 105 538 105 480 C 105 422 152 375 210 375 C 268 375 315 422 315 480 C 315 538 268 585 210 585 Z"
     },
     {
      "id": "tail",
      "role": "arm",
-     "skeleton": "M 100 230 L 280 30",
+     "skeleton": "M 110 240 L 320 30",
      "start": {
       "kind": "round"
      },
@@ -112,17 +112,17 @@
    "unicodes": [
     "ঃ"
    ],
-   "advance": 430,
+   "advance": 400,
    "strokes": [
     {
      "id": "upper",
      "role": "bowl",
-     "skeleton": "M 215 580 C 170.816 580 135 544.184 135 500 C 135 455.816 170.816 420 215 420 C 259.184 420 295 455.816 295 500 C 295 544.184 259.184 580 215 580 Z"
+     "skeleton": "M 200 575 C 147.5 575 105 532.5 105 480 C 105 427.5 147.5 385 200 385 C 252.5 385 295 427.5 295 480 C 295 532.5 252.5 575 200 575 Z"
     },
     {
      "id": "lower",
      "role": "bowl",
-     "skeleton": "M 215 210 C 170.816 210 135 174.184 135 130 C 135 85.816 170.816 50 215 50 C 259.184 50 295 85.816 295 130 C 295 174.184 259.184 210 215 210 Z"
+     "skeleton": "M 200 225 C 147.5 225 105 182.5 105 130 C 105 77.5 147.5 35 200 35 C 252.5 35 295 77.5 295 130 C 295 182.5 252.5 225 200 225 Z"
     }
    ]
   },
@@ -163,7 +163,7 @@
     {
      "id": "line",
      "role": "arm",
-     "skeleton": "M -50 -60 L 30 -190",
+     "skeleton": "M -20 -60 L 120 -190",
      "start": {
       "kind": "round"
      },
@@ -188,11 +188,12 @@
    "advance": 0,
    "strokes": [
     {
-     "id": "tail",
+     "id": "loop",
      "role": "bowl",
-     "skeleton": "M -400 10 C -300 -80 -200 -200 -100 -280 C -40 -320 40 -300 60 -240",
+     "skeleton": "M 0 20 L 0 -150 C 0 -195.3 -30.4 -234.9 -74.1 -246.6 C -117.8 -258.3 -164 -239.2 -186.6 -200 C -209.2 -160.8 -202.7 -111.3 -170.7 -79.3 C -138.7 -47.3 -89.2 -40.8 -50 -63.4 C 30 -90 90 -170 140 -260",
      "start": {
-      "kind": "round"
+      "kind": "flat",
+      "angle_deg": 0
      },
      "end": {
       "kind": "round"
@@ -215,20 +216,21 @@
    "advance": 0,
    "strokes": [
     {
-     "id": "tail",
+     "id": "hook",
      "role": "bowl",
-     "skeleton": "M -400 10 C -300 -80 -200 -200 -100 -280 C -40 -320 40 -300 60 -240",
+     "skeleton": "M 0 20 L 0 -20 C 0 -42.1 -17.9 -60 -40 -60 L -70 -60 C -111 -60 -147.3 -86.2 -160.2 -125.1 C -173.1 -164 -159.6 -206.7 -126.7 -231.2 C -93.9 -255.7 -49.1 -256.3 -15.5 -232.8 L 45 -165",
      "start": {
-      "kind": "round"
+      "kind": "flat",
+      "angle_deg": 0
      },
      "end": {
-      "kind": "round"
+      "kind": "butt"
      }
     },
     {
-     "id": "curl",
-     "role": "bowl",
-     "skeleton": "M 60 -240 C 80 -190 40 -160 0 -180",
+     "id": "tail",
+     "role": "arm",
+     "skeleton": "M 45 -165 L 150 -290",
      "start": {
       "kind": "butt"
      },
@@ -253,11 +255,11 @@
    "advance": 0,
    "strokes": [
     {
-     "id": "hook",
+     "id": "wedge",
      "role": "bowl",
-     "skeleton": "M -60 -20 L 20 -150 C 40 -190 100 -180 110 -130",
+     "skeleton": "M 0 10 L -97 -79.5 C -112.7 -94 -108.6 -119.9 -89.2 -128.8 L 130 -230",
      "start": {
-      "kind": "butt"
+      "kind": "round"
      },
      "end": {
       "kind": "round"
@@ -277,1371 +279,12 @@
    "unicodes": [
     "ক"
    ],
-   "advance": 690,
-   "strokes": [
-    {
-     "id": "upper",
-     "role": "arm",
-     "skeleton": "M 330 600 L 50 290",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "lower",
-     "role": "arm",
-     "skeleton": "M 50 290 L 410 20",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "bowl",
-     "role": "bowl",
-     "skeleton": "M 330 600 C 450 540 470 340 360 230",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      6.9,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 340.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 300.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_kha",
-   "unicodes": [
-    "খ"
-   ],
-   "advance": 660,
-   "strokes": [
-    {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 520 600 L 520 0",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "flat",
-      "angle_deg": 0
-     }
-    },
-    {
-     "id": "curl",
-     "role": "bowl",
-     "skeleton": "M 160 600 C 70 600 30 540 50 490 C 70 440 160 430 200 460",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "butt"
-     }
-    },
-    {
-     "id": "neck",
-     "role": "arm",
-     "skeleton": "M 200 460 L 135 247",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "butt"
-     }
-    },
-    {
-     "id": "lower",
-     "role": "arm",
-     "skeleton": "M 50 290 L 520 70",
-     "start": {
-      "kind": "round"
-     },
-     "end": {
-      "kind": "butt"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      6.6,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 520.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 450.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_ga",
-   "unicodes": [
-    "গ"
-   ],
-   "advance": 630,
-   "strokes": [
-    {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 470 600 L 470 0",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "flat",
-      "angle_deg": 0
-     }
-    },
-    {
-     "id": "arc",
-     "role": "bowl",
-     "skeleton": "M 470 540 C 400 600 230 600 140 520 C 60 450 60 330 120 250 L 50 190",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      2.9,
-      0.0,
-      0.0,
-      1.0,
-      340.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 470.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 300.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_gha",
-   "unicodes": [
-    "ঘ"
-   ],
-   "advance": 620,
-   "strokes": [
-    {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 520 600 L 520 0",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "flat",
-      "angle_deg": 0
-     }
-    },
-    {
-     "id": "cup",
-     "role": "bowl",
-     "skeleton": "M 110 600 C 110 450 160 380 260 380 C 330 380 360 420 350 470",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "neck",
-     "role": "arm",
-     "skeleton": "M 260 380 L 150 233",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "butt"
-     }
-    },
-    {
-     "id": "lower",
-     "role": "arm",
-     "skeleton": "M 50 290 L 520 70",
-     "start": {
-      "kind": "round"
-     },
-     "end": {
-      "kind": "butt"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      6.2,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 520.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 450.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_nga",
-   "unicodes": [
-    "ঙ"
-   ],
-   "advance": 690,
-   "strokes": [
-    {
-     "id": "loop",
-     "role": "bowl",
-     "skeleton": "M 310 580 C 265.816 580 230 544.184 230 500 C 230 455.816 265.816 420 310 420 C 354.184 420 390 455.816 390 500 C 390 544.184 354.184 580 310 580 Z"
-    },
-    {
-     "id": "neck",
-     "role": "stem",
-     "skeleton": "M 310 420 L 310 340",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "butt"
-     }
-    },
-    {
-     "id": "bowl",
-     "role": "bowl",
-     "skeleton": "M 60 330 C 50 180 150 40 300 40 C 400 40 470 100 470 180 C 470 260 410 320 330 320 C 300 320 285 300 290 280",
-     "start": {
-      "kind": "round"
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      4.2,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 310.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 300.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_ca",
-   "unicodes": [
-    "চ"
-   ],
-   "advance": 600,
-   "strokes": [
-    {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 520 600 L 520 0",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "flat",
-      "angle_deg": 0
-     }
-    },
-    {
-     "id": "bar",
-     "role": "arm",
-     "skeleton": "M 60 310 L 330 310",
-     "start": {
-      "kind": "round"
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "bowl",
-     "role": "bowl",
-     "skeleton": "M 90 310 C 60 150 150 40 290 40 C 400 40 480 90 520 160",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      6.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 520.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 450.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_cha",
-   "unicodes": [
-    "ছ"
-   ],
-   "advance": 600,
-   "strokes": [
-    {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 520 600 L 520 40",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "flat",
-      "angle_deg": 0
-     }
-    },
-    {
-     "id": "loop",
-     "role": "bowl",
-     "skeleton": "M 110 600 C 60 540 40 450 100 390 C 160 340 290 360 310 420 C 325 470 290 500 250 490",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "lower",
-     "role": "arm",
-     "skeleton": "M 50 290 L 520 70",
-     "start": {
-      "kind": "round"
-     },
-     "end": {
-      "kind": "butt"
-     }
-    },
-    {
-     "id": "tail",
-     "role": "bowl",
-     "skeleton": "M 520 40 C 520 -40 470 -100 400 -110 C 370 -115 340 -105 330 -90",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      6.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 520.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 450.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_ja",
-   "unicodes": [
-    "জ"
-   ],
-   "advance": 800,
-   "strokes": [
-    {
-     "id": "left",
-     "role": "bowl",
-     "skeleton": "M 110 600 L 110 350 C 110 200 190 110 300 100 C 400 90 470 150 480 230",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "bar",
-     "role": "crossbar",
-     "skeleton": "M 110 300 L 505 300",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "butt"
-     }
-    },
-    {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 505 600 L 505 150",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "hook",
-     "role": "bowl",
-     "skeleton": "M 680 600 C 700 450 710 250 660 0",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      8.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 505.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 300.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_jha",
-   "unicodes": [
-    "ঝ"
-   ],
-   "advance": 770,
-   "strokes": [
-    {
-     "id": "left",
-     "role": "stem",
-     "skeleton": "M 120 600 L 120 330",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "butt"
-     }
-    },
-    {
-     "id": "bar",
-     "role": "crossbar",
-     "skeleton": "M 120 330 L 610 330",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "butt"
-     }
-    },
-    {
-     "id": "bowl",
-     "role": "bowl",
-     "skeleton": "M 120 330 L 120 230 C 120 120 200 50 320 50 C 420 50 490 90 520 150",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "diag",
-     "role": "arm",
-     "skeleton": "M 120 330 L 610 130",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "butt"
-     }
-    },
-    {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 610 600 L 610 130",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      7.7,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 610.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 320.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_nya",
-   "unicodes": [
-    "ঞ"
-   ],
-   "advance": 950,
-   "strokes": [
-    {
-     "id": "ring",
-     "role": "bowl",
-     "skeleton": "M 520 490 C 453.724 490 400 436.276 400 370 C 400 303.724 453.724 250 520 250 C 586.276 250 640 303.724 640 370 C 640 436.276 586.276 490 520 490 Z"
-    },
-    {
-     "id": "neck",
-     "role": "stem",
-     "skeleton": "M 590 475 L 620 600",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "flat",
-      "angle_deg": 0
-     }
-    },
-    {
-     "id": "tail",
-     "role": "bowl",
-     "skeleton": "M 430 290 C 370 230 320 130 260 80 C 240 65 215 60 200 70",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "left",
-     "role": "bowl",
-     "skeleton": "M 60 440 C 110 420 200 400 230 310 C 245 260 210 220 130 230",
-     "start": {
-      "kind": "round"
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      3.2,
-      0.0,
-      0.0,
-      1.0,
-      380.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 480.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 300.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_tta",
-   "unicodes": [
-    "ট"
-   ],
-   "advance": 560,
-   "strokes": [
-    {
-     "id": "body",
-     "role": "bowl",
-     "skeleton": "M 420 600 L 420 300 C 420 130 340 30 240 30 C 140 30 100 110 110 190 C 120 270 200 310 270 300 C 285 300 280 298 270 295",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      5.2,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 420.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 300.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_ttha",
-   "unicodes": [
-    "ঠ"
-   ],
-   "advance": 560,
-   "strokes": [
-    {
-     "id": "body",
-     "role": "bowl",
-     "skeleton": "M 430 600 L 430 250 C 430 130 360 50 260 50 C 160 50 100 120 100 210 C 100 300 170 350 270 350 C 360 350 420 300 430 250",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "bar",
-     "role": "crossbar",
-     "skeleton": "M 110 430 C 110 455 125 470 160 470 L 430 470",
-     "start": {
-      "kind": "round"
-     },
-     "end": {
-      "kind": "butt"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      5.2,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 430.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 300.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_dda",
-   "unicodes": [
-    "ড"
-   ],
-   "advance": 670,
-   "strokes": [
-    {
-     "id": "body",
-     "role": "bowl",
-     "skeleton": "M 120 600 L 110 250 C 100 140 170 70 280 70 C 380 70 430 140 420 240 C 410 300 370 330 330 320",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      5.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 440.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 300.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_ddha",
-   "unicodes": [
-    "ঢ"
-   ],
-   "advance": 600,
-   "strokes": [
-    {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 520 600 L 520 0",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "flat",
-      "angle_deg": 0
-     }
-    },
-    {
-     "id": "body",
-     "role": "bowl",
-     "skeleton": "M 120 600 L 110 220 C 100 100 190 40 300 40 C 400 40 480 90 520 160",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "curl",
-     "role": "arm",
-     "skeleton": "M 520 420 C 470 420 440 380 440 340",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      6.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 520.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 450.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_nna",
-   "unicodes": [
-    "ণ"
-   ],
-   "advance": 610,
-   "strokes": [
-    {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 520 600 L 520 0",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "flat",
-      "angle_deg": 0
-     }
-    },
-    {
-     "id": "bowl",
-     "role": "bowl",
-     "skeleton": "M 100 600 L 90 220 C 80 110 170 40 290 40 C 400 40 480 80 520 150",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "diag",
-     "role": "arm",
-     "skeleton": "M 110 580 L 370 300",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      6.1,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 520.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 450.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_ta",
-   "unicodes": [
-    "ত"
-   ],
-   "advance": 680,
-   "strokes": [
-    {
-     "id": "body",
-     "role": "bowl",
-     "skeleton": "M 500 600 L 140 330 C 70 270 60 150 130 90 C 220 20 380 40 420 150 C 440 230 420 300 370 320 C 330 335 300 310 300 270",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      5.8,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 500.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 300.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_tha",
-   "unicodes": [
-    "থ"
-   ],
-   "advance": 680,
-   "strokes": [
-    {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 520 600 L 520 0",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "flat",
-      "angle_deg": 0
-     }
-    },
-    {
-     "id": "loop",
-     "role": "bowl",
-     "skeleton": "M 110 600 C 60 540 40 450 100 390 C 160 340 290 360 310 420 C 325 470 290 500 250 490",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "lower",
-     "role": "arm",
-     "skeleton": "M 50 290 L 520 70",
-     "start": {
-      "kind": "round"
-     },
-     "end": {
-      "kind": "butt"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      6.8,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 520.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 450.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_da",
-   "unicodes": [
-    "দ"
-   ],
-   "advance": 560,
-   "strokes": [
-    {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 430 600 L 430 0",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "flat",
-      "angle_deg": 0
-     }
-    },
-    {
-     "id": "diag",
-     "role": "arm",
-     "skeleton": "M 130 600 L 330 140",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "butt"
-     }
-    },
-    {
-     "id": "hook",
-     "role": "bowl",
-     "skeleton": "M 330 140 C 380 110 400 170 390 230 C 383 265 360 280 345 270",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      5.2,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 430.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 300.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_dha",
-   "unicodes": [
-    "ধ"
-   ],
-   "advance": 610,
-   "strokes": [
-    {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 520 600 L 520 0",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "flat",
-      "angle_deg": 0
-     }
-    },
-    {
-     "id": "left",
-     "role": "stem",
-     "skeleton": "M 110 600 L 110 330",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "butt"
-     }
-    },
-    {
-     "id": "hook",
-     "role": "bowl",
-     "skeleton": "M 110 330 L 300 330 C 350 330 360 370 340 410 C 325 440 290 450 270 430",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "lower",
-     "role": "arm",
-     "skeleton": "M 50 290 L 520 70",
-     "start": {
-      "kind": "round"
-     },
-     "end": {
-      "kind": "butt"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      6.1,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 520.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 450.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_na",
-   "unicodes": [
-    "ন"
-   ],
-   "advance": 630,
-   "strokes": [
-    {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 520 600 L 520 0",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "flat",
-      "angle_deg": 0
-     }
-    },
-    {
-     "id": "arc",
-     "role": "bowl",
-     "skeleton": "M 330 450 C 160 480 40 340 70 220 C 100 100 230 40 360 60 C 440 70 490 100 520 150",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      6.3,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 520.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 450.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_pa",
-   "unicodes": [
-    "প"
-   ],
    "advance": 650,
    "strokes": [
     {
      "id": "stem",
      "role": "stem",
-     "skeleton": "M 520 600 L 520 0",
+     "skeleton": "M 350 600 L 350 0",
      "start": {
       "kind": "flat",
       "angle_deg": 0
@@ -1652,23 +295,22 @@
      }
     },
     {
-     "id": "body",
+     "id": "wedge",
      "role": "bowl",
-     "skeleton": "M 520 580 L 120 280 C 80 150 160 40 290 40 C 400 40 480 80 520 150",
+     "skeleton": "M 350 430 L 135.4 275 C 108 255.2 107.7 214.5 134.9 194.3 L 350 35",
      "start": {
       "kind": "butt"
      },
      "end": {
-      "kind": "round"
+      "kind": "butt"
      }
     },
     {
      "id": "hook",
-     "role": "arm",
-     "skeleton": "M 110 600 C 110 520 170 490 220 510",
+     "role": "bowl",
+     "skeleton": "M 350 430 L 395 430 C 453.6 430 506.5 394.7 529 340.5 C 551.4 286.3 539 223.9 497.5 182.5",
      "start": {
-      "kind": "flat",
-      "angle_deg": 0
+      "kind": "butt"
      },
      "end": {
       "kind": "round"
@@ -1691,27 +333,27 @@
    "anchors": [
     {
      "name": "top",
-     "x": 520.0,
+     "x": 350.0,
      "y": 640.0
     },
     {
      "name": "bottom",
-     "x": 450.0,
+     "x": 350.0,
      "y": 0.0
     }
    ]
   },
   {
-   "name": "beng_pha",
+   "name": "beng_kha",
    "unicodes": [
-    "ফ"
+    "খ"
    ],
-   "advance": 750,
+   "advance": 580,
    "strokes": [
     {
      "id": "stem",
      "role": "stem",
-     "skeleton": "M 520 600 L 520 0",
+     "skeleton": "M 470 710 L 470 0",
      "start": {
       "kind": "flat",
       "angle_deg": 0
@@ -1722,23 +364,91 @@
      }
     },
     {
-     "id": "body",
+     "id": "cup",
      "role": "bowl",
-     "skeleton": "M 520 580 L 120 280 C 80 150 160 40 290 40 C 400 40 480 80 520 150",
+     "skeleton": "M 60 600 L 60 545 C 60 500.8 95.8 465 140 465 C 184.2 465 220 500.8 220 545 L 220 600",
      "start": {
       "kind": "butt"
      },
      "end": {
-      "kind": "round"
+      "kind": "butt"
      }
     },
     {
-     "id": "loop",
+     "id": "lobe",
      "role": "bowl",
-     "skeleton": "M 110 600 C 110 530 150 500 180 505 C 205 510 205 535 185 545",
+     "skeleton": "M 220 590 L 219.7 579.9 C 286.5 577.6 341.6 526.7 349.1 460.3 C 356.7 393.9 314.5 331.9 249.9 314.6 L 172.3 278.2 C 134.7 260.6 133.7 207.4 170.7 188.5 L 470 35",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      1.1,
+      0.0,
+      0.0,
+      1.0,
+      470.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 470.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 470.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_ga",
+   "unicodes": [
+    "গ"
+   ],
+   "advance": 560,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 450 710 L 450 0",
      "start": {
       "kind": "flat",
       "angle_deg": 0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
+    },
+    {
+     "id": "arch",
+     "role": "bowl",
+     "skeleton": "M 450 380 L 450 400 C 450 497.9 381.2 580.6 289.1 593.3 C 197.1 606.1 110.3 545 86.3 450.5",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "curl",
+     "role": "bowl",
+     "skeleton": "M 86 450 L 149 446 C 211.7 457.2 271.5 417.2 285.2 355.5 C 298.9 293.9 261.6 232.4 200.5 216",
+     "start": {
+      "kind": "butt"
      },
      "end": {
       "kind": "round"
@@ -1749,11 +459,11 @@
     {
      "base": "headline",
      "transform": [
-      7.5,
+      1.1,
       0.0,
       0.0,
       1.0,
-      0.0,
+      450.0,
       0.0
      ]
     }
@@ -1761,7 +471,7 @@
    "anchors": [
     {
      "name": "top",
-     "x": 520.0,
+     "x": 450.0,
      "y": 640.0
     },
     {
@@ -1772,33 +482,45 @@
    ]
   },
   {
-   "name": "beng_ba",
+   "name": "beng_gha",
    "unicodes": [
-    "ব"
+    "ঘ"
    ],
-   "advance": 550,
+   "advance": 560,
    "strokes": [
     {
-     "id": "upper",
-     "role": "arm",
-     "skeleton": "M 380 600 L 40 290",
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 450 600 L 450 0",
      "start": {
       "kind": "flat",
       "angle_deg": 0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
+    },
+    {
+     "id": "curl",
+     "role": "bowl",
+     "skeleton": "M 135.7 566.6 C 101.9 538.2 90.7 491 108.2 450.4 C 125.7 409.8 167.7 385.5 211.6 390.7 C 255.5 395.8 290.8 429.1 298.5 472.6",
+     "start": {
+      "kind": "butt"
      },
      "end": {
       "kind": "round"
      }
     },
     {
-     "id": "lower",
-     "role": "arm",
-     "skeleton": "M 40 290 L 430 10",
+     "id": "wedge",
+     "role": "bowl",
+     "skeleton": "M 260 410 L 130 265.9 C 102.8 235.8 112.8 187.9 149.8 171.1 L 450 35",
      "start": {
       "kind": "butt"
      },
      "end": {
-      "kind": "round"
+      "kind": "butt"
      }
     }
    ],
@@ -1806,7 +528,7 @@
     {
      "base": "headline",
      "transform": [
-      5.5,
+      5.6,
       0.0,
       0.0,
       1.0,
@@ -1818,38 +540,27 @@
    "anchors": [
     {
      "name": "top",
-     "x": 400.0,
+     "x": 450.0,
      "y": 640.0
     },
     {
      "name": "bottom",
-     "x": 250.0,
+     "x": 450.0,
      "y": 0.0
     }
    ]
   },
   {
-   "name": "beng_bha",
+   "name": "beng_nga",
    "unicodes": [
-    "ভ"
+    "ঙ"
    ],
-   "advance": 720,
+   "advance": 640,
    "strokes": [
     {
-     "id": "curl",
-     "role": "bowl",
-     "skeleton": "M 230 540 C 170 580 90 560 80 500 C 70 440 120 400 160 420",
-     "start": {
-      "kind": "round"
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
      "id": "neck",
-     "role": "arm",
-     "skeleton": "M 110 440 L 40 290",
+     "role": "bowl",
+     "skeleton": "M 140 600 C 170 520 220 460 300 432",
      "start": {
       "kind": "butt"
      },
@@ -1858,26 +569,201 @@
      }
     },
     {
-     "id": "lower",
-     "role": "arm",
-     "skeleton": "M 40 290 L 410 20",
+     "id": "ring",
+     "role": "bowl",
+     "skeleton": "M 375 588 C 326.4 588 287 548.6 287 500 C 287 451.4 326.4 412 375 412 C 423.6 412 463 451.4 463 500 C 463 548.6 423.6 588 375 588 Z"
+    },
+    {
+     "id": "hook",
+     "role": "bowl",
+     "skeleton": "M 287 500 L 287 330 C 287 300.2 303.6 272.8 330.1 259 C 356.5 245.3 388.4 247.4 412.9 264.5 L 555 365",
      "start": {
       "kind": "butt"
      },
      "end": {
-      "kind": "round"
+      "kind": "butt"
      }
     },
     {
      "id": "bowl",
      "role": "bowl",
-     "skeleton": "M 330 600 C 450 540 470 340 360 230",
+     "skeleton": "M 555 365 L 549.2 364.1 C 608.3 272.5 586 157.9 495.3 87.8 C 404.7 17.7 269.7 10.6 169.7 70.7 C 69.8 130.8 31.4 242.2 77.1 339.3",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      1.6,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 380.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 380.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_ca",
+   "unicodes": [
+    "চ"
+   ],
+   "advance": 510,
+   "strokes": [
+    {
+     "id": "body",
+     "role": "bowl",
+     "skeleton": "M 110 600 L 110 195 C 110 103.9 177.2 30 260 30 C 342.8 30 410 103.9 410 195 C 410 330 290 350 118 500",
      "start": {
       "kind": "flat",
       "angle_deg": 0
      },
      "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      5.1,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 260.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 260.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_cha",
+   "unicodes": [
+    "ছ"
+   ],
+   "advance": 570,
+   "strokes": [
+    {
+     "id": "cup",
+     "role": "bowl",
+     "skeleton": "M 100 600 L 100 400 C 100 350.3 140.3 310 190 310 C 239.7 310 280 350.3 280 400 L 280 490",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "lobe",
+     "role": "bowl",
+     "skeleton": "M 115 560 C 180 480 250 490 330 490 C 412.8 490 480 418.4 480 330 C 480 241.6 412.8 170 330 170 L 80 170",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "tail",
+     "role": "bowl",
+     "skeleton": "M 80 170 C 200 170 330 60 480 -20",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
       "kind": "round"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      5.7,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 285.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 285.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_ja",
+   "unicodes": [
+    "জ"
+   ],
+   "advance": 720,
+   "strokes": [
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 88.3 336.1 C 50.1 260.5 73.2 170.5 144.1 118.8 C 214.9 67.1 315.1 67.1 385.9 118.8 C 456.8 170.5 479.9 260.5 441.7 336.1 L 330 345 C 301 345 273.9 359.8 258.3 384.3 C 242.7 408.8 240.7 439.6 253 465.9 L 430 600",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "arm",
+     "role": "bowl",
+     "skeleton": "M 430 600 C 440 460 540 400 650 400 C 600 300 590 200 590 0",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
      }
     }
    ],
@@ -1897,27 +783,27 @@
    "anchors": [
     {
      "name": "top",
-     "x": 340.0,
+     "x": 400.0,
      "y": 640.0
     },
     {
      "name": "bottom",
-     "x": 300.0,
+     "x": 400.0,
      "y": 0.0
     }
    ]
   },
   {
-   "name": "beng_ma",
+   "name": "beng_jha",
    "unicodes": [
-    "ম"
+    "ঝ"
    ],
-   "advance": 600,
+   "advance": 670,
    "strokes": [
     {
      "id": "stem",
      "role": "stem",
-     "skeleton": "M 520 600 L 520 0",
+     "skeleton": "M 350 600 L 350 0",
      "start": {
       "kind": "flat",
       "angle_deg": 0
@@ -1925,37 +811,274 @@
      "end": {
       "kind": "flat",
       "angle_deg": 0
+     }
+    },
+    {
+     "id": "wedge",
+     "role": "bowl",
+     "skeleton": "M 350 430 L 135.4 275 C 108 255.2 107.7 214.5 134.9 194.3 L 350 35",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "stem2",
+     "role": "stem",
+     "skeleton": "M 560 710 L 560 165",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
+    },
+    {
+     "id": "link",
+     "role": "arm",
+     "skeleton": "M 350 300 L 560 170",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      3.5,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "headline",
+     "transform": [
+      1.1,
+      0.0,
+      0.0,
+      1.0,
+      560.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 350.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 350.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_nya",
+   "unicodes": [
+    "ঞ"
+   ],
+   "advance": 860,
+   "strokes": [
+    {
+     "id": "body",
+     "role": "bowl",
+     "skeleton": "M 367.8 324.6 C 337.3 303.3 297 302.4 265.6 322.4 C 234.2 342.4 217.9 379.3 224.4 416 C 232 530 330 600 420 600 C 469.7 600 510 559.7 510 510 L 510 0",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
+    },
+    {
+     "id": "tail",
+     "role": "bowl",
+     "skeleton": "M 94.7 315 C 75.1 281 75.1 239 94.7 205 C 114.4 171 150.7 150 190 150 L 380 150 C 460 150 510 90 510 10",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "upper",
+     "role": "bowl",
+     "skeleton": "M 510 430 C 520 540 590 600 660 600 C 715.2 600 760 555.2 760 500 C 760 444.8 715.2 400 660 400 L 630 400",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "lower",
+     "role": "bowl",
+     "skeleton": "M 660 400 L 665 400 C 720.2 400 765 355.2 765 300 C 765 244.8 720.2 200 665 200 C 580 200 510 260 510 380",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 510.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 510.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_tta",
+   "unicodes": [
+    "ট"
+   ],
+   "advance": 520,
+   "strokes": [
+    {
+     "id": "body",
+     "role": "bowl",
+     "skeleton": "M 110 600 L 110 230 C 110 144.4 179.4 75 265 75 C 350.6 75 420 144.4 420 230 L 420 290 C 420 335.3 389.6 374.9 345.9 386.6 C 302.2 398.3 256 379.2 233.4 340",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "flag",
+     "role": "bowl",
+     "skeleton": "M 410 600 L 410 690 C 410 728.7 378.7 760 340 760 L 160 760 C 110.3 760 70 800.3 70 850",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      5.2,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 265.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 265.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_ttha",
+   "unicodes": [
+    "ঠ"
+   ],
+   "advance": 530,
+   "strokes": [
+    {
+     "id": "body",
+     "role": "bowl",
+     "skeleton": "M 339.6 853.6 C 293.4 908.6 211.4 915.7 156.4 869.6 C 101.4 823.4 94.3 741.4 140.4 686.4 L 410 350 C 440 310 440 260 440 205 C 440 111.1 363.9 35 270 35 C 176.1 35 100 111.1 100 205 C 190 230 240 300 240 420 L 240 570",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      5.3,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 270.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 270.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_dda",
+   "unicodes": [
+    "ড"
+   ],
+   "advance": 640,
+   "strokes": [
+    {
+     "id": "hook",
+     "role": "bowl",
+     "skeleton": "M 270 600 L 270 420 C 270 390.6 284.3 363.1 308.4 346.3 C 332.4 329.4 363.2 325.4 390.8 335.4 L 545 430",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "butt"
      }
     },
     {
      "id": "bowl",
      "role": "bowl",
-     "skeleton": "M 110 600 C 60 450 60 250 120 150 C 180 60 300 30 400 50 C 460 60 500 90 520 130",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "diag",
-     "role": "arm",
-     "skeleton": "M 505 570 L 245 305",
+     "skeleton": "M 545 430 L 551.1 391.4 C 601.1 290.6 570.9 170.7 478.2 101.7 C 385.5 32.8 254.5 32.8 161.8 101.7 C 69.1 170.7 38.9 290.6 88.9 391.4",
      "start": {
       "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "knob",
-     "role": "stem",
-     "skeleton": "M 240 300 L 240 301",
-     "start": {
-      "kind": "round"
      },
      "end": {
       "kind": "round"
@@ -1966,7 +1089,7 @@
     {
      "base": "headline",
      "transform": [
-      6.0,
+      6.4,
       0.0,
       0.0,
       1.0,
@@ -1978,40 +1101,27 @@
    "anchors": [
     {
      "name": "top",
-     "x": 520.0,
+     "x": 320.0,
      "y": 640.0
     },
     {
      "name": "bottom",
-     "x": 450.0,
+     "x": 320.0,
      "y": 0.0
     }
    ]
   },
   {
-   "name": "beng_ya",
+   "name": "beng_ddha",
    "unicodes": [
-    "য"
+    "ঢ"
    ],
-   "advance": 590,
+   "advance": 520,
    "strokes": [
     {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 520 600 L 520 0",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "flat",
-      "angle_deg": 0
-     }
-    },
-    {
-     "id": "loop",
+     "id": "body",
      "role": "bowl",
-     "skeleton": "M 110 600 C 60 540 40 450 100 390 C 160 340 290 360 310 420 C 325 470 290 500 250 490",
+     "skeleton": "M 110 600 L 110 220 C 110 131.6 177.2 60 260 60 C 342.8 60 410 131.6 410 220 L 410 290 C 410 336.1 376.9 375.6 331.5 383.6 C 286.1 391.6 241.5 365.8 225.7 322.5",
      "start": {
       "kind": "flat",
       "angle_deg": 0
@@ -2019,35 +1129,13 @@
      "end": {
       "kind": "round"
      }
-    },
-    {
-     "id": "bar",
-     "role": "crossbar",
-     "skeleton": "M 110 330 L 520 330",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "butt"
-     }
-    },
-    {
-     "id": "lower",
-     "role": "arm",
-     "skeleton": "M 50 290 L 520 70",
-     "start": {
-      "kind": "round"
-     },
-     "end": {
-      "kind": "butt"
-     }
     }
    ],
    "components": [
     {
      "base": "headline",
      "transform": [
-      5.9,
+      5.2,
       0.0,
       0.0,
       1.0,
@@ -2059,108 +1147,27 @@
    "anchors": [
     {
      "name": "top",
-     "x": 520.0,
+     "x": 260.0,
      "y": 640.0
     },
     {
      "name": "bottom",
-     "x": 450.0,
+     "x": 260.0,
      "y": 0.0
     }
    ]
   },
   {
-   "name": "beng_ra",
+   "name": "beng_nna",
    "unicodes": [
-    "র"
+    "ণ"
    ],
-   "advance": 590,
+   "advance": 540,
    "strokes": [
     {
      "id": "stem",
      "role": "stem",
-     "skeleton": "M 520 600 L 520 110",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "flat",
-      "angle_deg": 0
-     }
-    },
-    {
-     "id": "upper",
-     "role": "arm",
-     "skeleton": "M 380 600 L 40 290",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "lower",
-     "role": "arm",
-     "skeleton": "M 40 290 L 520 110",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "butt"
-     }
-    },
-    {
-     "id": "dot",
-     "role": "stem",
-     "skeleton": "M 150 -40 L 150 -39",
-     "start": {
-      "kind": "round"
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      5.9,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 520.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 300.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_la",
-   "unicodes": [
-    "ল"
-   ],
-   "advance": 740,
-   "strokes": [
-    {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 520 600 L 520 0",
+     "skeleton": "M 430 710 L 430 0",
      "start": {
       "kind": "flat",
       "angle_deg": 0
@@ -2173,7 +1180,803 @@
     {
      "id": "arc",
      "role": "bowl",
-     "skeleton": "M 330 450 C 160 480 40 340 70 220 C 100 100 230 40 360 60 C 440 70 490 100 520 150",
+     "skeleton": "M 430 340 L 430 400 C 430 485.1 380.5 560.4 307.6 586 C 234.8 611.6 155.5 581.6 111.6 511.8 C 67.8 442.1 69.7 348.8 116.2 281.3 C 162.7 213.8 243.1 187.7 314.9 216.8",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      1.1,
+      0.0,
+      0.0,
+      1.0,
+      430.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 430.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 430.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_ta",
+   "unicodes": [
+    "ত"
+   ],
+   "advance": 650,
+   "strokes": [
+    {
+     "id": "body",
+     "role": "bowl",
+     "skeleton": "M 99.8 420 C 38.2 321.4 60 196.4 152.2 120.7 C 244.3 45 381.3 39.5 480.3 107.5 C 579.2 175.5 612.8 298.3 560.6 401.4 L 541.5 416.7 C 511.7 457.6 459.5 477.5 408.7 467.4 C 357.9 457.3 318.2 419.1 307.7 370.3 C 297.2 321.4 317.9 271.2 360.4 242.6",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      6.5,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 320.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 320.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_tha",
+   "unicodes": [
+    "থ"
+   ],
+   "advance": 600,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 490 710 L 490 0",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
+    },
+    {
+     "id": "curl",
+     "role": "bowl",
+     "skeleton": "M 108.5 395.4 C 77.8 439.4 77.1 497.6 106.9 542.2 C 136.7 586.8 190.8 608.5 243.1 596.9 C 295.5 585.3 335.3 542.8 343.5 489.8 C 351.6 436.8 326.4 384.2 280 357.4 L 159.4 286.6 C 125.2 266.6 126.9 216.5 162.4 198.8 L 490 35",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      1.1,
+      0.0,
+      0.0,
+      1.0,
+      490.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 490.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 490.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_da",
+   "unicodes": [
+    "দ"
+   ],
+   "advance": 520,
+   "strokes": [
+    {
+     "id": "body",
+     "role": "bowl",
+     "skeleton": "M 110 600 L 110 276.6 C 110 240.9 153.1 223.1 178.3 248.3 L 323.2 393.2 C 351.5 421.5 400 401.5 400 361.4 L 400 0",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      5.2,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 260.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 260.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_dha",
+   "unicodes": [
+    "ধ"
+   ],
+   "advance": 540,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 430 600 L 430 0",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
+    },
+    {
+     "id": "curl",
+     "role": "bowl",
+     "skeleton": "M 262.2 577.2 C 231.8 607.6 184.7 613.8 147.5 592.3 C 110.3 570.8 92.1 526.9 103.2 485.4 C 114.4 443.9 152 415 195 415 L 430 470",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "wedge",
+     "role": "bowl",
+     "skeleton": "M 430 385 L 172.3 274.6 C 134.4 258.3 131.3 205.7 167.2 185.2 L 430 35",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      1.1,
+      0.0,
+      0.0,
+      1.0,
+      430.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 430.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 430.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_na",
+   "unicodes": [
+    "ন"
+   ],
+   "advance": 550,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 440 600 L 440 0",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
+    },
+    {
+     "id": "arc",
+     "role": "bowl",
+     "skeleton": "M 105.4 200 C 60.7 257.4 65.9 342.6 117.2 393.2 C 168.5 443.9 247.7 442 296.9 389 C 345 350 400 310 440 235",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      5.5,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 440.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 440.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_pa",
+   "unicodes": [
+    "প"
+   ],
+   "advance": 570,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 460 710 L 460 0",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
+    },
+    {
+     "id": "arch",
+     "role": "bowl",
+     "skeleton": "M 460 400 L 460 410 C 460 499.8 392.1 576.6 298.9 592.2 C 205.7 607.8 114.1 557.6 81.8 473.3",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "hook",
+     "role": "bowl",
+     "skeleton": "M 82 473 L 130 470 C 190.8 470 240 420.8 240 360 L 240 310",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "cross",
+     "role": "arm",
+     "skeleton": "M 120 235 L 460 430",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      1.1,
+      0.0,
+      0.0,
+      1.0,
+      460.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 460.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 460.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_pha",
+   "unicodes": [
+    "ফ"
+   ],
+   "advance": 690,
+   "strokes": [
+    {
+     "id": "zigzag",
+     "role": "bowl",
+     "skeleton": "M 90 600 L 226.4 441.6 C 236.8 429.5 236 411.4 224.4 400.3 L 118.1 298.5 C 98.1 279.4 100 246.9 122.1 230.1 L 380 35",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 380 450 L 380 0",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
+    },
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 380 440 C 410 465 440 470 470 470 C 528.9 470 581.4 433.2 601.6 377.9 C 621.7 322.6 605.1 260.6 560 222.8",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      6.9,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 380.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 380.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_ba",
+   "unicodes": [
+    "ব"
+   ],
+   "advance": 500,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 390 600 L 390 0",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
+    },
+    {
+     "id": "wedge",
+     "role": "bowl",
+     "skeleton": "M 390 450 L 147 294.3 C 110.6 271 110.1 218.1 145.9 194 L 390 30",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      5.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 390.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 390.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_bha",
+   "unicodes": [
+    "ভ"
+   ],
+   "advance": 690,
+   "strokes": [
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 122.2 440.8 C 39.4 344.6 47.3 207.7 140.8 119.8 C 234.3 32 384.8 20 493.7 91.8 C 602.6 163.6 636.6 297.2 573.4 405 L 540 480",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "hook",
+     "role": "bowl",
+     "skeleton": "M 540 480 C 500 380 460 325 400 325 C 366.4 325 336.3 346 324.8 377.6 C 313.3 409.2 322.8 444.7 348.6 466.3",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      6.9,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 335.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 335.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_ma",
+   "unicodes": [
+    "ম"
+   ],
+   "advance": 540,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 430 600 L 430 0",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
+    },
+    {
+     "id": "curl",
+     "role": "bowl",
+     "skeleton": "M 90 600 C 170 520 200 430 200 320 L 199.7 316.1 C 202.6 283.4 182.4 253.1 151 243.2 C 119.7 233.4 85.8 246.6 69.4 275",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "arm",
+     "role": "bowl",
+     "skeleton": "M 200 310 C 310 310 400 200 430 40",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      5.4,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 430.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 430.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_ya",
+   "unicodes": [
+    "য"
+   ],
+   "advance": 530,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 420 600 L 420 0",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
+    },
+    {
+     "id": "zigzag",
+     "role": "bowl",
+     "skeleton": "M 90 600 L 226.4 441.6 C 236.8 429.5 236 411.4 224.4 400.3 L 120.5 300.8 C 99.7 280.9 102.7 246.8 126.6 230.9 L 420 35",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      5.3,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 420.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 420.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_ra",
+   "unicodes": [
+    "র"
+   ],
+   "advance": 500,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 390 600 L 390 0",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
+    },
+    {
+     "id": "wedge",
+     "role": "bowl",
+     "skeleton": "M 390 450 L 147 294.3 C 110.6 271 110.1 218.1 145.9 194 L 390 30",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "dot",
+     "role": "stem",
+     "skeleton": "M 165 10 L 165 11",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      5.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 390.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 390.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_la",
+   "unicodes": [
+    "ল"
+   ],
+   "advance": 690,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 580 600 L 580 0",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
+    },
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 272.5 173.1 C 207.9 135.8 125.4 157.9 88.1 222.5 C 50.8 287.1 72.9 369.6 137.5 406.9 C 202.1 444.2 284.6 422.1 321.9 357.5 L 338 300",
      "start": {
       "kind": "round"
      },
@@ -2182,9 +1985,2278 @@
      }
     },
     {
-     "id": "bar",
-     "role": "crossbar",
-     "skeleton": "M 80 330 L 330 330",
+     "id": "hump",
+     "role": "bowl",
+     "skeleton": "M 338 300 L 338 320 C 338 386.8 392.2 441 459 441 C 525.8 441 580 386.8 580 320",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      6.9,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 580.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 580.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_sha",
+   "unicodes": [
+    "শ"
+   ],
+   "advance": 610,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 500 710 L 500 0",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
+    },
+    {
+     "id": "left",
+     "role": "bowl",
+     "skeleton": "M 50 600 L 80 600 C 134.8 600 185 569.1 209.6 520.1 C 234.2 471.1 229 412.4 196.3 368.4 C 163.6 324.4 108.8 302.7 54.8 312.2",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "right",
+     "role": "bowl",
+     "skeleton": "M 390.2 312.2 C 336.2 302.7 281.4 324.4 248.7 368.4 C 216 412.4 210.8 471.1 235.4 520.1 C 260 569.1 310.2 600 365 600 C 439.6 600 500 539.6 500 465",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      0.6,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "headline",
+     "transform": [
+      1.1,
+      0.0,
+      0.0,
+      1.0,
+      500.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 500.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 500.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_ssa",
+   "unicodes": [
+    "ষ"
+   ],
+   "advance": 530,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 420 600 L 420 0",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
+    },
+    {
+     "id": "cross",
+     "role": "arm",
+     "skeleton": "M 70 600 L 420 330",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "wedge",
+     "role": "bowl",
+     "skeleton": "M 265 450 L 129.2 280.2 C 106 251.3 114.4 208.5 146.7 190.4 L 420 37",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      5.3,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 420.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 420.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_sa",
+   "unicodes": [
+    "স"
+   ],
+   "advance": 620,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 510 600 L 510 0",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
+    },
+    {
+     "id": "body",
+     "role": "bowl",
+     "skeleton": "M 90 600 C 200 520 265 440 265 330 L 264.6 334.3 C 269.6 277.3 228.8 226.4 172 218.9 C 115.2 211.4 62.6 250 52.6 306.4",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "link",
+     "role": "bowl",
+     "skeleton": "M 158 218 C 290 218 300 400 410 400 C 465.2 400 510 355.2 510 300",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      6.2,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 510.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 510.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_ha",
+   "unicodes": [
+    "হ"
+   ],
+   "advance": 490,
+   "strokes": [
+    {
+     "id": "body",
+     "role": "bowl",
+     "skeleton": "M 98.1 285.8 C 72.8 340.2 84.9 404.7 128.2 446.1 C 171.5 487.6 236.4 496.9 289.6 469.2 C 342.8 441.5 372.5 383 363.4 323.7 C 354.2 264.4 308.4 217.5 249.3 207.1 C 190 190 130 180 80 180",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "tail",
+     "role": "bowl",
+     "skeleton": "M 80 180 C 200 170 330 70 430 0",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      4.9,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 240.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 240.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_khanda_ta",
+   "unicodes": [
+    "ৎ"
+   ],
+   "advance": 480,
+   "strokes": [
+    {
+     "id": "ring",
+     "role": "bowl",
+     "skeleton": "M 240 600 C 168.2 600 110 541.8 110 470 C 110 398.2 168.2 340 240 340 C 311.8 340 370 398.2 370 470 C 370 541.8 311.8 600 240 600 Z"
+    },
+    {
+     "id": "tail",
+     "role": "bowl",
+     "skeleton": "M 110 470 C 110 230 400 260 400 90 L 400 0",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 300.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 300.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_rra",
+   "unicodes": [
+    "ড়"
+   ],
+   "advance": 640,
+   "strokes": [
+    {
+     "id": "dot",
+     "role": "stem",
+     "skeleton": "M 320 -120 L 320 -119",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "beng_dda",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 320.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 320.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_rha",
+   "unicodes": [
+    "ঢ়"
+   ],
+   "advance": 520,
+   "strokes": [
+    {
+     "id": "dot",
+     "role": "stem",
+     "skeleton": "M 260 -120 L 260 -119",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "beng_ddha",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 260.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 260.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_yya",
+   "unicodes": [
+    "য়"
+   ],
+   "advance": 530,
+   "strokes": [
+    {
+     "id": "dot",
+     "role": "stem",
+     "skeleton": "M 265 -120 L 265 -119",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "beng_ya",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 420.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 420.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_ra.reph",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "slash",
+     "role": "arm",
+     "skeleton": "M -10 700 L 190 850",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_top",
+     "x": 0.0,
+     "y": 640.0
+    }
+   ],
+   "reordering": {
+    "reph": true
+   }
+  },
+  {
+   "name": "beng_ra.below",
+   "unicodes": [],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "wave",
+     "role": "bowl",
+     "skeleton": "M -319.7 -72.2 C -321.9 -97.3 -313.4 -122.2 -296.4 -140.8 C -279.3 -159.4 -255.2 -170 -230 -170 L -110 -170 C -40 -170 0 -100 0 10",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_bottom",
+     "x": 0.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "half_form": "below"
+   }
+  },
+  {
+   "name": "beng_ya.post",
+   "unicodes": [],
+   "advance": 250,
+   "strokes": [
+    {
+     "id": "body",
+     "role": "bowl",
+     "skeleton": "M 230 600 C 130 590 90 520 100 430 C 110 320 170 300 160 180 C 155 90 120 40 90 0",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "reordering": {
+    "half_form": "post"
+   },
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      2.5,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "beng_ka.half",
+   "unicodes": [],
+   "advance": 650,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_ka",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      350.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_kha.half",
+   "unicodes": [],
+   "advance": 580,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_kha",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      470.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_ga.half",
+   "unicodes": [],
+   "advance": 560,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_ga",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      450.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_gha.half",
+   "unicodes": [],
+   "advance": 560,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_gha",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      450.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_nga.half",
+   "unicodes": [],
+   "advance": 640,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_nga",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      380.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_ca.half",
+   "unicodes": [],
+   "advance": 510,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_ca",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      260.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_cha.half",
+   "unicodes": [],
+   "advance": 570,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_cha",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      285.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_ja.half",
+   "unicodes": [],
+   "advance": 720,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_ja",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      400.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_jha.half",
+   "unicodes": [],
+   "advance": 670,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_jha",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      350.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_nya.half",
+   "unicodes": [],
+   "advance": 860,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_nya",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      510.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_tta.half",
+   "unicodes": [],
+   "advance": 520,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_tta",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      265.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_ttha.half",
+   "unicodes": [],
+   "advance": 530,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_ttha",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      270.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_dda.half",
+   "unicodes": [],
+   "advance": 640,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_dda",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      320.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_ddha.half",
+   "unicodes": [],
+   "advance": 520,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_ddha",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      260.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_nna.half",
+   "unicodes": [],
+   "advance": 540,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_nna",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      430.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_ta.half",
+   "unicodes": [],
+   "advance": 650,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_ta",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      320.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_tha.half",
+   "unicodes": [],
+   "advance": 600,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_tha",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      490.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_da.half",
+   "unicodes": [],
+   "advance": 520,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_da",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      260.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_dha.half",
+   "unicodes": [],
+   "advance": 540,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_dha",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      430.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_na.half",
+   "unicodes": [],
+   "advance": 550,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_na",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      440.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_pa.half",
+   "unicodes": [],
+   "advance": 570,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_pa",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      460.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_pha.half",
+   "unicodes": [],
+   "advance": 690,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_pha",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      380.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_ba.half",
+   "unicodes": [],
+   "advance": 500,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_ba",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      390.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_bha.half",
+   "unicodes": [],
+   "advance": 690,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_bha",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      335.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_ma.half",
+   "unicodes": [],
+   "advance": 540,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_ma",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      430.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_ya.half",
+   "unicodes": [],
+   "advance": 530,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_ya",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      420.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_ra.half",
+   "unicodes": [],
+   "advance": 500,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_ra",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      390.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_la.half",
+   "unicodes": [],
+   "advance": 690,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_la",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      580.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_sha.half",
+   "unicodes": [],
+   "advance": 610,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_sha",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      500.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_ssa.half",
+   "unicodes": [],
+   "advance": 530,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_ssa",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      420.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_sa.half",
+   "unicodes": [],
+   "advance": 620,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_sa",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      510.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_ha.half",
+   "unicodes": [],
+   "advance": 490,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_ha",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      240.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_khanda_ta.half",
+   "unicodes": [],
+   "advance": 480,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_khanda_ta",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      300.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_rra.half",
+   "unicodes": [],
+   "advance": 640,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_rra",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      320.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_rha.half",
+   "unicodes": [],
+   "advance": 520,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_rha",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      260.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_yya.half",
+   "unicodes": [],
+   "advance": 530,
+   "strokes": [],
+   "components": [
+    {
+     "base": "beng_yya",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "beng_halant",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      420.0,
+      0.0
+     ]
+    }
+   ],
+   "reordering": {
+    "half_form": "half"
+   }
+  },
+  {
+   "name": "beng_ka_ssa",
+   "unicodes": [],
+   "advance": 770,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 530 600 L 530 0",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
+    },
+    {
+     "id": "first",
+     "role": "bowl",
+     "skeleton": "M 80 600 C 130 530 160 480 160 400 L 159.8 395.7 C 162.4 365.3 143.6 337.2 114.5 328 C 85.5 318.8 53.9 331.1 38.7 357.5",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "second",
+     "role": "bowl",
+     "skeleton": "M 160 395 C 250 395 290 320 290 220 L 289.8 215.7 C 292.4 185.3 273.6 157.2 244.5 148 C 215.5 138.8 183.9 151.1 168.7 177.5",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "arm",
+     "role": "bowl",
+     "skeleton": "M 290 210 C 390 210 500 150 530 30",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "hook",
+     "role": "bowl",
+     "skeleton": "M 330 600 L 330 470 C 330 420.3 370.3 380 420 380 L 600 380 C 650.4 380 695.5 348.4 712.8 301 C 730 253.6 715.8 200.5 677.1 168.1",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 530.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 530.0,
+     "y": 0.0
+    }
+   ],
+   "reordering": {
+    "conjunct_of": [
+     "beng_ka",
+     "beng_ssa"
+    ]
+   },
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      7.7,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "beng_a",
+   "unicodes": [
+    "অ"
+   ],
+   "advance": 800,
+   "strokes": [
+    {
+     "id": "spiral",
+     "role": "bowl",
+     "skeleton": "M 92.2 422.5 C 33.9 332.1 56.5 217.4 145.7 150.3 C 235 83.2 365 83.2 454.3 150.3 C 543.5 217.4 566.1 332.1 507.8 422.5 L 493.3 428.1 C 465.8 464.1 417.6 481.6 370.7 472.7 C 323.8 463.8 287.2 430.2 277.5 387.2 C 267.8 344.2 286.9 300.1 326.2 274.9",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "leg",
+     "role": "arm",
+     "skeleton": "M 470 170 L 690 35",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 690 600 L 690 0",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      8.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 690.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 690.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_aa",
+   "unicodes": [
+    "আ"
+   ],
+   "advance": 1060,
+   "strokes": [
+    {
+     "id": "spiral",
+     "role": "bowl",
+     "skeleton": "M 92.2 422.5 C 33.9 332.1 56.5 217.4 145.7 150.3 C 235 83.2 365 83.2 454.3 150.3 C 543.5 217.4 566.1 332.1 507.8 422.5 L 493.3 428.1 C 465.8 464.1 417.6 481.6 370.7 472.7 C 323.8 463.8 287.2 430.2 277.5 387.2 C 267.8 344.2 286.9 300.1 326.2 274.9",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "leg",
+     "role": "arm",
+     "skeleton": "M 470 170 L 690 35",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 690 600 L 690 0",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
+    },
+    {
+     "id": "stem2",
+     "role": "stem",
+     "skeleton": "M 950 710 L 950 0",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      10.6,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 690.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 690.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_i",
+   "unicodes": [
+    "ই"
+   ],
+   "advance": 500,
+   "strokes": [
+    {
+     "id": "body",
+     "role": "bowl",
+     "skeleton": "M 98.1 285.8 C 72.8 340.2 84.9 404.7 128.2 446.1 C 171.5 487.6 236.4 496.9 289.6 469.2 C 342.8 441.5 372.5 383 363.4 323.7 C 354.2 264.4 308.4 217.5 249.3 207.1 C 190 190 130 180 80 180",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "tail",
+     "role": "bowl",
+     "skeleton": "M 80 180 C 200 170 330 70 430 0",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "flag",
+     "role": "bowl",
+     "skeleton": "M 390 600 L 390 690 C 390 728.7 358.7 760 320 760 L 160 760 C 110.3 760 70 800.3 70 850",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      5.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 240.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 240.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_ii",
+   "unicodes": [
+    "ঈ"
+   ],
+   "advance": 610,
+   "strokes": [
+    {
+     "id": "three",
+     "role": "bowl",
+     "skeleton": "M 106 335.8 C 92.4 373.3 102.3 415.3 131.4 442.7 C 160.4 470.1 203 477.6 239.6 461.8 C 276.3 446 300 409.9 300 370 L 300 230 C 300 179 263.4 135.4 213.2 126.6 C 163.1 117.7 113.8 146.2 96.3 194.1",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "arm",
+     "role": "arm",
+     "skeleton": "M 300 300 L 510 470",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "leg",
+     "role": "stem",
+     "skeleton": "M 510 470 C 470 330 460 200 480 0",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
+    },
+    {
+     "id": "flag",
+     "role": "bowl",
+     "skeleton": "M 480 600 L 480 690 C 480 728.7 448.7 760 410 760 L 160 760 C 110.3 760 70 800.3 70 850",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      6.1,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 300.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 300.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_u",
+   "unicodes": [
+    "উ"
+   ],
+   "advance": 640,
+   "strokes": [
+    {
+     "id": "hook",
+     "role": "bowl",
+     "skeleton": "M 270 600 L 270 420 C 270 390.6 284.3 363.1 308.4 346.3 C 332.4 329.4 363.2 325.4 390.8 335.4 L 545 430",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 545 430 L 551.1 391.4 C 601.1 290.6 570.9 170.7 478.2 101.7 C 385.5 32.8 254.5 32.8 161.8 101.7 C 69.1 170.7 38.9 290.6 88.9 391.4",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "flag",
+     "role": "bowl",
+     "skeleton": "M 450 600 L 450 690 C 450 728.7 418.7 760 380 760 L 160 760 C 110.3 760 70 800.3 70 850",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      6.4,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "anchors": [
+    {
+     "name": "top",
+     "x": 320.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 320.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "beng_uu",
+   "unicodes": [
+    "ঊ"
+   ],
+   "advance": 740,
+   "strokes": [
+    {
+     "id": "hook",
+     "role": "bowl",
+     "skeleton": "M 360 600 L 360 420 C 360 390.6 374.3 363.1 398.4 346.3 C 422.4 329.4 453.2 325.4 480.8 335.4 L 635 430",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 635 430 L 641.1 391.4 C 691.1 290.6 660.9 170.7 568.2 101.7 C 475.5 32.8 344.5 32.8 251.8 101.7 C 159.1 170.7 128.9 290.6 178.9 391.4",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "outer",
+     "role": "bowl",
+     "skeleton": "M 45.2 308.7 C 38.2 170.7 195.8 55 397.3 50.2",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "flag",
+     "role": "bowl",
+     "skeleton": "M 540 600 L 540 690 C 540 728.7 508.7 760 470 760 L 250 760 C 200.3 760 160 800.3 160 850",
      "start": {
       "kind": "butt"
      },
@@ -2209,1848 +4281,12 @@
    "anchors": [
     {
      "name": "top",
-     "x": 520.0,
+     "x": 410.0,
      "y": 640.0
     },
     {
      "name": "bottom",
-     "x": 450.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_sha",
-   "unicodes": [
-    "শ"
-   ],
-   "advance": 700,
-   "strokes": [
-    {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 520 600 L 520 0",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "flat",
-      "angle_deg": 0
-     }
-    },
-    {
-     "id": "curl",
-     "role": "bowl",
-     "skeleton": "M 250 600 C 130 600 60 540 70 470 C 80 410 160 400 230 400",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "butt"
-     }
-    },
-    {
-     "id": "bar",
-     "role": "crossbar",
-     "skeleton": "M 230 400 L 520 400",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "butt"
-     }
-    },
-    {
-     "id": "bowl",
-     "role": "bowl",
-     "skeleton": "M 200 400 C 90 380 60 300 70 240 C 80 120 200 40 340 50 C 430 60 490 100 520 150",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      7.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 520.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 450.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_ssa",
-   "unicodes": [
-    "ষ"
-   ],
-   "advance": 590,
-   "strokes": [
-    {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 520 600 L 520 0",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "flat",
-      "angle_deg": 0
-     }
-    },
-    {
-     "id": "upper",
-     "role": "arm",
-     "skeleton": "M 110 600 L 300 390",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "butt"
-     }
-    },
-    {
-     "id": "link",
-     "role": "arm",
-     "skeleton": "M 300 390 L 60 300",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "butt"
-     }
-    },
-    {
-     "id": "lower",
-     "role": "arm",
-     "skeleton": "M 60 300 L 520 70",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "butt"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      5.9,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 520.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 450.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_sa",
-   "unicodes": [
-    "স"
-   ],
-   "advance": 660,
-   "strokes": [
-    {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 520 600 L 520 0",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "flat",
-      "angle_deg": 0
-     }
-    },
-    {
-     "id": "diag",
-     "role": "arm",
-     "skeleton": "M 90 600 L 330 330",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "link",
-     "role": "arm",
-     "skeleton": "M 330 330 C 250 330 120 300 60 260",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "butt"
-     }
-    },
-    {
-     "id": "arc",
-     "role": "bowl",
-     "skeleton": "M 60 260 C 50 150 150 40 300 45 C 420 50 490 100 520 150",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      6.6,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 520.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 450.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_ha",
-   "unicodes": [
-    "হ"
-   ],
-   "advance": 500,
-   "strokes": [
-    {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 430 600 L 430 330",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "butt"
-     }
-    },
-    {
-     "id": "loop",
-     "role": "bowl",
-     "skeleton": "M 430 330 C 430 230 350 180 260 190 C 170 200 120 270 130 350 C 140 420 200 450 260 430",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "tail",
-     "role": "bowl",
-     "skeleton": "M 170 220 C 140 160 160 90 230 70 C 300 50 360 60 400 -10",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      5.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 430.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 300.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_khanda_ta",
-   "unicodes": [
-    "ৎ"
-   ],
-   "advance": 520,
-   "strokes": [
-    {
-     "id": "loop",
-     "role": "bowl",
-     "skeleton": "M 250 610 C 178.201 610 120 551.799 120 480 C 120 408.201 178.201 350 250 350 C 321.799 350 380 408.201 380 480 C 380 551.799 321.799 610 250 610 Z"
-    },
-    {
-     "id": "tail",
-     "role": "bowl",
-     "skeleton": "M 380 480 L 400 150 C 405 70 350 30 280 40 C 240 45 220 70 230 100",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 380.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 300.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_rra",
-   "unicodes": [
-    "ড়"
-   ],
-   "advance": 670,
-   "strokes": [
-    {
-     "id": "dot",
-     "role": "stem",
-     "skeleton": "M 300 -120 L 300 -119",
-     "start": {
-      "kind": "round"
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "beng_dda",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 440.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 300.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_rha",
-   "unicodes": [
-    "ঢ়"
-   ],
-   "advance": 600,
-   "strokes": [
-    {
-     "id": "dot",
-     "role": "stem",
-     "skeleton": "M 300 -120 L 300 -119",
-     "start": {
-      "kind": "round"
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "beng_ddha",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 520.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 450.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_yya",
-   "unicodes": [
-    "য়"
-   ],
-   "advance": 590,
-   "strokes": [
-    {
-     "id": "dot",
-     "role": "stem",
-     "skeleton": "M 300 -120 L 300 -119",
-     "start": {
-      "kind": "round"
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "beng_ya",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 520.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 450.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_ra.reph",
-   "unicodes": [],
-   "advance": 0,
-   "strokes": [
-    {
-     "id": "hook",
-     "role": "bowl",
-     "skeleton": "M 0 640 C 20 720 80 760 150 760 C 200 760 230 730 220 690",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ],
-   "anchors": [
-    {
-     "name": "_top",
-     "x": 0.0,
-     "y": 640.0
-    }
-   ],
-   "reordering": {
-    "reph": true
-   }
-  },
-  {
-   "name": "beng_ra.below",
-   "unicodes": [],
-   "advance": 0,
-   "strokes": [
-    {
-     "id": "line",
-     "role": "arm",
-     "skeleton": "M 20 -30 L -80 -170",
-     "start": {
-      "kind": "round"
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ],
-   "anchors": [
-    {
-     "name": "_bottom",
-     "x": 0.0,
-     "y": 0.0
-    }
-   ],
-   "reordering": {
-    "half_form": "below"
-   }
-  },
-  {
-   "name": "beng_ka.half",
-   "unicodes": [],
-   "advance": 518,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_ka",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_kha.half",
-   "unicodes": [],
-   "advance": 495,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_kha",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_ga.half",
-   "unicodes": [],
-   "advance": 472,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_ga",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_gha.half",
-   "unicodes": [],
-   "advance": 465,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_gha",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_nga.half",
-   "unicodes": [],
-   "advance": 518,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_nga",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_ca.half",
-   "unicodes": [],
-   "advance": 450,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_ca",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_cha.half",
-   "unicodes": [],
-   "advance": 450,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_cha",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_ja.half",
-   "unicodes": [],
-   "advance": 600,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_ja",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_jha.half",
-   "unicodes": [],
-   "advance": 578,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_jha",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_nya.half",
-   "unicodes": [],
-   "advance": 712,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_nya",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_tta.half",
-   "unicodes": [],
-   "advance": 420,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_tta",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_ttha.half",
-   "unicodes": [],
-   "advance": 420,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_ttha",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_dda.half",
-   "unicodes": [],
-   "advance": 502,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_dda",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_ddha.half",
-   "unicodes": [],
-   "advance": 450,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_ddha",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_nna.half",
-   "unicodes": [],
-   "advance": 458,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_nna",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_ta.half",
-   "unicodes": [],
-   "advance": 510,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_ta",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_tha.half",
-   "unicodes": [],
-   "advance": 510,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_tha",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_da.half",
-   "unicodes": [],
-   "advance": 420,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_da",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_dha.half",
-   "unicodes": [],
-   "advance": 458,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_dha",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_na.half",
-   "unicodes": [],
-   "advance": 472,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_na",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_pa.half",
-   "unicodes": [],
-   "advance": 488,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_pa",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_pha.half",
-   "unicodes": [],
-   "advance": 562,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_pha",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_ba.half",
-   "unicodes": [],
-   "advance": 412,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_ba",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_bha.half",
-   "unicodes": [],
-   "advance": 540,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_bha",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_ma.half",
-   "unicodes": [],
-   "advance": 450,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_ma",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_ya.half",
-   "unicodes": [],
-   "advance": 442,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_ya",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_ra.half",
-   "unicodes": [],
-   "advance": 442,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_ra",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_la.half",
-   "unicodes": [],
-   "advance": 555,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_la",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_sha.half",
-   "unicodes": [],
-   "advance": 525,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_sha",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_ssa.half",
-   "unicodes": [],
-   "advance": 442,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_ssa",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_sa.half",
-   "unicodes": [],
-   "advance": 495,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_sa",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_ha.half",
-   "unicodes": [],
-   "advance": 375,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_ha",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_khanda_ta.half",
-   "unicodes": [],
-   "advance": 390,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_khanda_ta",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_rra.half",
-   "unicodes": [],
-   "advance": 502,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_rra",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_rha.half",
-   "unicodes": [],
-   "advance": 450,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_rha",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_yya.half",
-   "unicodes": [],
-   "advance": 442,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_yya",
-     "transform": [
-      0.75,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "reordering": {
-    "half_form": "half"
-   }
-  },
-  {
-   "name": "beng_ka_ssa",
-   "unicodes": [],
-   "advance": 1108,
-   "strokes": [],
-   "components": [
-    {
-     "base": "beng_ka.half",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    },
-    {
-     "base": "beng_ssa",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      498.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 978.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 918.0,
-     "y": 0.0
-    }
-   ],
-   "reordering": {
-    "conjunct_of": [
-     "beng_ka",
-     "beng_ssa"
-    ]
-   }
-  },
-  {
-   "name": "beng_a",
-   "unicodes": [
-    "অ"
-   ],
-   "advance": 890,
-   "strokes": [
-    {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 445 600 L 445 0",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "flat",
-      "angle_deg": 0
-     }
-    },
-    {
-     "id": "c",
-     "role": "bowl",
-     "skeleton": "M 70 450 C 30 300 80 90 250 40 C 350 15 420 50 445 110",
-     "start": {
-      "kind": "round"
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "hook",
-     "role": "arm",
-     "skeleton": "M 320 600 C 250 560 220 470 250 400 C 265 355 295 325 325 310",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      8.9,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 445.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 300.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_aa",
-   "unicodes": [
-    "আ"
-   ],
-   "advance": 1170,
-   "strokes": [
-    {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 645 600 L 645 0",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "flat",
-      "angle_deg": 0
-     }
-    },
-    {
-     "id": "c",
-     "role": "bowl",
-     "skeleton": "M 270 450 C 230 300 280 90 450 40 C 550 15 620 50 645 110",
-     "start": {
-      "kind": "round"
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "hook",
-     "role": "arm",
-     "skeleton": "M 520 600 C 450 560 420 470 450 400 C 465 355 495 325 525 310",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "curl",
-     "role": "arm",
-     "skeleton": "M 110 600 L 110 170 C 110 110 150 90 210 95",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      11.7,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 645.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 500.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_i",
-   "unicodes": [
-    "ই"
-   ],
-   "advance": 500,
-   "strokes": [
-    {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 370 600 L 370 290",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "butt"
-     }
-    },
-    {
-     "id": "loop",
-     "role": "bowl",
-     "skeleton": "M 370 290 C 370 170 300 70 210 80 C 120 90 90 180 120 260 C 150 340 250 350 300 300",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "tail",
-     "role": "arm",
-     "skeleton": "M 230 90 L 450 -20",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "flag",
-     "role": "arm",
-     "skeleton": "M 380 620 C 360 720 300 770 240 760",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      5.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 380.0,
-     "y": 780.0
-    },
-    {
-     "name": "bottom",
-     "x": 250.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_ii",
-   "unicodes": [
-    "ঈ"
-   ],
-   "advance": 660,
-   "strokes": [
-    {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 370 600 L 370 290",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "butt"
-     }
-    },
-    {
-     "id": "loop",
-     "role": "bowl",
-     "skeleton": "M 370 290 C 370 170 300 70 210 80 C 120 90 90 180 120 260 C 150 340 250 350 300 300",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "tail",
-     "role": "arm",
-     "skeleton": "M 230 90 L 450 -20",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "mark",
-     "role": "arm",
-     "skeleton": "M 380 620 C 350 740 450 790 560 730",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      5.2,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 380.0,
-     "y": 800.0
-    },
-    {
-     "name": "bottom",
-     "x": 250.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_u",
-   "unicodes": [
-    "উ"
-   ],
-   "advance": 670,
-   "strokes": [
-    {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 350 600 L 350 300",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "butt"
-     }
-    },
-    {
-     "id": "loop",
-     "role": "bowl",
-     "skeleton": "M 350 300 C 350 170 280 70 190 80 C 110 90 70 180 90 260 C 110 340 180 370 230 360",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "arm",
-     "role": "arm",
-     "skeleton": "M 60 420 C 60 370 80 320 100 300",
-     "start": {
-      "kind": "round"
-     },
-     "end": {
-      "kind": "butt"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      4.8,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 350.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 250.0,
-     "y": 0.0
-    }
-   ]
-  },
-  {
-   "name": "beng_uu",
-   "unicodes": [
-    "ঊ"
-   ],
-   "advance": 680,
-   "strokes": [
-    {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 350 600 L 350 300",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "butt"
-     }
-    },
-    {
-     "id": "loop",
-     "role": "bowl",
-     "skeleton": "M 350 300 C 350 170 280 70 190 80 C 110 90 70 180 90 260 C 110 340 180 370 230 360",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "arm",
-     "role": "arm",
-     "skeleton": "M 60 420 C 60 370 80 320 100 300",
-     "start": {
-      "kind": "round"
-     },
-     "end": {
-      "kind": "butt"
-     }
-    },
-    {
-     "id": "extra",
-     "role": "arm",
-     "skeleton": "M 130 330 C 100 250 130 150 220 120",
-     "start": {
-      "kind": "round"
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      4.8,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 350.0,
-     "y": 640.0
-    },
-    {
-     "name": "bottom",
-     "x": 250.0,
+     "x": 410.0,
      "y": 0.0
     }
    ]
@@ -4060,12 +4296,12 @@
    "unicodes": [
     "ঋ"
    ],
-   "advance": 750,
+   "advance": 650,
    "strokes": [
     {
      "id": "stem",
      "role": "stem",
-     "skeleton": "M 505 600 L 505 0",
+     "skeleton": "M 340 710 L 340 0",
      "start": {
       "kind": "flat",
       "angle_deg": 0
@@ -4076,48 +4312,60 @@
      }
     },
     {
-     "id": "loop",
+     "id": "cup",
      "role": "bowl",
-     "skeleton": "M 110 600 C 60 540 60 460 130 440 C 200 420 230 470 190 490",
+     "skeleton": "M 50 600 L 50 560 C 50 521.3 81.3 490 120 490 C 158.7 490 190 521.3 190 560 L 190 600",
      "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "bar",
-     "role": "crossbar",
-     "skeleton": "M 110 300 L 505 300",
-     "start": {
-      "kind": "round"
+      "kind": "butt"
      },
      "end": {
       "kind": "butt"
      }
     },
     {
-     "id": "diag",
+     "id": "slope",
      "role": "arm",
-     "skeleton": "M 110 300 L 495 20",
+     "skeleton": "M 190 600 L 340 480",
      "start": {
       "kind": "butt"
      },
      "end": {
-      "kind": "round"
+      "kind": "butt"
      }
     },
     {
-     "id": "bowl",
+     "id": "wedge",
      "role": "bowl",
-     "skeleton": "M 520 560 C 650 520 680 300 560 160",
+     "skeleton": "M 340 400 L 138.4 264.3 C 109.8 245.1 108.7 203.4 136.3 182.8 L 340 30",
      "start": {
       "kind": "butt"
      },
      "end": {
-      "kind": "round"
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "link",
+     "role": "arm",
+     "skeleton": "M 340 285 L 540 160",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "stem2",
+     "role": "stem",
+     "skeleton": "M 540 710 L 540 155",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
      }
     }
    ],
@@ -4125,11 +4373,11 @@
     {
      "base": "headline",
      "transform": [
-      7.5,
+      1.1,
       0.0,
       0.0,
       1.0,
-      0.0,
+      540.0,
       0.0
      ]
     }
@@ -4137,12 +4385,12 @@
    "anchors": [
     {
      "name": "top",
-     "x": 505.0,
+     "x": 340.0,
      "y": 640.0
     },
     {
      "name": "bottom",
-     "x": 300.0,
+     "x": 340.0,
      "y": 0.0
     }
    ]
@@ -4152,65 +4400,41 @@
    "unicodes": [
     "এ"
    ],
-   "advance": 710,
+   "advance": 650,
    "strokes": [
     {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 520 600 L 520 160",
+     "id": "body",
+     "role": "bowl",
+     "skeleton": "M 411.9 327.6 C 385 289.2 335.1 274.7 291.7 292.6 C 248.4 310.6 223.4 356.2 231.5 402.4 C 245 520 330 600 440 600 C 495.2 600 540 555.2 540 500 L 540 0",
      "start": {
+      "kind": "round"
+     },
+     "end": {
       "kind": "flat",
       "angle_deg": 0
-     },
-     "end": {
-      "kind": "round"
      }
     },
     {
-     "id": "hook",
-     "role": "arm",
-     "skeleton": "M 520 560 C 420 580 350 520 360 450 C 370 400 420 390 450 410",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "bowl",
+     "id": "tail",
      "role": "bowl",
-     "skeleton": "M 60 320 C 60 200 130 60 300 50 C 400 45 480 80 520 160",
+     "skeleton": "M 114.9 303.1 C 91.4 269.5 88.5 225.6 107.4 189.2 C 126.4 152.8 164 130 205 130 L 380 130 C 470 130 530 80 540 10",
      "start": {
       "kind": "round"
      },
      "end": {
       "kind": "butt"
      }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      4.1,
-      0.0,
-      0.0,
-      1.0,
-      300.0,
-      0.0
-     ]
     }
    ],
    "anchors": [
     {
      "name": "top",
-     "x": 520.0,
+     "x": 540.0,
      "y": 640.0
     },
     {
      "name": "bottom",
-     "x": 300.0,
+     "x": 540.0,
      "y": 0.0
     }
    ]
@@ -4223,32 +4447,21 @@
    "advance": 760,
    "strokes": [
     {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 520 600 L 520 160",
+     "id": "body",
+     "role": "bowl",
+     "skeleton": "M 411.9 327.6 C 385 289.2 335.1 274.7 291.7 292.6 C 248.4 310.6 223.4 356.2 231.5 402.4 C 245 520 330 600 440 600 C 495.2 600 540 555.2 540 500 L 540 0",
      "start": {
+      "kind": "round"
+     },
+     "end": {
       "kind": "flat",
       "angle_deg": 0
-     },
-     "end": {
-      "kind": "round"
      }
     },
     {
-     "id": "hook",
-     "role": "arm",
-     "skeleton": "M 520 560 C 420 580 350 520 360 450 C 370 400 420 390 450 410",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "bowl",
+     "id": "tail",
      "role": "bowl",
-     "skeleton": "M 60 320 C 60 200 130 60 300 50 C 400 45 480 80 520 160",
+     "skeleton": "M 114.9 303.1 C 91.4 269.5 88.5 225.6 107.4 189.2 C 126.4 152.8 164 130 205 130 L 380 130 C 470 130 530 80 540 10",
      "start": {
       "kind": "round"
      },
@@ -4258,38 +4471,25 @@
     },
     {
      "id": "mark",
-     "role": "arm",
-     "skeleton": "M 520 620 C 540 730 600 780 680 760",
+     "role": "bowl",
+     "skeleton": "M 230 860 C 330 720 680 800 680 580 C 680 500 640 450 540 450",
      "start": {
-      "kind": "butt"
+      "kind": "round"
      },
      "end": {
-      "kind": "round"
+      "kind": "butt"
      }
-    }
-   ],
-   "components": [
-    {
-     "base": "headline",
-     "transform": [
-      4.6,
-      0.0,
-      0.0,
-      1.0,
-      300.0,
-      0.0
-     ]
     }
    ],
    "anchors": [
     {
      "name": "top",
-     "x": 520.0,
-     "y": 800.0
+     "x": 540.0,
+     "y": 640.0
     },
     {
      "name": "bottom",
-     "x": 300.0,
+     "x": 540.0,
      "y": 0.0
     }
    ]
@@ -4299,23 +4499,23 @@
    "unicodes": [
     "ও"
    ],
-   "advance": 600,
+   "advance": 550,
    "strokes": [
     {
-     "id": "top",
+     "id": "upper",
      "role": "bowl",
-     "skeleton": "M 70 530 C 110 600 230 640 310 590 C 380 550 360 450 300 410 C 280 395 260 390 240 390",
+     "skeleton": "M 181.7 548.8 C 210.6 590.2 262.3 609 311.1 595.9 C 359.8 582.9 395.1 540.7 399.5 490.5 C 403.9 440.2 376.4 392.6 330.7 371.2 L 240 355",
      "start": {
       "kind": "round"
      },
      "end": {
-      "kind": "butt"
+      "kind": "round"
      }
     },
     {
-     "id": "bowl",
+     "id": "lower",
      "role": "bowl",
-     "skeleton": "M 240 390 C 340 390 430 320 430 230 C 430 120 350 40 250 40 C 170 40 110 90 90 170",
+     "skeleton": "M 325 372 L 333.7 373.3 C 422.1 360.9 485.8 282.2 479.6 193.1 C 473.4 104.1 399.3 35 310 35 C 170 35 80 200 60 370",
      "start": {
       "kind": "butt"
      },
@@ -4327,12 +4527,12 @@
    "anchors": [
     {
      "name": "top",
-     "x": 310.0,
-     "y": 660.0
+     "x": 290.0,
+     "y": 640.0
     },
     {
      "name": "bottom",
-     "x": 260.0,
+     "x": 290.0,
      "y": 0.0
     }
    ]
@@ -4342,23 +4542,23 @@
    "unicodes": [
     "ঔ"
    ],
-   "advance": 710,
+   "advance": 680,
    "strokes": [
     {
-     "id": "top",
+     "id": "upper",
      "role": "bowl",
-     "skeleton": "M 70 530 C 110 600 230 640 310 590 C 380 550 360 450 300 410 C 280 395 260 390 240 390",
+     "skeleton": "M 181.7 548.8 C 210.6 590.2 262.3 609 311.1 595.9 C 359.8 582.9 395.1 540.7 399.5 490.5 C 403.9 440.2 376.4 392.6 330.7 371.2 L 240 355",
      "start": {
       "kind": "round"
      },
      "end": {
-      "kind": "butt"
+      "kind": "round"
      }
     },
     {
-     "id": "bowl",
+     "id": "lower",
      "role": "bowl",
-     "skeleton": "M 240 390 C 340 390 430 320 430 230 C 430 120 350 40 250 40 C 170 40 110 90 90 170",
+     "skeleton": "M 325 372 L 333.7 373.3 C 422.1 360.9 485.8 282.2 479.6 193.1 C 473.4 104.1 399.3 35 310 35 C 170 35 80 200 60 370",
      "start": {
       "kind": "butt"
      },
@@ -4368,25 +4568,25 @@
     },
     {
      "id": "mark",
-     "role": "arm",
-     "skeleton": "M 330 610 C 450 680 580 820 660 980",
+     "role": "bowl",
+     "skeleton": "M 330 920 C 280 760 590 760 590 540 C 590 450 500 400 375 385",
      "start": {
-      "kind": "butt"
+      "kind": "round"
      },
      "end": {
-      "kind": "round"
+      "kind": "butt"
      }
     }
    ],
    "anchors": [
     {
      "name": "top",
-     "x": 310.0,
-     "y": 660.0
+     "x": 290.0,
+     "y": 640.0
     },
     {
      "name": "bottom",
-     "x": 260.0,
+     "x": 290.0,
      "y": 0.0
     }
    ]
@@ -4396,12 +4596,12 @@
    "unicodes": [
     "া"
    ],
-   "advance": 270,
+   "advance": 260,
    "strokes": [
     {
      "id": "stem",
      "role": "stem",
-     "skeleton": "M 150 600 L 150 0",
+     "skeleton": "M 150 700 L 150 0",
      "start": {
       "kind": "flat",
       "angle_deg": 0
@@ -4416,7 +4616,7 @@
     {
      "base": "headline",
      "transform": [
-      2.7,
+      2.6,
       0.0,
       0.0,
       1.0,
@@ -4443,27 +4643,15 @@
    "unicodes": [
     "ি"
    ],
-   "advance": 270,
+   "advance": 260,
    "strokes": [
     {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 120 600 L 120 0",
+     "id": "body",
+     "role": "bowl",
+     "skeleton": "M 120 0 L 120 690 C 120 750.7 150.5 806.9 200 837.2 C 249.5 867.6 310.5 867.6 360 837.2 C 450 820 560 800 620 740",
      "start": {
       "kind": "flat",
       "angle_deg": 0
-     },
-     "end": {
-      "kind": "flat",
-      "angle_deg": 0
-     }
-    },
-    {
-     "id": "hook",
-     "role": "arm",
-     "skeleton": "M 120 600 C 120 720 200 790 330 790 C 440 790 510 750 540 690",
-     "start": {
-      "kind": "butt"
      },
      "end": {
       "kind": "round"
@@ -4474,7 +4662,7 @@
     {
      "base": "headline",
      "transform": [
-      2.7,
+      2.6,
       0.0,
       0.0,
       1.0,
@@ -4489,27 +4677,15 @@
    "unicodes": [
     "ী"
    ],
-   "advance": 270,
+   "advance": 260,
    "strokes": [
     {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 120 600 L 120 0",
+     "id": "body",
+     "role": "bowl",
+     "skeleton": "M 120 0 L 120 600 C 110 760 -20 880 -190 880 L -260 880 C -309.7 880 -350 839.7 -350 790 C -350 740.3 -309.7 700 -260 700 L -190 700 C -140 700 -110 720 -90 755",
      "start": {
       "kind": "flat",
       "angle_deg": 0
-     },
-     "end": {
-      "kind": "flat",
-      "angle_deg": 0
-     }
-    },
-    {
-     "id": "hook",
-     "role": "arm",
-     "skeleton": "M 120 600 C 120 720 40 790 -90 790 C -200 790 -270 750 -300 690",
-     "start": {
-      "kind": "butt"
      },
      "end": {
       "kind": "round"
@@ -4520,7 +4696,7 @@
     {
      "base": "headline",
      "transform": [
-      2.7,
+      2.6,
       0.0,
       0.0,
       1.0,
@@ -4552,95 +4728,7 @@
     {
      "id": "body",
      "role": "bowl",
-     "skeleton": "M 160 600 C 60 540 40 400 60 290 C 75 190 110 110 160 50",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "flag",
-     "role": "arm",
-     "skeleton": "M 160 560 C 170 660 200 710 170 750",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ]
-  },
-  {
-   "name": "beng_ai_matra",
-   "unicodes": [
-    "ৈ"
-   ],
-   "advance": 270,
-   "strokes": [
-    {
-     "id": "body",
-     "role": "bowl",
-     "skeleton": "M 160 600 C 60 540 40 400 60 290 C 75 190 110 110 160 50",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "flag",
-     "role": "arm",
-     "skeleton": "M 160 560 C 170 660 200 710 170 750",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "flag2",
-     "role": "arm",
-     "skeleton": "M 170 750 C 190 810 150 850 100 840",
-     "start": {
-      "kind": "butt"
-     },
-     "end": {
-      "kind": "round"
-     }
-    }
-   ]
-  },
-  {
-   "name": "beng_o_matra",
-   "unicodes": [
-    "ো"
-   ],
-   "advance": 270,
-   "strokes": [
-    {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 150 600 L 150 0",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "flat",
-      "angle_deg": 0
-     }
-    },
-    {
-     "id": "hook",
-     "role": "bowl",
-     "skeleton": "M 110 600 C 40 560 10 450 30 340 C 45 240 80 150 130 90",
+     "skeleton": "M 180 600 C 70 440 60 170 225 35",
      "start": {
       "kind": "flat",
       "angle_deg": 0
@@ -4655,6 +4743,86 @@
      "base": "headline",
      "transform": [
       2.7,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "beng_ai_matra",
+   "unicodes": [
+    "ৈ"
+   ],
+   "advance": 270,
+   "strokes": [
+    {
+     "id": "body",
+     "role": "bowl",
+     "skeleton": "M 180 600 C 70 440 60 170 225 35",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "round"
+     }
+    },
+    {
+     "id": "flag",
+     "role": "bowl",
+     "skeleton": "M 180 600 L 195 690 C 195 728.7 163.7 760 125 760 L 20 760 C -29.7 760 -70 800.3 -70 850",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      2.7,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "beng_o_matra",
+   "unicodes": [
+    "ো"
+   ],
+   "advance": 260,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 150 700 L 150 0",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
+     "transform": [
+      2.6,
       0.0,
       0.0,
       1.0,
@@ -4669,39 +4837,15 @@
    "unicodes": [
     "ৌ"
    ],
-   "advance": 270,
+   "advance": 260,
    "strokes": [
     {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 150 600 L 150 0",
-     "start": {
-      "kind": "flat",
-      "angle_deg": 0
-     },
-     "end": {
-      "kind": "flat",
-      "angle_deg": 0
-     }
-    },
-    {
-     "id": "hook",
+     "id": "body",
      "role": "bowl",
-     "skeleton": "M 110 600 C 40 560 10 450 30 340 C 45 240 80 150 130 90",
+     "skeleton": "M 120 0 L 120 680 C 120 724.2 84.2 760 40 760 L -60 760 C -109.7 760 -150 800.3 -150 850",
      "start": {
       "kind": "flat",
       "angle_deg": 0
-     },
-     "end": {
-      "kind": "round"
-     }
-    },
-    {
-     "id": "flag",
-     "role": "arm",
-     "skeleton": "M 150 600 C 170 700 230 740 280 710",
-     "start": {
-      "kind": "butt"
      },
      "end": {
       "kind": "round"
@@ -4712,7 +4856,7 @@
     {
      "base": "headline",
      "transform": [
-      2.7,
+      2.6,
       0.0,
       0.0,
       1.0,
@@ -4727,27 +4871,15 @@
    "unicodes": [
     "ৗ"
    ],
-   "advance": 270,
+   "advance": 260,
    "strokes": [
     {
-     "id": "stem",
-     "role": "stem",
-     "skeleton": "M 150 600 L 150 0",
+     "id": "body",
+     "role": "bowl",
+     "skeleton": "M 120 0 L 120 680 C 120 724.2 84.2 760 40 760 L -60 760 C -109.7 760 -150 800.3 -150 850",
      "start": {
       "kind": "flat",
       "angle_deg": 0
-     },
-     "end": {
-      "kind": "flat",
-      "angle_deg": 0
-     }
-    },
-    {
-     "id": "flag",
-     "role": "arm",
-     "skeleton": "M 150 600 C 170 700 230 740 280 710",
-     "start": {
-      "kind": "butt"
      },
      "end": {
       "kind": "round"
@@ -4758,7 +4890,7 @@
     {
      "base": "headline",
      "transform": [
-      2.7,
+      2.6,
       0.0,
       0.0,
       1.0,
@@ -4785,12 +4917,12 @@
    "unicodes": [
     "০"
    ],
-   "advance": 500,
+   "advance": 560,
    "strokes": [
     {
      "id": "ring",
      "role": "bowl",
-     "skeleton": "M 260 560 C 160.586 560 80 448.075 80 310 C 80 171.925 160.586 60 260 60 C 359.414 60 440 171.925 440 310 C 440 448.075 359.414 560 260 560 Z"
+     "skeleton": "M 280 550 C 177.8 550 95 438.1 95 300 C 95 161.9 177.8 50 280 50 C 382.2 50 465 161.9 465 300 C 465 438.1 382.2 550 280 550 Z"
     }
    ]
   },
@@ -4802,9 +4934,9 @@
    "advance": 500,
    "strokes": [
     {
-     "id": "s",
+     "id": "body",
      "role": "bowl",
-     "skeleton": "M 120 620 C 230 600 340 520 350 400 L 350 230 C 350 110 290 40 200 40 C 130 40 90 90 100 160",
+     "skeleton": "M 110 590 C 110 440 400 440 400 200 C 400 126.7 355.8 61.7 290.3 38.6 C 224.9 15.6 152.8 39.7 111.7 98.5 C 70.5 157.3 69.4 237.5 108.9 297.5",
      "start": {
       "kind": "round"
      },
@@ -4819,14 +4951,25 @@
    "unicodes": [
     "২"
    ],
-   "advance": 500,
+   "advance": 480,
    "strokes": [
     {
-     "id": "s",
+     "id": "body",
      "role": "bowl",
-     "skeleton": "M 120 620 C 240 620 330 560 330 440 C 330 370 280 310 200 270 L 110 220 L 400 10",
+     "skeleton": "M 110 590 C 110 470 350 490 350 340 C 350 273.7 296.3 220 230 220 L 90 220",
      "start": {
       "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "tail",
+     "role": "arm",
+     "skeleton": "M 90 220 L 400 10",
+     "start": {
+      "kind": "butt"
      },
      "end": {
       "kind": "round"
@@ -4839,12 +4982,12 @@
    "unicodes": [
     "৩"
    ],
-   "advance": 500,
+   "advance": 650,
    "strokes": [
     {
-     "id": "s",
+     "id": "body",
      "role": "bowl",
-     "skeleton": "M 60 540 C 60 350 120 150 250 70 C 350 20 420 90 420 200 C 420 320 430 460 350 540 C 310 575 240 570 230 520",
+     "skeleton": "M 80 520 L 80 290 C 80 151.9 187.5 40 320 40 C 452.5 40 560 151.9 560 290 L 560 370 C 560 429.3 518.3 480.4 460.3 492.4 C 402.2 504.4 343.7 474 320.2 419.5 C 296.7 365.1 314.7 301.6 363.3 267.6",
      "start": {
       "kind": "round"
      },
@@ -4859,17 +5002,17 @@
    "unicodes": [
     "৪"
    ],
-   "advance": 500,
+   "advance": 480,
    "strokes": [
     {
      "id": "upper",
      "role": "bowl",
-     "skeleton": "M 240 575 C 187.531 575 145 527.991 145 470 C 145 412.009 187.531 365 240 365 C 292.469 365 335 412.009 335 470 C 335 527.991 292.469 575 240 575 Z"
+     "skeleton": "M 240 590 C 162.7 590 100 527.3 100 450 C 100 372.7 162.7 310 240 310 C 317.3 310 380 372.7 380 450 C 380 527.3 317.3 590 240 590 Z"
     },
     {
      "id": "lower",
      "role": "bowl",
-     "skeleton": "M 240 320 C 176.486 320 125 261.799 125 190 C 125 118.201 176.486 60 240 60 C 303.514 60 355 118.201 355 190 C 355 261.799 303.514 320 240 320 Z"
+     "skeleton": "M 240 310 C 159.9 310 95 245.1 95 165 C 95 84.9 159.9 20 240 20 C 320.1 20 385 84.9 385 165 C 385 245.1 320.1 310 240 310 Z"
     }
    ]
   },
@@ -4878,28 +5021,28 @@
    "unicodes": [
     "৫"
    ],
-   "advance": 500,
+   "advance": 560,
    "strokes": [
     {
-     "id": "c",
+     "id": "back",
      "role": "bowl",
-     "skeleton": "M 390 560 C 220 580 110 470 100 300 C 90 160 180 50 320 50 C 380 50 420 70 440 100",
+     "skeleton": "M 380 590 L 351.8 578.9 C 252.4 588.7 157.3 531.3 109.9 432.9 C 62.6 334.5 72 214 133.9 126.3 C 195.8 38.7 298.3 0.6 394.7 29.5",
      "start": {
-      "kind": "round"
+      "kind": "butt"
      },
      "end": {
-      "kind": "round"
+      "kind": "butt"
      }
     },
     {
-     "id": "notch",
+     "id": "front",
      "role": "bowl",
-     "skeleton": "M 380 440 C 330 400 330 330 380 300 C 410 280 440 300 440 330",
+     "skeleton": "M 380 590 C 330 470 390 400 500 400 C 360 330 340 170 400 30",
      "start": {
-      "kind": "round"
+      "kind": "butt"
      },
      "end": {
-      "kind": "round"
+      "kind": "butt"
      }
     }
    ]
@@ -4909,14 +5052,25 @@
    "unicodes": [
     "৬"
    ],
-   "advance": 500,
+   "advance": 640,
    "strokes": [
     {
-     "id": "s",
+     "id": "hook",
      "role": "bowl",
-     "skeleton": "M 120 600 C 200 600 250 560 250 480 L 250 400 C 250 300 140 330 110 240 C 90 150 180 60 280 60 C 380 60 440 130 440 230 C 440 320 380 380 310 360",
+     "skeleton": "M 106.3 561.6 C 128.8 593.8 169.6 607.6 207.1 595.8 C 244.5 584 270 549.3 270 510 L 270 400 C 270 370.6 284.3 343.1 308.4 326.3 C 332.4 309.4 363.2 305.4 390.8 315.4 L 545 420",
      "start": {
       "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 545 420 L 551.1 381.4 C 601.1 280.6 570.9 160.7 478.2 91.7 C 385.5 22.8 254.5 22.8 161.8 91.7 C 69.1 160.7 38.9 280.6 88.9 381.4",
+     "start": {
+      "kind": "butt"
      },
      "end": {
       "kind": "round"
@@ -4929,17 +5083,17 @@
    "unicodes": [
     "৭"
    ],
-   "advance": 500,
+   "advance": 590,
    "strokes": [
     {
-     "id": "loop",
+     "id": "ring",
      "role": "bowl",
-     "skeleton": "M 250 560 C 178.201 560 120 501.799 120 430 C 120 358.201 178.201 300 250 300 C 321.799 300 380 358.201 380 430 C 380 501.799 321.799 560 250 560 Z"
+     "skeleton": "M 230 580 C 147.2 580 80 512.8 80 430 C 80 347.2 147.2 280 230 280 C 312.8 280 380 347.2 380 430 C 380 512.8 312.8 580 230 580 Z"
     },
     {
-     "id": "tail",
+     "id": "stem",
      "role": "bowl",
-     "skeleton": "M 380 430 L 390 140 C 395 80 440 40 500 30",
+     "skeleton": "M 380 430 L 380 120 C 380 87.8 397.2 58.1 425 42.1 C 452.8 26 487.2 26 515 42.1",
      "start": {
       "kind": "butt"
      },
@@ -4954,12 +5108,12 @@
    "unicodes": [
     "৮"
    ],
-   "advance": 660,
+   "advance": 720,
    "strokes": [
     {
-     "id": "s",
+     "id": "body",
      "role": "bowl",
-     "skeleton": "M 60 580 C 120 590 170 560 170 500 L 170 120 C 170 50 240 30 310 50 C 380 70 400 140 380 220",
+     "skeleton": "M 35.7 540 C 53.8 571.4 90.7 586.6 125.7 577.3 C 160.7 567.9 185 536.2 185 500 L 185 190 C 185 101.6 254.4 30 340 30 C 425.6 30 495 101.6 495 190 C 495 380 330 420 185 320",
      "start": {
       "kind": "round"
      },
@@ -4969,8 +5123,8 @@
     },
     {
      "id": "arm",
-     "role": "arm",
-     "skeleton": "M 380 220 L 560 240 C 590 245 600 280 590 300",
+     "role": "bowl",
+     "skeleton": "M 480 270 C 500 380 560 370 590 370 C 628.7 370 660 401.3 660 440",
      "start": {
       "kind": "butt"
      },
@@ -4985,14 +5139,25 @@
    "unicodes": [
     "৯"
    ],
-   "advance": 500,
+   "advance": 580,
    "strokes": [
     {
-     "id": "s",
+     "id": "body",
      "role": "bowl",
-     "skeleton": "M 60 600 C 180 620 330 560 330 440 C 330 330 240 260 150 270 C 60 280 40 380 90 450 C 140 520 250 510 330 440 C 360 350 400 250 390 150 C 380 70 320 20 240 30 C 180 40 140 70 130 110",
+     "skeleton": "M 100 590 C 100 460 490 470 490 220 C 490 100 420 30 320 30",
      "start": {
       "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "hook",
+     "role": "bowl",
+     "skeleton": "M 320 30 C 370 130 350 290 200 290 C 139.3 290 87.4 246.4 76.9 186.7 C 66.4 127 100.2 68.3 157.2 47.5",
+     "start": {
+      "kind": "butt"
      },
      "end": {
       "kind": "round"

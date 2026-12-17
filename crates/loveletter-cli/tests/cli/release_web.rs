@@ -585,6 +585,59 @@ fn the_rest_writes_the_characters_that_the_cut_leaves_out() {
     assert!(css.matches("@font-face").count() > reply["styles"].as_array().unwrap().len());
 }
 
+/// A text engine splits some Indic vowel signs before it looks for their
+/// glyphs: Bengali ো is ে and া, and Kannada ೀ is ಿ and ೕ. A page holds only
+/// the whole sign. Before, the cut left the parts out, and Safari drew an
+/// empty box in the middle of the word.
+#[test]
+fn release_web_keeps_the_parts_that_text_engines_split_a_sign_into() {
+    let (dir, ds) = crate::fixtures::font(
+        &["--family", "Demo", "--template", "bengali-basic"],
+        &[
+            &["font", "add-template", "kannada-basic"],
+            &["font", "add-template", "telugu-basic"],
+            &["font", "add-template", "malayalam-basic"],
+            &["glyph", "derive", "--all"],
+        ],
+    );
+    let out = dir.path().join("web");
+    let args = [
+        "font",
+        "release-web",
+        "--out",
+        out.to_str().unwrap(),
+        "--characters",
+        "লো ড় ಪ್ರೀ ಕೋ ಕೈ కై കൌ",
+        "--the-rest",
+        "rest",
+    ];
+    let reply = ok(&ds, &args);
+    assert_eq!(reply["styles"][0]["missing_count"], 0, "{reply}");
+    let (cut, _) = woff2_font(&out.join("Demo-Regular.woff2"));
+    for part in [
+        '\u{09C7}', '\u{09BE}', '\u{09A1}', '\u{09BC}', '\u{0CBF}', '\u{0CD5}', '\u{0CC6}',
+        '\u{0CC2}', '\u{0CD6}', '\u{0C46}', '\u{0C56}', '\u{0D46}', '\u{0D57}',
+    ] {
+        assert!(
+            cut.contains(&part),
+            "the cut keeps U+{:04X}",
+            u32::from(part)
+        );
+    }
+    // A character is in one file only, so the rest does not repeat a part.
+    let (rest, _) = woff2_font(&out.join("Demo-Regular-rest.woff2"));
+    assert!(rest.is_disjoint(&cut), "{:?}", rest.intersection(&cut));
+    // The plan counts the same characters as the release.
+    let mut dry = vec!["--dry-run"];
+    dry.extend(args);
+    let plan = ok(&ds, &dry);
+    assert_eq!(
+        plan["styles"][0]["characters"].as_u64().unwrap() as usize,
+        cut.len(),
+        "{plan}"
+    );
+}
+
 #[test]
 fn release_web_slices_han_into_files_of_their_own() {
     let (dir, ds) = family();

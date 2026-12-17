@@ -4850,6 +4850,52 @@
    ]
   },
   {
+   "name": "knd_length_mark",
+   "unicodes": [
+    "ೕ"
+   ],
+   "advance": 250,
+   "strokes": [
+    {
+     "id": "eye",
+     "role": "bowl",
+     "skeleton": "M 120 420 C 73.1 420 35 381.9 35 335 C 35 288.1 73.1 250 120 250 C 166.9 250 205 288.1 205 335 C 205 381.9 166.9 420 120 420 Z"
+    },
+    {
+     "id": "tail",
+     "role": "bowl",
+     "skeleton": "M 35 335 L 35 210 C 35 116.7 104.4 38.8 194.7 30.7",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ]
+  },
+  {
+   "name": "knd_ai_length_mark",
+   "unicodes": [
+    "ೖ"
+   ],
+   "advance": 0,
+   "strokes": [
+    {
+     "id": "length",
+     "role": "bowl",
+     "skeleton": "M 40 -212 C -4.184 -212 -40 -247.816 -40 -292 C -40 -336.184 -4.184 -372 40 -372 C 84.184 -372 120 -336.184 120 -292 C 120 -247.816 84.184 -212 40 -212 Z"
+    }
+   ],
+   "anchors": [
+    {
+     "name": "_top",
+     "x": 0.0,
+     "y": 640.0
+    }
+   ]
+  },
+  {
    "name": "knd_0",
    "unicodes": [
     "೦"

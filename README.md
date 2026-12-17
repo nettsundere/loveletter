@@ -540,13 +540,13 @@ scripts were added from their templates.
 | `hangul-basic` | 240 | Korean jamo, from which the 11,172 syllables are composed, with the archaic compatibility jamo (ㆍ ㅿ ㆁ …) and the old-Hangul Extended-A/B jamo for `--hangul old` (see [Hangul](#hangul)). |
 | `arabic-basic` | 238 | Arabic, Persian and Urdu: the 28 letters, the hamza seats, پ چ ژ ک گ ی and ٹ ڈ ڑ ں ہ ھ ے, each in every position it takes, lam-alef, harakat, Arabic-Indic and Persian digits with the Persian and Urdu forms `fa` and `ur` text takes (see [Arabic](#arabic)). |
 | `devanagari-basic` | 130 | Hindi and Marathi: every consonant and nukta letter with ळ ऴ, the vowels with ऑ, the vowel signs, half forms, six conjuncts, digits and dandas, and the Marathi ल श text tagged `mr` takes (see [Devanagari](#devanagari)). |
-| `bengali-basic` | 114 | Bengali and Assamese, drawn in the Sea of Love manner: the consonants with খণ্ড ত and the nukta letters ড় ঢ় য়, the vowels, the vowel signs (ি ে ৈ drawn before their consonant, ৗ for the split ৌ), half forms, the reph and the rakar, ক্ষ, digits (see [Bengali and the other Indic scripts](#bengali-and-the-other-indic-scripts)). |
+| `bengali-basic` | 115 | Bengali and Assamese, drawn in the Sea of Love manner: the consonants with খণ্ড ত and the nukta letters ড় ঢ় য়, the vowels, the vowel signs (ি ে ৈ drawn before their consonant, ৗ for the split ৌ), the ya-phala ্য, the reph and the rakar, ক্ষ, digits (see [Bengali and the other Indic scripts](#bengali-and-the-other-indic-scripts)). |
 | `gurmukhi-basic` | 78 | Punjabi, drawn in the Sea of Love manner under a headline that joins across the word: the consonants with ਲ਼ and the nukta letters ਖ਼ ਗ਼ ਜ਼ ੜ ਫ਼, the vowels, the vowel signs (ਿ drawn before its consonant), the subscript ਹ ਰ ਵ, ਂ ਿ ਾ ੀ ੁ ੂ ੇ ੈ ੋ ੌ, digits. |
 | `gujarati-basic` | 108 | Gujarati, drawn in the Sea of Love manner: the consonants with ળ, the vowels, the vowel signs (િ drawn before its consonant), half forms (the letter without its stem), the reph and the rakar, ક્ષ, digits. |
 | `tamil-basic` | 61 | Tamil, drawn in the Sea of Love manner: the 18 consonants with ழ ள ற ன and the grantha letters ஜ ஶ ஷ ஸ ஹ, the vowels, the vowel signs (ெ ே ை drawn before their consonant), the pulli ், digits. |
-| `telugu-basic` | 113 | Telugu, drawn in the Sea of Love manner: the consonants with ఱ ళ ఴ, the vowels, the vowel signs that grow out of the check mark over their consonant (ి ీ ె ే ై ొ ో ౌ), the vattu subscripts at two thirds of their letter, క్ష, digits. |
-| `kannada-basic` | 111 | Kannada, drawn in the Sea of Love manner: the consonants with ಱ ಳ, the vowels, the vowel signs that grow out of the headstroke's hook over their consonant, the vattu subscripts at two thirds of their letter, ಕ್ಷ, digits. |
-| `malayalam-basic` | 128 | Malayalam, drawn in the Sea of Love manner: the consonants with ഩ റ ള ഴ and the chillu ൺ ൻ ർ ൽ ൾ ൿ, the vowels, the vowel signs (െ േ ൈ drawn before their consonant), half forms, the rakar, ക്ഷ, digits. |
+| `telugu-basic` | 114 | Telugu, drawn in the Sea of Love manner: the consonants with ఱ ళ ఴ, the vowels, the vowel signs that grow out of the check mark over their consonant (ి ీ ె ే ై ొ ో ౌ), the vattu subscripts at two thirds of their letter, క్ష, digits. |
+| `kannada-basic` | 113 | Kannada, drawn in the Sea of Love manner: the consonants with ಱ ಳ, the vowels, the vowel signs that grow out of the headstroke's hook over their consonant, the vattu subscripts at two thirds of their letter, ಕ್ಷ, digits. |
+| `malayalam-basic` | 133 | Malayalam, drawn in the Sea of Love manner: the consonants with ഩ റ ള ഴ and the chillu ൺ ൻ ർ ൽ ൾ ൿ, the vowels, the vowel signs (െ േ ൈ drawn before their consonant), half forms, the rakar, ക്ഷ, digits. |
 | `thai-basic` | 90 | Thai: the 44 consonants with ฤ ฦ, every vowel and sign, the tone marks, the Thai digits, ฯ ๆ ๏ ๚ ๛ and ฿ (see [Thai](#thai)). |
 | `lao-basic` | 10 | A stub, not support yet: the letters the script's shaping needs to start from. |
 | `emoji-basic` | 5 | Colour glyphs, a start. |
@@ -1522,9 +1522,13 @@ Devanagari, each a drawing pass of its own: `bengali-basic`,
 `gurmukhi-basic`, `gujarati-basic`, `tamil-basic`, `telugu-basic`,
 `kannada-basic` and `malayalam-basic`. Each seeds the script's whole
 consonant set, its independent vowels, its vowel signs, its virama and its
-digits, and the common conjunct forms: Bengali, Gujarati and Malayalam
-halve the first consonant of a cluster (`ka.half`), Bengali and Gujarati
-raise the reph and hang the rakar, Gurmukhi writes the three subscripts ਹ
+digits, and the common conjunct forms: Gujarati takes the stem off the first
+consonant of a cluster (`ka.half`). Bengali and Malayalam write that
+consonant whole with the sign that joins it (্, ്), and so does Gujarati for a
+letter without a stem, so a cluster without a drawing of its own is still
+spelled in full. Bengali hangs the ya-phala after a consonant, and Malayalam
+draws its commonest doubles (ന്ന, ത്ത, മ്മ, ട്ട) as one shape. Bengali and
+Gujarati raise the reph and hang the rakar, Gurmukhi writes the three subscripts ਹ
 ਰ ਵ, Telugu and Kannada write the second consonant of a cluster below it
 as a vattu, and Tamil writes the visible pulli instead of forming
 conjuncts at all. Each script's vowel signs sit where its own hand puts
@@ -1532,7 +1536,7 @@ them: ি ে ৈ, િ and ਿ before their consonant, Tamil and Malayalam ெ �
 before theirs with ி ീ and ി ീ after, and Telugu and Kannada signs drawn
 back over the consonant. The build writes the same `nukt`, `akhn`, `rphf`,
 `blwf` and `half` lookups off the glyphs, each under its script's own tag
-and the new Indic specification beside it (`bng2`, `gur2`, `guj2`, `tml2`,
+and the new Indic specification beside it (`bng2`, `gur2`, `gjr2`, `tml2`,
 `tel2`, `knd2`, `mlm2`), and `layout` reorders a cluster as HarfBuzz does,
 with the same glyphs in the same places. A two-part vowel sign (Bengali ো
 ৌ, Tamil ொ ோ ௌ, Malayalam ൊ ോ, Kannada ೊ) is set as its parts when the
@@ -3973,7 +3977,9 @@ The cut keeps every glyph that a kept character reaches. These are the
 forms that substitutions put in its place (local, vertical and alternate
 forms, small capitals, figures, ligatures whose parts are all kept), and
 the parts that a composite glyph is built from. Kerning, mark positions and
-contextual spacing stay for every pair of kept glyphs. The names, the
+contextual spacing stay for every pair of kept glyphs. The cut also keeps the
+parts that a text engine splits a character into (Bengali ো is ে and া), so
+that no browser draws an empty box for a part. The names, the
 licence, the line metrics and the hinting stay as they are. The glyph
 names are left out, because no browser reads them. A character that a
 style does not draw is listed in the reply (`missing`), never drawn.

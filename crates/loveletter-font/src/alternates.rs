@@ -432,7 +432,7 @@ fn char_script(c: char) -> Option<&'static str> {
         "devanagari" => Some("dev2"),
         "bengali" => Some("bng2"),
         "gurmukhi" => Some("gur2"),
-        "gujarati" => Some("guj2"),
+        "gujarati" => Some("gjr2"),
         "tamil" => Some("tml2"),
         "telugu" => Some("tel2"),
         "kannada" => Some("knd2"),
