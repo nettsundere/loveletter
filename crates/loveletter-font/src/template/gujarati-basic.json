@@ -3118,42 +3118,40 @@
   {
    "name": "gjr_ka_ssa",
    "unicodes": [],
-   "advance": 1130,
-   "strokes": [],
-   "components": [
+   "advance": 690,
+   "strokes": [
     {
-     "base": "gjr_ka.half",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 560 600 L 560 0",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0.0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0.0
+     }
     },
     {
-     "base": "gjr_ssa",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      590.0,
-      0.0
-     ]
-    }
-   ],
-   "anchors": [
-    {
-     "name": "top",
-     "x": 1030.0,
-     "y": 640.0
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M 250 535 C 316 535 370 492.5 370 440 C 370 387.5 316 345 250 345 C 184 345 130 387.5 130 440 C 130 492.5 184 535 250 535 Z"
     },
     {
-     "name": "bottom",
-     "x": 1030.0,
-     "y": 0.0
+     "id": "bar",
+     "role": "arm",
+     "skeleton": "M 140 335 C 260 312 420 318 560 350"
+    },
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 200 328 C 100 290 70 195 115 125 C 160 58 280 53 320 122 C 338 160 322 195 295 210"
+    },
+    {
+     "id": "tail",
+     "role": "arm",
+     "skeleton": "M 255 100 L 330 -30"
     }
    ],
    "reordering": {
@@ -3161,7 +3159,174 @@
      "gjr_ka",
      "gjr_ssa"
     ]
-   }
+   },
+   "anchors": [
+    {
+     "name": "top",
+     "x": 560.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 560.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "gjr_ja_nya",
+   "unicodes": [],
+   "advance": 690,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 560 600 L 560 0",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0.0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0.0
+     }
+    },
+    {
+     "id": "s",
+     "role": "bowl",
+     "skeleton": "M 560 470 C 470 560 330 585 245 545 C 175 510 185 440 255 410 C 325 385 420 365 438 300 C 452 240 380 205 300 208 C 262 210 232 222 212 242"
+    },
+    {
+     "id": "leg",
+     "role": "arm",
+     "skeleton": "M 300 208 L 430 20"
+    }
+   ],
+   "reordering": {
+    "conjunct_of": [
+     "gjr_ja",
+     "gjr_nya"
+    ]
+   },
+   "anchors": [
+    {
+     "name": "top",
+     "x": 560.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 560.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "gjr_sha_ra",
+   "unicodes": [],
+   "advance": 700,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 600 600 L 600 0",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0.0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0.0
+     }
+    },
+    {
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M 205 480 C 150 520 160 602 262 602 C 338 602 400 545 400 474 C 400 420 350 375 262 330"
+    },
+    {
+     "id": "cross",
+     "role": "arm",
+     "skeleton": "M 105 285 C 255 332 445 342 600 295"
+    },
+    {
+     "id": "rakar",
+     "role": "arm",
+     "skeleton": "M 600 215 L 345 50"
+    }
+   ],
+   "reordering": {
+    "conjunct_of": [
+     "gjr_sha",
+     "gjr_ra"
+    ]
+   },
+   "anchors": [
+    {
+     "name": "top",
+     "x": 600.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 600.0,
+     "y": 0.0
+    }
+   ]
+  },
+  {
+   "name": "gjr_ta_ra",
+   "unicodes": [],
+   "advance": 550,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 450 600 L 450 0",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0.0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0.0
+     }
+    },
+    {
+     "id": "c",
+     "role": "bowl",
+     "skeleton": "M 120 470 C 180 560 320 550 380 440 C 405 395 420 350 450 330",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "butt"
+     }
+    },
+    {
+     "id": "rakar",
+     "role": "arm",
+     "skeleton": "M 450 300 L 190 110"
+    }
+   ],
+   "reordering": {
+    "conjunct_of": [
+     "gjr_ta",
+     "gjr_ra"
+    ]
+   },
+   "anchors": [
+    {
+     "name": "top",
+     "x": 450.0,
+     "y": 640.0
+    },
+    {
+     "name": "bottom",
+     "x": 450.0,
+     "y": 0.0
+    }
+   ]
   },
   {
    "name": "gjr_a",

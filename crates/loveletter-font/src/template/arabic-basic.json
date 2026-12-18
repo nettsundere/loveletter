@@ -3146,12 +3146,12 @@
     {
      "id": "join_right",
      "role": "arm",
-     "skeleton": "M 662 40 L 180 40",
+     "skeleton": "M 662 40 C 612 40 592 80 590 140 L 578 440",
      "start": {
       "kind": "butt"
      },
      "end": {
-      "kind": "butt"
+      "kind": "round"
      }
     }
    ],

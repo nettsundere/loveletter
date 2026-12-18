@@ -272,6 +272,10 @@ const SCRIPTS: &[Script] = &[
             ("પ્રેમ", &["gjr_pa", "gjr_ra.below", "gjr_e_matra", "gjr_ma"]),
             ("કર્મ", &["gjr_ka", "gjr_ma", "gjr_ra.reph"]),
             ("ક્ષ", &["gjr_ka_ssa"]),
+            // જ્ઞ, શ્ર and ત્ર are ligatures too, as the script writes them.
+            ("જ્ઞ", &["gjr_ja_nya"]),
+            ("શ્રી", &["gjr_sha_ra", "gjr_ii_matra"]),
+            ("ત્ર", &["gjr_ta_ra"]),
             ("કિ", &["gjr_i_matra", "gjr_ka"]),
         ],
         in_parts: &[],
