@@ -596,6 +596,14 @@ pub fn run(checkout: &Path, who: &str, filters: &[String]) -> Result<()> {
     cargo
         .args(["test", "-q", "-p", "loveletter-cli", "--test", "cli"])
         .current_dir(checkout);
+    // The tests start the CLI, which reads who makes a change and which font
+    // to open from these two variables. A shell that worked on a font before
+    // the run still holds them: with `LOVELETTER_ACTOR=claude`, 17 tests that
+    // expect the changes of a person failed, and nothing in the tree was at
+    // fault.
+    for inherited in ["LOVELETTER_ACTOR", "LOVELETTER_FONT"] {
+        cargo.env_remove(inherited);
+    }
     if !filters.is_empty() {
         cargo.arg("--").args(filters);
     }
