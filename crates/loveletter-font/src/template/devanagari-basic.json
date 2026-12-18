@@ -3607,28 +3607,51 @@
   {
    "name": "ka_ssa",
    "unicodes": [],
-   "advance": 1040,
-   "strokes": [],
-   "components": [
+   "advance": 640,
+   "strokes": [
     {
-     "base": "ka.half",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 529 600 L 529 0",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
     },
     {
-     "base": "ssa",
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M 219 502.9 C 288 502.9 344 464 344 416 C 344 368 288 329.1 219 329.1 C 150 329.1 94 368 94 416 C 94 464 150 502.9 219 502.9 Z"
+    },
+    {
+     "id": "bar",
+     "role": "arm",
+     "skeleton": "M 109 315.4 C 229 294.4 389 299.9 529 329.1"
+    },
+    {
+     "id": "bowl",
+     "role": "bowl",
+     "skeleton": "M 169 309 C 69 274.3 39 182.9 84 118.9 C 129 54.9 249 50.3 289 114.3 C 307 150.9 291 182.9 264 196.6"
+    },
+    {
+     "id": "tail",
+     "role": "arm",
+     "skeleton": "M 224 96 L 299 -27.4"
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
      "transform": [
-      1.0,
+      6.4,
       0.0,
       0.0,
       1.0,
-      480.0,
+      0.0,
       0.0
      ]
     }
@@ -3642,12 +3665,12 @@
    "anchors": [
     {
      "name": "top",
-     "x": 980.0,
+     "x": 529.0,
      "y": 640.0
     },
     {
      "name": "bottom",
-     "x": 980.0,
+     "x": 529.0,
      "y": 0.0
     }
    ]
@@ -3655,28 +3678,46 @@
   {
    "name": "ja_nya",
    "unicodes": [],
-   "advance": 1100,
-   "strokes": [],
-   "components": [
+   "advance": 640,
+   "strokes": [
     {
-     "base": "ja.half",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 529 600 L 529 0",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
     },
     {
-     "base": "nya",
+     "id": "arm",
+     "role": "arm",
+     "skeleton": "M 529 438.9 L 184 438.9"
+    },
+    {
+     "id": "curl",
+     "role": "bowl",
+     "skeleton": "M 289 438.9 C 369 416 401 352 387 294.4 C 371 235.9 287 210.3 184 228.6"
+    },
+    {
+     "id": "leg",
+     "role": "arm",
+     "skeleton": "M 254 219.4 L 409 18.3"
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
      "transform": [
-      1.0,
+      6.4,
       0.0,
       0.0,
       1.0,
-      480.0,
+      0.0,
       0.0
      ]
     }
@@ -3690,12 +3731,12 @@
    "anchors": [
     {
      "name": "top",
-     "x": 1040.0,
+     "x": 529.0,
      "y": 640.0
     },
     {
      "name": "bottom",
-     "x": 1040.0,
+     "x": 529.0,
      "y": 0.0
     }
    ]
@@ -3764,28 +3805,46 @@
   {
    "name": "sha_ra",
    "unicodes": [],
-   "advance": 960,
-   "strokes": [],
-   "components": [
+   "advance": 640,
+   "strokes": [
     {
-     "base": "sha.half",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0
-     ]
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 560 600 L 560 0",
+     "start": {
+      "kind": "flat",
+      "angle_deg": 0
+     },
+     "end": {
+      "kind": "flat",
+      "angle_deg": 0
+     }
     },
     {
-     "base": "ra",
+     "id": "loop",
+     "role": "bowl",
+     "skeleton": "M 159 429.7 C 109 466.3 119 548.6 240 548.6 C 360 548.6 400 484.6 340 434.3 C 309 408.7 269 365.7 219 290.7"
+    },
+    {
+     "id": "cross",
+     "role": "arm",
+     "skeleton": "M 69 251.4 C 219 294.4 409 303.5 560 260.6"
+    },
+    {
+     "id": "rakar",
+     "role": "arm",
+     "skeleton": "M 560 187.4 L 304 36.6"
+    }
+   ],
+   "components": [
+    {
+     "base": "headline",
      "transform": [
-      1.0,
+      6.4,
       0.0,
       0.0,
       1.0,
-      540.0,
+      0.0,
       0.0
      ]
     }
@@ -3799,13 +3858,13 @@
    "anchors": [
     {
      "name": "top",
-     "x": 805.0,
+     "x": 560.0,
      "y": 640.0
     },
     {
      "name": "bottom",
-     "x": 830.0,
-     "y": 60.0
+     "x": 560.0,
+     "y": 0.0
     }
    ]
   },
