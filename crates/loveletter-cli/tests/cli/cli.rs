@@ -1334,8 +1334,8 @@ fn font_new_seeds_the_template_and_template_commands_describe_it() {
     let (_dir, ds) = new_templated_font();
     let info = ok(&ds, &["font", "info"]);
     assert_eq!(info["template"], "latin-basic");
-    assert_eq!(info["counts"]["total"], 737);
-    assert_eq!(info["counts"]["placeholder"], 737);
+    assert_eq!(info["counts"]["total"], 763);
+    assert_eq!(info["counts"]["placeholder"], 763);
     let list = ok(&ds, &["glyph", "list"]);
     let names: Vec<&str> = list["glyphs"]
         .as_array()
@@ -1363,10 +1363,10 @@ fn font_new_seeds_the_template_and_template_commands_describe_it() {
     let templates = ok(&ds, &["template", "list"]);
     assert_eq!(templates["templates"][0]["name"], "latin-basic");
     assert_eq!(templates["templates"][0]["script"], "latin");
-    assert_eq!(templates["templates"][0]["glyphs"], 737);
+    assert_eq!(templates["templates"][0]["glyphs"], 763);
     let shown = ok(&ds, &["template", "show", "latin-basic"]);
     assert_eq!(shown["frame"]["upm"], 1000);
-    assert_eq!(shown["glyphs"].as_array().unwrap().len(), 737);
+    assert_eq!(shown["glyphs"].as_array().unwrap().len(), 763);
     let err = fails(&ds, &["template", "show", "klingon"], 3);
     assert_eq!(err["code"], "not_found");
     assert!(err["hint"].as_str().unwrap().contains("latin-basic"));
@@ -1432,7 +1432,7 @@ fn glyph_derive_one_and_all_as_one_undo_step() {
         "every other placeholder with something to draw (strokes, or the glyphs an accented letter is built from) and the space"
     );
     let counts = ok(&ds, &["font", "info"])["counts"].clone();
-    assert_eq!(counts["derived"], 737);
+    assert_eq!(counts["derived"], 763);
     assert_eq!(counts["placeholder"], 0, "the space is accepted as it is");
     let history = ok(&ds, &["history", "--limit", "1"]);
     assert_eq!(history["entries"][0]["summary"], "derive 736 glyphs");
@@ -1448,7 +1448,7 @@ fn glyph_derive_one_and_all_as_one_undo_step() {
         "one undo restores all 736"
     );
     redo_next(&ds, 1);
-    assert_eq!(ok(&ds, &["font", "info"])["counts"]["derived"], 737);
+    assert_eq!(ok(&ds, &["font", "info"])["counts"]["derived"], 763);
 }
 
 #[test]
@@ -1874,7 +1874,7 @@ fn font_build_writes_a_ttf_with_every_glyph_and_codepoint() {
     assert!(out.exists());
     assert_eq!(
         built["glyph_count"], 738,
-        "737 glyphs plus the .notdef fontc adds"
+        "763 glyphs plus the .notdef fontc adds"
     );
     assert!(built["bytes"].as_u64().unwrap() > 1000);
     assert_eq!(built["verified"]["missing_glyphs"], serde_json::json!([]));
@@ -1903,7 +1903,7 @@ fn font_build_writes_a_ttf_with_every_glyph_and_codepoint() {
     // The letters built on A stay, drawn as they stand.
     ok(&ds, &["glyph", "delete", "A", "--detach"]);
     let rebuilt = ok(&ds, &["font", "build", "--out", out.to_str().unwrap()]);
-    assert_eq!(rebuilt["glyph_count"], 737);
+    assert_eq!(rebuilt["glyph_count"], 763);
     // Building somewhere unwritable is a plain error, not a panic. The test builds
     // inside the file that it just built, and no one can make a folder of a file.
     // (A missing folder at the root is writable when tests run as root, as in the
@@ -1958,13 +1958,13 @@ fn measure_reads_stems_counters_sidebearings_and_overshoot_off_the_outline() {
     );
 
     // The measure covers every drawn glyph except the 19 marks, which take no room
-    // on the line, and the empty space. The template now has 737 glyphs. Among
+    // on the line, and the 8 empty spaces. The template now has 763 glyphs. Among
     // them are its accents, the side caron (`caroncomb.alt`) and Vietnamese (its
     // horn, hook above and dot below are the 15th to 17th marks). Among them are
     // also the Latvian comma below and turned comma above, the rest of Extended-A
     // and the Latin-1 signs.
     let font = ok(&ds, &["font", "measure"]);
-    assert_eq!(font["glyphs_measured"], 717);
+    assert_eq!(font["glyphs_measured"], 736);
     assert_eq!(font["pen_width"], 78.0);
     let mean = font["vertical_stem"]["mean"].as_f64().unwrap();
     assert!((mean - 78.0).abs() < 15.0, "mean stem {mean}");
@@ -2230,7 +2230,7 @@ fn suggest_reads_the_brief_and_classification_and_prompt_briefs_an_agent() {
     let prompt = ok(&ds, &["prompt"])["prompt"].as_str().unwrap().to_owned();
     assert!(prompt.contains("loveletter schema"));
     assert!(prompt.contains("Didone"));
-    assert!(prompt.contains("737 (737 placeholder"));
+    assert!(prompt.contains("763 (763 placeholder"));
     assert!(prompt.contains("code editors"));
 }
 

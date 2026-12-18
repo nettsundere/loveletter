@@ -332,6 +332,19 @@ const SCRIPTS: &[Script] = &[
             ),
             ("ಕೀ", &["knd_ka", "knd_i_matra", "knd_length_mark"]),
             ("ಕೈ", &["knd_ka", "knd_e_matra", "knd_ai_length_mark"]),
+            // ರ before a consonant is written after it, and after its vowel sign.
+            ("ರ್ಕ", &["knd_ka", "knd_ra.reph"]),
+            (
+                "ಕರ್ನಾಟಕ",
+                &[
+                    "knd_ka",
+                    "knd_na",
+                    "knd_aa_matra",
+                    "knd_ra.reph",
+                    "knd_tta",
+                    "knd_ka",
+                ],
+            ),
         ],
         in_parts: &[
             ('\u{0CC0}', 2),

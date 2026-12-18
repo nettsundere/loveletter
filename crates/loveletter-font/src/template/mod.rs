@@ -1061,7 +1061,7 @@ mod tests {
         // 405, the Extended-A letters Ħ Ĳ Ŀ Ŋ Ŧ and the Latin-1 signs (32),
         // the comma accent and turned comma marks (2), the bulk-fill
         // symbols (51), and the Mathematical Operators block (247).
-        assert_eq!(builtin("latin-basic").expect("parses").glyphs.len(), 737);
+        assert_eq!(builtin("latin-basic").expect("parses").glyphs.len(), 763);
     }
 
     // The middle dot (·, U+00B7) is the period lifted to mid x-height, not

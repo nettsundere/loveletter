@@ -520,7 +520,9 @@ each style. Without such a script, the new one follows the font's own pen.
 Every script template draws in the Sea of Love face's style: a slightly
 elliptical pen 78 units wide (a tenth lighter across), round ends, and the
 letters spaced by the rule at tightness 0.8, as Sea of Love is; the Latin
-one with tabular figures. The Sea of Love skeletons are the defaults, so a
+one with tabular figures. Its zero has no stroke across it, so a year reads
+as a year: `font features add zero` makes the slashed zero for code.
+The Sea of Love skeletons are the defaults, so a
 font that gathers several scripts from the templates reads as one face.
 A font that starts from no template (`font new --template none`) takes its
 lines from `font set-metrics` and its pen from `font set-style`; that is
@@ -530,22 +532,22 @@ scripts were added from their templates.
 
 | Template | Glyphs | What a fresh font of it sets |
 |---|---|---|
-| `latin-basic` (the default) | 737 | ASCII; the Latin-1 and Latin Extended-A letters but the archaic ĸ ŉ ſ (Western and Central European, Turkish, Baltic, Romanian, Maltese Ħ, Dutch Ĳ, Catalan Ŀ, Sami Ŋ Ŧ), Latvian Ķ Ļ Ņ Ŗ Ģ with the comma below (U+0326) and ģ with the turned comma above (U+0312), as Latvian is set, where Turkish ş keeps its cedilla; every Vietnamese letter (146, tones stacked); the Latin-1 signs ¢ £ ¥ ¤ © ® ± × ÷ ¬ ¦ ¶ § µ ª º, the superiors ¹ ² ³ and fractions ¼ ½ ¾ built from the figures; € № – — “ ” …; the currencies ₽ ₹ ₩ ₫ ₪ ₴, the whole Mathematical Operators block U+2200–U+22FF (∀ ∂ ∃ ∈ ∩ ∪ ∫ − ≅ ≢ ⊂ ⊆ ⊕ ⊗ ⊥ ⊢ ⊤ ∴ …), the arrows ← ↑ → ↓ and the doubled ⇐ ⇑ ⇒ ⇓ ⇔, the dingbats ★ ☆ ✓ ✗ ● ○, the chess pieces ♔–♟ and the musical notes ♩ ♪ ♫ ♬ ♭ ♮ ♯. |
+| `latin-basic` (the default) | 763 | ASCII; the Latin-1 and Latin Extended-A letters but the archaic ĸ ŉ ſ (Western and Central European, Turkish, Baltic, Romanian, Maltese Ħ, Dutch Ĳ, Catalan Ŀ, Sami Ŋ Ŧ), Latvian Ķ Ļ Ņ Ŗ Ģ with the comma below (U+0326) and ģ with the turned comma above (U+0312), as Latvian is set, where Turkish ş keeps its cedilla, and Romanian Ș ș Ț ț with the comma below; every Vietnamese letter (146, tones stacked); the Latin-1 signs ¢ £ ¥ ¤ © ® ± × ÷ ¬ ¦ ¶ § µ ª º, the superiors ¹ ² ³ and fractions ¼ ½ ¾ built from the figures; € № ™ – — “ ” „ ‚ ‹ › … • † ‡ ‰ ′ ″; the no-break space, the hyphens ‐ and ‑ of Unicode, and the spaces of a set width (en, em, figure, punctuation, thin, hair and narrow no-break); the currencies ₽ ₹ ₩ ₫ ₪ ₴, the whole Mathematical Operators block U+2200–U+22FF (∀ ∂ ∃ ∈ ∩ ∪ ∫ − ≅ ≢ ⊂ ⊆ ⊕ ⊗ ⊥ ⊢ ⊤ ∴ …), the arrows ← ↑ → ↓ ↖ ↗ ↘ ↙ and the doubled ⇐ ⇑ ⇒ ⇓ ⇔, the dingbats ★ ☆ ✓ ✗ ● ○, the chess pieces ♔–♟ and the musical notes ♩ ♪ ♫ ♬ ♭ ♮ ♯. |
 | `latin-cursive` | 426 | The same letters drawn to join (see [Handwriting](#handwriting-joined-script)), with every Vietnamese letter (146, tones stacked; the horn of ơ grows out of the o's way out, never across the join) and ¡ ¿. |
-| `cyrillic-basic` | 136 | Russian, Ukrainian, Belarusian, Bulgarian (ѐ ѝ), Serbian and Macedonian (with their `б` under `sr` and `mk`), Kazakh; Bashkir and Tatar partly. |
+| `cyrillic-basic` | 137 | Russian, Ukrainian, Belarusian, Bulgarian (ѐ ѝ), Serbian and Macedonian (with their `б` under `sr` and `mk`), Kazakh; Bashkir and Tatar partly. |
 | `cyrillic-cursive` | 192 | A joined Russian school hand with Ukrainian, Belarusian, Serbian and Macedonian, whose italic б г д п т text tagged `sr` or `mk` takes, and Kazakh (Ә Ғ Қ Ң Ө Ұ Ү Һ І). |
 | `greek-basic` | 75 | Modern (monotonic) Greek: all 68 letters with tonos and dialytika, final ς, the Greek `· ;`. |
 | `cjk-basic` | 1893 | A start for a Simplified Chinese text face, with every part the block is built on (see [Han](#han)), the position forms that Sea of Love draws for 208 of those parts (立 马 目 山 on the left, 气 户 鬼 on the outside), the 200 most frequent characters the shipped structures leave whole (温 静 养 黄 … and Japan's 円 図 実 …), and Japanese forms of 12 of its characters (冫 次 角 解 今 念 令 器 房 直 骨 曜), which text tagged `ja` takes (see [Regional forms](#regional-forms)). |
 | `kana-basic` | 198 | Every hiragana and katakana, small and voiced forms, Japanese punctuation (see [kana](#japanese-kana)). |
 | `hangul-basic` | 240 | Korean jamo, from which the 11,172 syllables are composed, with the archaic compatibility jamo (ㆍ ㅿ ㆁ …) and the old-Hangul Extended-A/B jamo for `--hangul old` (see [Hangul](#hangul)). |
-| `arabic-basic` | 238 | Arabic, Persian and Urdu: the 28 letters, the hamza seats, پ چ ژ ک گ ی and ٹ ڈ ڑ ں ہ ھ ے, each in every position it takes, lam-alef, harakat, Arabic-Indic and Persian digits with the Persian and Urdu forms `fa` and `ur` text takes (see [Arabic](#arabic)). |
+| `arabic-basic` | 240 | Arabic, Persian and Urdu: the 28 letters, the hamza seats, پ چ ژ ک گ ی and ٹ ڈ ڑ ں ہ ھ ے, each in every position it takes, lam-alef, harakat, Arabic-Indic and Persian digits with the Persian and Urdu forms `fa` and `ur` text takes (see [Arabic](#arabic)). |
 | `devanagari-basic` | 130 | Hindi and Marathi: every consonant and nukta letter with ळ ऴ, the vowels with ऑ, the vowel signs, half forms, six conjuncts, digits and dandas, and the Marathi ल श text tagged `mr` takes (see [Devanagari](#devanagari)). |
 | `bengali-basic` | 115 | Bengali and Assamese, drawn in the Sea of Love manner: the consonants with খণ্ড ত and the nukta letters ড় ঢ় য়, the vowels, the vowel signs (ি ে ৈ drawn before their consonant, ৗ for the split ৌ), the ya-phala ্য, the reph and the rakar, ক্ষ, digits (see [Bengali and the other Indic scripts](#bengali-and-the-other-indic-scripts)). |
 | `gurmukhi-basic` | 78 | Punjabi, drawn in the Sea of Love manner under a headline that joins across the word: the consonants with ਲ਼ and the nukta letters ਖ਼ ਗ਼ ਜ਼ ੜ ਫ਼, the vowels, the vowel signs (ਿ drawn before its consonant), the subscript ਹ ਰ ਵ, ਂ ਿ ਾ ੀ ੁ ੂ ੇ ੈ ੋ ੌ, digits. |
 | `gujarati-basic` | 108 | Gujarati, drawn in the Sea of Love manner: the consonants with ળ, the vowels, the vowel signs (િ drawn before its consonant), half forms (the letter without its stem), the reph and the rakar, ક્ષ, digits. |
 | `tamil-basic` | 61 | Tamil, drawn in the Sea of Love manner: the 18 consonants with ழ ள ற ன and the grantha letters ஜ ஶ ஷ ஸ ஹ, the vowels, the vowel signs (ெ ே ை drawn before their consonant), the pulli ், digits. |
 | `telugu-basic` | 114 | Telugu, drawn in the Sea of Love manner: the consonants with ఱ ళ ఴ, the vowels, the vowel signs that grow out of the check mark over their consonant (ి ీ ె ే ై ొ ో ౌ), the vattu subscripts at two thirds of their letter, క్ష, digits. |
-| `kannada-basic` | 113 | Kannada, drawn in the Sea of Love manner: the consonants with ಱ ಳ, the vowels, the vowel signs that grow out of the headstroke's hook over their consonant, the vattu subscripts at two thirds of their letter, ಕ್ಷ, digits. |
+| `kannada-basic` | 114 | Kannada, drawn in the Sea of Love manner: the consonants with ಱ ಳ, the vowels, the vowel signs that grow out of the headstroke's hook over their consonant, the vattu subscripts at two thirds of their letter, the ra under a consonant as a hook that falls at the right and runs left (ಪ್ರ), the sign ಿ as a loop that curls back from the hook over the headstroke (ಪಿ), the virama as a flag that rises to the right of the hook (ಕ್), ರ before a consonant as the mark that stands after it (ರ್ಕ), the tail of ೈ as a curl under its consonant (ಕೈ), ಕ್ಷ, digits. ಪ and ಸ are ವ and ನ with the right arm ending under the headstroke, as the script tells them apart. |
 | `malayalam-basic` | 133 | Malayalam, drawn in the Sea of Love manner: the consonants with ഩ റ ള ഴ and the chillu ൺ ൻ ർ ൽ ൾ ൿ, the vowels, the vowel signs (െ േ ൈ drawn before their consonant), half forms, the rakar, ക്ഷ, digits. |
 | `thai-basic` | 90 | Thai: the 44 consonants with ฤ ฦ, every vowel and sign, the tone marks, the Thai digits, ฯ ๆ ๏ ๚ ๛ and ฿ (see [Thai](#thai)). |
 | `lao-basic` | 10 | A stub, not support yet: the letters the script's shaping needs to start from. |
@@ -3917,7 +3919,8 @@ version.
 
 `font release` builds the family for handing out: every style's TrueType
 into the folder (made if missing), each TTF zipped with the licence's
-`OFL.txt`, and the whole family zipped once, named after it with its words
+`OFL.txt` (the licence under the font's own copyright line, so the file
+names its holder), and the whole family zipped once, named after it with its words
 lowercased and hyphenated (`hand.zip`, `lords-connected.zip`): every style's
 TTF with `OFL.txt`, the file a site serves. Each style's row counts its
 `characters` (the cmap) and `glyphs`, for a page about the font to quote.

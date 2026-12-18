@@ -190,6 +190,11 @@ fn release_writes_ttf_zip_and_licensing() {
     let ofl = String::from_utf8(entries["OFL.txt"].clone()).unwrap();
     assert!(ofl.contains("SIL OPEN FONT LICENSE Version 1.1"), "{ofl}");
     assert!(ofl.contains("PREAMBLE"), "{ofl}");
+    // Its first line is the font's own copyright, not the form that the
+    // licence prints for a holder to fill in.
+    let info = ok(&ds, &["font", "info"])["info"].clone();
+    assert_eq!(ofl.lines().next(), info["copyright"].as_str(), "{ofl}");
+    assert!(!ofl.contains('<'), "no blank of the form is left: {ofl}");
 
     // The font now names the licence, recorded as one undo step.
     let info = ok(&ds, &["font", "info"])["info"].clone();

@@ -18,7 +18,11 @@
 //! - the Han set sets an even grey with few cracks;
 //! - kana leave no slivers and no cracks, their voicing marks sit in the
 //!   em's corner, ヲ differs from ラ, and ヱ keeps its middle stroke;
-//! - Latvian takes the comma below.
+//! - Latvian takes the comma below;
+//! - the Latin zero has no stroke across it until the `zero` feature adds
+//!   one, and the Kannada ಪ and ಸ differ from ವ and ನ by their right arm,
+//!   not by a dot;
+//! - the Latin template sets the signs and spaces of ordinary text.
 //!
 //! The apps only draw these glyphs. Measuring their ink needs the outlines
 //! that the CLI reports, so these tests live here rather than in the UI
@@ -605,6 +609,96 @@ fn wo_is_not_ra_and_we_keeps_its_middle_stroke() {
     );
     // ヱ stands on its middle stroke between the turned top and the base.
     assert_eq!(strokes("uni30F1"), ["top", "stem", "bottom"]);
+}
+
+/// The ids of a glyph's strokes.
+fn stroke_ids(font: &Path, glyph: &str) -> Vec<String> {
+    ok(font, &["glyph", "show", glyph])["glyph"]["strokes"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .map(|s| s["id"].as_str().unwrap().to_owned())
+        .collect()
+}
+
+/// A year reads as a year: the zero of text is a plain oval, and the stroke
+/// across it belongs to the `zero` feature alone.
+#[test]
+fn the_zero_is_plain_until_the_zero_feature_slashes_it() {
+    let (_dir, ds) = accepted("latin-basic");
+    assert_eq!(stroke_ids(&ds, "zero"), ["bowl"]);
+    assert_eq!(contours(&ds, "zero").len(), 2, "an oval and its counter");
+    ok(&ds, &["font", "features", "add", "zero"]);
+    assert_eq!(stroke_ids(&ds, "zero.zero"), ["slash"]);
+    let slashed = ink(&contours(&ds, "zero.zero"));
+    let plain = ink(&contours(&ds, "zero"));
+    assert!(
+        (slashed.x0 - plain.x0).abs() < 1.0 && (slashed.x1 - plain.x1).abs() < 1.0,
+        "the stroke stays inside the oval: {slashed:?} {plain:?}"
+    );
+}
+
+/// Kannada tells ಪ from ವ and ಸ from ನ by the right arm: it stops under the
+/// headstroke where ವ and ನ run into it. No dot marks the letter. The ra
+/// under a consonant is a hook, not an arc, and the sign ಿ is a loop close
+/// over the headstroke.
+#[test]
+fn kannada_pa_and_sa_end_their_arm_under_the_headstroke() {
+    let (_dir, ds) = accepted("kannada-basic");
+    for (open, closed) in [("knd_pa", "knd_va"), ("knd_sa", "knd_na")] {
+        assert!(
+            !stroke_ids(&ds, open).contains(&"dot".to_owned()),
+            "{open} has no dot"
+        );
+        // The arm and the headstroke are apart, so the letter's ink has one
+        // contour more than its twin's outer edge, or one counter fewer.
+        assert_ne!(
+            contours(&ds, open).len(),
+            contours(&ds, closed).len(),
+            "{open} and {closed} differ in how their ink joins"
+        );
+    }
+    // The sign ಿ is one loop that curls back from the hook over the
+    // headstroke, no higher than a hook's height above it.
+    assert_eq!(stroke_ids(&ds, "knd_i_matra"), ["loop"]);
+    let sign = ink(&contours(&ds, "knd_i_matra"));
+    assert!(
+        sign.y1 < 640.0 + 210.0 && sign.x1 < 45.0 && sign.x0 < -250.0,
+        "the loop lies to the left of the hook, close over it: {sign:?}"
+    );
+    assert_eq!(stroke_ids(&ds, "knd_ra.below"), ["hook"]);
+    let hook = ink(&contours(&ds, "knd_ra.below"));
+    assert!(
+        hook.x1 > 350.0 && hook.x0 < -200.0,
+        "the hook falls at the right and runs left: {hook:?}"
+    );
+}
+
+/// Ordinary text needs more than letters: low quotes, a bullet, primes, the
+/// no-break space and the hyphens of Unicode. A fresh Latin font sets them.
+#[test]
+fn the_latin_template_sets_the_signs_and_spaces_of_text() {
+    let (_dir, ds) = accepted("latin-basic");
+    let text = "„a“ ‚b‘ ‹c› • † ‡ 5‰ 5′ 6″ ™ ↖↗↘↙\u{a0}\u{2002}\u{2003}\u{2007}\u{2008}\u{2009}\u{200a}\u{202f}a\u{2010}b\u{2011}c";
+    let set = ok(&ds, &["layout", text]);
+    assert_eq!(set["missing"], serde_json::json!([]), "{set}");
+    let glyph_of = |c: &str| -> String {
+        set["glyphs"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .find(|g| g["char"] == c)
+            .map(|g| g["glyph"].as_str().unwrap().to_owned())
+            .unwrap_or_default()
+    };
+    assert_eq!(glyph_of("\u{a0}"), "space");
+    assert_eq!(glyph_of("\u{2011}"), "hyphen");
+    assert_eq!(glyph_of("\u{2010}"), "hyphen");
+    // The two small letters of ™ keep white between them.
+    assert!(
+        !review_codes(&ds, "trademark").contains(&"self_crowding".to_owned()),
+        "™ shows no crack"
+    );
 }
 
 #[test]

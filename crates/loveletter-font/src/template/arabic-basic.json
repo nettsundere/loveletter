@@ -9786,6 +9786,34 @@
      }
     }
    ]
+  },
+  {
+   "name": "zwnj",
+   "unicodes": [
+    "‌"
+   ],
+   "advance": 0,
+   "strokes": []
+  },
+  {
+   "name": "fullstop-ar",
+   "unicodes": [
+    "۔"
+   ],
+   "advance": 330,
+   "strokes": [
+    {
+     "id": "bar",
+     "role": "crossbar",
+     "skeleton": "M 80 40 L 250 40",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     }
+    }
+   ]
   }
  ]
 }

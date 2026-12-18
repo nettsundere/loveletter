@@ -29,11 +29,9 @@ const OFL_URL: &str = "https://scripts.sil.org/OFL";
 /// The first released version, written as a version name is written (name ID 5).
 const FIRST_VERSION: &str = "1.000";
 
-/// The SIL Open Font License 1.1, the text that goes beside the fonts.
-const OFL_TXT: &str = r#"Copyright (c) <dates>, <Copyright Holder> (<URL|email>),
-with Reserved Font Name <Reserved Font Name>.
-
-This Font Software is licensed under the SIL Open Font License, Version 1.1.
+/// The SIL Open Font License 1.1, the text that goes beside the fonts, after
+/// the font's own copyright line (see [`ofl_txt`]).
+const OFL_TXT: &str = r#"This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
 https://openfontlicense.org
 
@@ -126,6 +124,19 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 "#;
 
+/// The text of OFL.txt for a font: its copyright line, as the font states it,
+/// over the licence. The licence's own first lines are a form to fill in
+/// (`Copyright (c) <dates>, <Copyright Holder>`), and a file that ships the
+/// form names nobody. No name is reserved, because the font states none.
+fn ofl_txt(info: &FontInfo) -> String {
+    let copyright = info.copyright.clone().unwrap_or_else(|| {
+        let holder = info.designer.clone().unwrap_or_else(|| info.family.clone());
+        let year = time::OffsetDateTime::now_utc().year();
+        format!("Copyright (c) {year}, {holder}")
+    });
+    format!("{}\n\n{OFL_TXT}", copyright.trim_end())
+}
+
 /// `font release`: build and license every style of the family, and zip it
 /// with OFL.txt into `out`. The licensing is recorded as one undo step per
 /// style.
@@ -208,7 +219,8 @@ pub(crate) fn release(
             .iter()
             .map(|(name, bytes)| (name.as_str(), bytes.as_slice()))
             .collect();
-        entries.push(("OFL.txt", OFL_TXT.as_bytes()));
+        let licence = ofl_txt(&session.font().info);
+        entries.push(("OFL.txt", licence.as_bytes()));
         let bytes = zip(&entries)?;
         std::fs::write(&path, bytes).map_err(|e| io_error(&path, &e))?;
         Some(path)
@@ -457,7 +469,7 @@ fn build_one(
     let zip_path = ofl.then(|| {
         let zip = zip(&[
             (format!("{stem}.ttf").as_str(), ttf.as_slice()),
-            ("OFL.txt", OFL_TXT.as_bytes()),
+            ("OFL.txt", ofl_txt(&font.info).as_bytes()),
         ])?;
         let zip_path = out.join(format!("{stem}.zip"));
         std::fs::write(&zip_path, zip).map_err(|e| io_error(&zip_path, &e))?;

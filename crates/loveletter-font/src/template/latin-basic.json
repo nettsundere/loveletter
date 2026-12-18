@@ -1408,11 +1408,6 @@
      "id": "bowl",
      "role": "bowl",
      "skeleton": "M 70 350 C 70 521.2 164 660 280 660 C 396 660 490 521.2 490 350 C 490 178.8 396 40 280 40 C 164 40 70 178.8 70 350 Z"
-    },
-    {
-     "id": "slash",
-     "role": "stem",
-     "skeleton": "M 105 95 L 455 605"
     }
    ]
   },
@@ -1551,7 +1546,8 @@
   {
    "name": "space",
    "unicodes": [
-    " "
+    " ",
+    " "
    ],
    "advance": 250,
    "strokes": []
@@ -1616,7 +1612,9 @@
   {
    "name": "hyphen",
    "unicodes": [
-    "-"
+    "-",
+    "‐",
+    "‑"
    ],
    "advance": 374,
    "strokes": [
@@ -2021,14 +2019,14 @@
     {
      "id": "stem",
      "role": "stem",
-     "skeleton": "M 102.5 0 L 102.5 430",
+     "skeleton": "M 102.5 -200 L 102.5 280",
      "start": null,
      "end": null
     },
     {
      "id": "dot",
      "role": "stem",
-     "skeleton": "M 102.5 611 L 102.5 610",
+     "skeleton": "M 102.5 460 L 102.5 459",
      "start": {
       "kind": "round"
      },
@@ -2441,12 +2439,12 @@
     {
      "id": "hook",
      "role": "bowl",
-     "skeleton": "M 69 180 C 89 80 169 40 239 40 C 329 40 399 100 399 180 C 399 270 329 300 259 350 C 239 365 239 400 239 430"
+     "skeleton": "M 69 -20 C 89 -120 169 -160 239 -160 C 329 -160 399 -100 399 -20 C 399 70 329 100 259 150 C 239 165 239 200 239 280"
     },
     {
      "id": "dot",
      "role": "stem",
-     "skeleton": "M 239 611 L 239 610",
+     "skeleton": "M 239 460 L 239 459",
      "start": {
       "kind": "round"
      },
@@ -2649,7 +2647,8 @@
   {
    "name": "quoteright",
    "unicodes": [
-    "’"
+    "’",
+    "ʼ"
    ],
    "advance": 175,
    "strokes": [
@@ -3731,7 +3730,7 @@
     {
      "id": "stroke",
      "role": "arm",
-     "skeleton": "M 15 -28 C 15 -70 10 -105 -2 -140",
+     "skeleton": "M 42 -8 C 44 -70 32 -125 6 -175",
      "start": {
       "kind": "round"
      },
@@ -3743,11 +3742,11 @@
       "keys": [
        [
         0.0,
-        0.7
+        0.9
        ],
        [
         1.0,
-        0.35
+        0.45
        ]
       ]
      }
@@ -20780,6 +20779,574 @@
      "id": "v",
      "role": "stem",
      "skeleton": "M 70 240 L 70 540"
+    }
+   ]
+  },
+  {
+   "name": "quotesinglbase",
+   "unicodes": [
+    "‚"
+   ],
+   "advance": 175,
+   "strokes": [
+    {
+     "id": "tail",
+     "role": "bowl",
+     "skeleton": "M95.6 100 C109.6 42 85.6 -12 43.6 -48",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     },
+     "width": {
+      "keys": [
+       [
+        0.0,
+        1.25
+       ],
+       [
+        0.45,
+        0.95
+       ],
+       [
+        1.0,
+        0.4
+       ]
+      ],
+      "kind": "keyframes"
+     }
+    }
+   ]
+  },
+  {
+   "name": "quotedblbase",
+   "unicodes": [
+    "„"
+   ],
+   "advance": 375,
+   "strokes": [
+    {
+     "id": "tail",
+     "role": "bowl",
+     "skeleton": "M95.6 100 C109.6 42 85.6 -12 43.6 -48",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     },
+     "width": {
+      "keys": [
+       [
+        0.0,
+        1.25
+       ],
+       [
+        0.45,
+        0.95
+       ],
+       [
+        1.0,
+        0.4
+       ]
+      ],
+      "kind": "keyframes"
+     }
+    },
+    {
+     "id": "tail2",
+     "role": "bowl",
+     "skeleton": "M295.6 100 C309.6 42 285.6 -12 243.6 -48",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     },
+     "width": {
+      "keys": [
+       [
+        0.0,
+        1.25
+       ],
+       [
+        0.45,
+        0.95
+       ],
+       [
+        1.0,
+        0.4
+       ]
+      ],
+      "kind": "keyframes"
+     }
+    }
+   ]
+  },
+  {
+   "name": "guilsinglleft",
+   "unicodes": [
+    "‹"
+   ],
+   "advance": 315,
+   "strokes": [
+    {
+     "id": "a",
+     "role": "arm",
+     "skeleton": "M 240 420 L 70 250 L 240 80"
+    }
+   ]
+  },
+  {
+   "name": "guilsinglright",
+   "unicodes": [
+    "›"
+   ],
+   "advance": 315,
+   "strokes": [
+    {
+     "id": "a",
+     "role": "arm",
+     "skeleton": "M 75 420 L 245 250 L 75 80"
+    }
+   ]
+  },
+  {
+   "name": "bullet",
+   "unicodes": [
+    "•"
+   ],
+   "advance": 300,
+   "strokes": [
+    {
+     "id": "dot",
+     "role": "stem",
+     "skeleton": "M 150 280 L 150 281",
+     "start": {
+      "kind": "round"
+     },
+     "end": {
+      "kind": "round"
+     },
+     "width": {
+      "kind": "keyframes",
+      "keys": [
+       [
+        0.0,
+        2.3
+       ],
+       [
+        1.0,
+        2.3
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "dagger",
+   "unicodes": [
+    "†"
+   ],
+   "advance": 440,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 220 700 L 220 -120",
+     "start": null,
+     "end": null
+    },
+    {
+     "id": "bar",
+     "role": "crossbar",
+     "skeleton": "M 80 480 L 360 480"
+    }
+   ]
+  },
+  {
+   "name": "daggerdbl",
+   "unicodes": [
+    "‡"
+   ],
+   "advance": 440,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 220 700 L 220 -120",
+     "start": null,
+     "end": null
+    },
+    {
+     "id": "bar",
+     "role": "crossbar",
+     "skeleton": "M 80 480 L 360 480"
+    },
+    {
+     "id": "bar2",
+     "role": "crossbar",
+     "skeleton": "M 80 100 L 360 100"
+    }
+   ]
+  },
+  {
+   "name": "perthousand",
+   "unicodes": [
+    "‰"
+   ],
+   "advance": 1014,
+   "strokes": [
+    {
+     "id": "slash",
+     "role": "arm",
+     "skeleton": "M 572 660 L 172 40",
+     "start": null,
+     "end": null
+    },
+    {
+     "id": "top",
+     "role": "bowl",
+     "skeleton": "M 72 540 C 72 600.8 121.2 650 182 650 C 242.8 650 292 600.8 292 540 C 292 479.2 242.8 430 182 430 C 121.2 430 72 479.2 72 540 Z"
+    },
+    {
+     "id": "bottom",
+     "role": "bowl",
+     "skeleton": "M 452 160 C 452 220.8 501.2 270 562 270 C 622.8 270 672 220.8 672 160 C 672 99.2 622.8 50 562 50 C 501.2 50 452 99.2 452 160 Z"
+    },
+    {
+     "id": "bottom2",
+     "role": "bowl",
+     "skeleton": "M 722 160 C 722 220.8 771.2 270 832 270 C 892.8 270 942 220.8 942 160 C 942 99.2 892.8 50 832 50 C 771.2 50 722 99.2 722 160 Z"
+    }
+   ]
+  },
+  {
+   "name": "minute",
+   "unicodes": [
+    "′"
+   ],
+   "advance": 190,
+   "strokes": [
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 122 700 L 68 520",
+     "start": null,
+     "end": null
+    }
+   ]
+  },
+  {
+   "name": "second",
+   "unicodes": [
+    "″"
+   ],
+   "advance": 340,
+   "strokes": [
+    {
+     "id": "l",
+     "role": "stem",
+     "skeleton": "M 122 700 L 68 520",
+     "start": null,
+     "end": null
+    },
+    {
+     "id": "r",
+     "role": "stem",
+     "skeleton": "M 272 700 L 218 520",
+     "start": null,
+     "end": null
+    }
+   ]
+  },
+  {
+   "name": "trademark",
+   "unicodes": [
+    "™"
+   ],
+   "advance": 672,
+   "pen_scale": 0.8,
+   "components": [
+    {
+     "base": "T",
+     "transform": [
+      0.45,
+      0.0,
+      0.0,
+      0.45,
+      20.0,
+      385.0
+     ]
+    },
+    {
+     "base": "M",
+     "transform": [
+      0.45,
+      0.0,
+      0.0,
+      0.45,
+      312.0,
+      385.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "arrowupleft",
+   "unicodes": [
+    "↖"
+   ],
+   "advance": 534,
+   "strokes": [
+    {
+     "id": "shaft",
+     "role": "arm",
+     "skeleton": "M 437 185 L 97 525"
+    },
+    {
+     "id": "head",
+     "role": "arm",
+     "skeleton": "M 317 525 L 97 525 L 97 305"
+    }
+   ]
+  },
+  {
+   "name": "arrowupright",
+   "unicodes": [
+    "↗"
+   ],
+   "advance": 534,
+   "strokes": [
+    {
+     "id": "shaft",
+     "role": "arm",
+     "skeleton": "M 97 185 L 437 525"
+    },
+    {
+     "id": "head",
+     "role": "arm",
+     "skeleton": "M 217 525 L 437 525 L 437 305"
+    }
+   ]
+  },
+  {
+   "name": "arrowdownright",
+   "unicodes": [
+    "↘"
+   ],
+   "advance": 534,
+   "strokes": [
+    {
+     "id": "shaft",
+     "role": "arm",
+     "skeleton": "M 97 525 L 437 185"
+    },
+    {
+     "id": "head",
+     "role": "arm",
+     "skeleton": "M 217 185 L 437 185 L 437 405"
+    }
+   ]
+  },
+  {
+   "name": "arrowdownleft",
+   "unicodes": [
+    "↙"
+   ],
+   "advance": 534,
+   "strokes": [
+    {
+     "id": "shaft",
+     "role": "arm",
+     "skeleton": "M 437 525 L 97 185"
+    },
+    {
+     "id": "head",
+     "role": "arm",
+     "skeleton": "M 317 185 L 97 185 L 97 405"
+    }
+   ]
+  },
+  {
+   "name": "enspace",
+   "unicodes": [
+    " "
+   ],
+   "advance": 500,
+   "strokes": []
+  },
+  {
+   "name": "emspace",
+   "unicodes": [
+    " "
+   ],
+   "advance": 1000,
+   "strokes": []
+  },
+  {
+   "name": "figurespace",
+   "unicodes": [
+    " "
+   ],
+   "advance": 560,
+   "strokes": []
+  },
+  {
+   "name": "punctuationspace",
+   "unicodes": [
+    " "
+   ],
+   "advance": 159,
+   "strokes": []
+  },
+  {
+   "name": "thinspace",
+   "unicodes": [
+    " "
+   ],
+   "advance": 125,
+   "strokes": []
+  },
+  {
+   "name": "hairspace",
+   "unicodes": [
+    " "
+   ],
+   "advance": 60,
+   "strokes": []
+  },
+  {
+   "name": "narrownbspace",
+   "unicodes": [
+    " "
+   ],
+   "advance": 125,
+   "strokes": []
+  },
+  {
+   "name": "Scommaaccent",
+   "unicodes": [
+    "Ș"
+   ],
+   "advance": 574,
+   "components": [
+    {
+     "base": "S",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "commaaccentcomb",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "scommaaccent",
+   "unicodes": [
+    "ș"
+   ],
+   "advance": 494,
+   "components": [
+    {
+     "base": "s",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "commaaccentcomb",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tcommaaccent",
+   "unicodes": [
+    "Ț"
+   ],
+   "advance": 570,
+   "components": [
+    {
+     "base": "T",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "commaaccentcomb",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  {
+   "name": "tcommaaccent",
+   "unicodes": [
+    "ț"
+   ],
+   "advance": 351.8,
+   "components": [
+    {
+     "base": "t",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "base": "commaaccentcomb",
+     "transform": [
+      1.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ]
     }
    ]
   }

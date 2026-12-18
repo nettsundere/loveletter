@@ -1993,7 +1993,13 @@
     {
      "id": "bar",
      "role": "crossbar",
-     "skeleton": "M72,350 L692,350"
+     "skeleton": "M72,350 L692,350",
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
+     }
     }
    ],
    "components": [
@@ -2028,6 +2034,12 @@
         "rule": "bar"
        }
       ]
+     },
+     "start": {
+      "kind": "butt"
+     },
+     "end": {
+      "kind": "butt"
      }
     }
    ],
@@ -2069,6 +2081,30 @@
      "id": "stem",
      "role": "stem",
      "skeleton": "M 270.5 0 L 270.5 -250"
+    }
+   ]
+  },
+  {
+   "name": "ustraightstroke-cy",
+   "unicodes": [
+    "ұ"
+   ],
+   "advance": 541,
+   "strokes": [
+    {
+     "id": "arms",
+     "role": "arm",
+     "skeleton": "M 70.5 500 L 270.5 0 L 470.5 500"
+    },
+    {
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 270.5 0 L 270.5 -250"
+    },
+    {
+     "id": "bar",
+     "role": "crossbar",
+     "skeleton": "M 160.5 -110 L 380.5 -110"
     }
    ]
   },
@@ -2139,24 +2175,22 @@
    "unicodes": [
     "Ұ"
    ],
-   "advance": 614,
+   "advance": 594,
    "strokes": [
     {
-     "id": "a",
+     "id": "arms",
      "role": "arm",
-     "skeleton": "M 66.5 700 L 326.5 147",
-     "start": null
+     "skeleton": "M 67 700 L 297 340 L 527 700"
     },
     {
-     "id": "b",
-     "role": "arm",
-     "skeleton": "M 546.5 700 L 236.5 -80 C 206.5 -150 146.5 -200 66.5 -200",
-     "start": null
+     "id": "stem",
+     "role": "stem",
+     "skeleton": "M 297 340 L 297 0"
     },
     {
      "id": "bar",
      "role": "crossbar",
-     "skeleton": "M 166.5 350 L 446.5 350"
+     "skeleton": "M 177 190 L 417 190"
     }
    ]
   },
@@ -2252,7 +2286,10 @@
     {
      "id": "descender",
      "role": "stem",
-     "skeleton": "M 789.8 40 L 859.8 40 L 859.8 -250"
+     "skeleton": "M 887.9 0 C 895 -40 898 -80 898 -200",
+     "start": {
+      "kind": "round"
+     }
     }
    ],
    "components": [
@@ -2279,7 +2316,10 @@
     {
      "id": "descender",
      "role": "stem",
-     "skeleton": "M 629.8 28.6 L 689.8 28.6 L 689.8 -250"
+     "skeleton": "M 726.9 0 C 740 -30 748 -60 748 -150",
+     "start": {
+      "kind": "round"
+     }
     }
    ],
    "components": [
@@ -2306,7 +2346,10 @@
     {
      "id": "descender",
      "role": "stem",
-     "skeleton": "M 510 40 L 590 40 L 590 -250"
+     "skeleton": "M 521 40 L 575 40 C 595 40 601 25 601 0 L 601 -200",
+     "start": {
+      "kind": "butt"
+     }
     }
    ],
    "components": [
@@ -2333,7 +2376,10 @@
     {
      "id": "descender",
      "role": "stem",
-     "skeleton": "M 408 28.6 L 470 28.6 L 470 -250"
+     "skeleton": "M 437 28.6 L 452 28.6 C 480 28.6 492 12 492 -25 L 492 -150",
+     "start": {
+      "kind": "butt"
+     }
     }
    ],
    "components": [
