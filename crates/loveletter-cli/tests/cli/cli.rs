@@ -1394,8 +1394,17 @@ fn template_expands_closed_at_every_pen_shape_and_inside_the_metrics() {
         for shown in glyphs {
             let name = shown["glyph"]["name"].as_str().unwrap();
             let contours = shown["glyph"]["outline"].as_array().unwrap().len();
-            if name == "space" {
-                assert_eq!(contours, 0, "{pen}: space stays empty");
+            // The word space and the spaces of a set width (en, em, thin…)
+            // have nothing to draw.
+            let a_space = shown["glyph"]["unicodes"].as_array().is_some_and(|u| {
+                !u.is_empty()
+                    && u.iter().all(|c| {
+                        c.as_str()
+                            .is_some_and(|c| c.chars().all(char::is_whitespace))
+                    })
+            });
+            if a_space {
+                assert_eq!(contours, 0, "{pen}: {name} stays empty");
             } else {
                 assert!(contours > 0, "{pen}: {name} has no outline");
             }
@@ -1428,14 +1437,14 @@ fn glyph_derive_one_and_all_as_one_undo_step() {
     let all = ok(&ds, &["glyph", "derive", "--all"]);
     assert_eq!(
         all["glyphs"].as_array().unwrap().len(),
-        736,
+        762,
         "every other placeholder with something to draw (strokes, or the glyphs an accented letter is built from) and the space"
     );
     let counts = ok(&ds, &["font", "info"])["counts"].clone();
     assert_eq!(counts["derived"], 763);
     assert_eq!(counts["placeholder"], 0, "the space is accepted as it is");
     let history = ok(&ds, &["history", "--limit", "1"]);
-    assert_eq!(history["entries"][0]["summary"], "derive 736 glyphs");
+    assert_eq!(history["entries"][0]["summary"], "derive 762 glyphs");
     assert_eq!(
         fails(&ds, &["glyph", "derive", "--all"], 3)["code"],
         "validation"
@@ -1444,8 +1453,8 @@ fn glyph_derive_one_and_all_as_one_undo_step() {
     undo_latest(&ds, 1);
     assert_eq!(
         ok(&ds, &["font", "info"])["counts"]["placeholder"],
-        736,
-        "one undo restores all 736"
+        762,
+        "one undo restores all 762"
     );
     redo_next(&ds, 1);
     assert_eq!(ok(&ds, &["font", "info"])["counts"]["derived"], 763);
@@ -1873,7 +1882,7 @@ fn font_build_writes_a_ttf_with_every_glyph_and_codepoint() {
     );
     assert!(out.exists());
     assert_eq!(
-        built["glyph_count"], 738,
+        built["glyph_count"], 764,
         "763 glyphs plus the .notdef fontc adds"
     );
     assert!(built["bytes"].as_u64().unwrap() > 1000);
@@ -2019,10 +2028,11 @@ fn spacing_and_kerning_come_from_the_shapes() {
     // placement put it back. 214: add the bulk-fill symbols (the currencies, the
     // math operators, the arrows, the dingbats, the chess pieces and the musical
     // notes), each spaced from its own ink. 247: add the Mathematical Operators
-    // block on top.
+    // block on top. 476: add the 15 drawn signs of text („ ‚ ‹ › • † ‡ ‰ ′ ″ ™
+    // and the four diagonal arrows).
     assert_eq!(
         spaced["spaced"].as_array().unwrap().len(),
-        461,
+        476,
         "every drawn letter: a mark takes no room, and an accented letter is as wide as its base"
     );
     assert!(
@@ -2035,7 +2045,7 @@ fn spacing_and_kerning_come_from_the_shapes() {
     );
     assert_eq!(
         ok(&ds, &["history", "--limit", "1"])["entries"][0]["summary"],
-        "space 461 glyphs"
+        "space 476 glyphs"
     );
     let o = ok(&ds, &["glyph", "measure", "o"]);
     let l = ok(&ds, &["glyph", "measure", "l"]);
@@ -2501,14 +2511,14 @@ fn cyrillic_and_han_templates_seed_and_add_onto_a_latin_font() {
     assert_eq!(word["missing"], serde_json::json!([]));
     assert_eq!(word["glyphs"][0]["glyph"], "Pe-cy");
 
-    // Latin on top: 730 more glyphs, with no code point clashes and one undo step.
+    // Latin on top: 756 more glyphs, with no code point clashes and one undo step.
     // « », the acute, the grave, the dieresis, the dotless i and the ruble are
     // already Cyrillic's (Cyrillic needs the grave for ѐ ѝ).
     let added = ok(&cy_ds, &["font", "add-template", "latin-basic"]);
-    assert_eq!(added["added"].as_array().unwrap().len(), 730);
+    assert_eq!(added["added"].as_array().unwrap().len(), 756);
     assert_eq!(
         ok(&cy_ds, &["font", "info"])["counts"]["total"],
-        cyrillic_count + 730
+        cyrillic_count + 756
     );
     assert_eq!(ok(&cy_ds, &["check"])["problems"], serde_json::json!([]));
     assert_eq!(
@@ -2693,7 +2703,7 @@ fn masters_build_a_variable_font_from_one_skeleton_set() {
         ],
     );
     assert_eq!(built["axes"], 1, "{built}");
-    assert_eq!(built["glyph_count"], 738);
+    assert_eq!(built["glyph_count"], 764);
     assert_eq!(built["verified"]["missing_glyphs"], serde_json::json!([]));
     assert!(std::fs::read(&out).unwrap().len() > 20_000);
     // Masters do not change the static build.
@@ -8122,7 +8132,12 @@ fn the_drawing_and_its_engine_move_together() {
     // built from Е and the dieresis, as ё is; і ј р һ have the advance of the
     // Latin letter that they copy; the dotless i and ї are as loose as i. In
     // the Latin template the lower bar of ŧ starts where the bar of t does.
-    const PINNED: (u64, &str) = (21, "ad66ca328248006d");
+    // 2026-12-18, DRAW_ENGINE left at 21: the drawing code did not change.
+    // The Latin template draws a zero without a stroke, ¡ ¿ under the
+    // baseline and a larger caron beside ď ť ľ, and gains the signs and
+    // spaces of text. The Cyrillic template draws Ұ on the straight Ү, with
+    // clean bars and tails on Ө Ң Җ, and gains ұ.
+    const PINNED: (u64, &str) = (21, "a58b6cfb2e4576fb");
     let engine = ok_global(&["version"])["draw_engine"].as_u64().unwrap();
     let mut outlines = String::new();
     for template in ["latin-basic", "cyrillic-basic"] {
@@ -13454,7 +13469,12 @@ fn the_measure_and_its_version_move_together() {
     // templates follow Sea of Love again: Ё is built from Е and the dieresis,
     // і ј р һ ı ї have the advance of their Latin letter, and ŧ sets its t
     // 14 units further right. The pairs beside them moved.
-    const PINNED: (u64, &str) = (8, "d65bdedd3f5ee92e");
+    // 2026-12-18, KERN_MEASURE left at 8: the measure did not change. The
+    // zero lost its stroke, ¡ ¿ hang under the baseline, the caron beside
+    // ď ť ľ grew, and the templates gained „ ‚ ‹ ›, ұ and the letters with a
+    // comma below. The pairs beside them moved or are new. The hyphen keeps
+    // its pairs with U+2010 and U+2011 on the same glyph.
+    const PINNED: (u64, &str) = (8, "7ac9049e4a08f76f");
     let mut tables = String::new();
     let measure = kern_measure();
     for template in ["latin-basic", "cyrillic-basic"] {

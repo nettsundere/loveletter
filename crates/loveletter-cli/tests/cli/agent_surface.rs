@@ -169,6 +169,7 @@ fn glyph_show_reads_several_glyphs_or_all_with_every_setting() {
             "threequarters",
             "ordfeminine",
             "ordmasculine",
+            "trademark",
         ];
         let expected = if ["o", "n"].contains(&name) {
             json!(0.85)

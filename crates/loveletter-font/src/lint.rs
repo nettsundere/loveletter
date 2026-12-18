@@ -100,7 +100,13 @@ pub fn check(font: &Font) -> Vec<Problem> {
         // A mark takes no room by nature: it is drawn on its base's anchor,
         // and the engine zeroes its advance, whatever advance the glyph has. A part
         // takes the room of the letter that places it.
-        if g.advance == 0.0 && g.name != "space" && !g.is_mark() && !part {
+        // So do the two joiners, U+200C and U+200D: they say how the letters
+        // beside them join, and take no room on the line.
+        let joiner = !g.unicodes.is_empty()
+            && g.unicodes
+                .iter()
+                .all(|c| matches!(c, '\u{200c}' | '\u{200d}'));
+        if g.advance == 0.0 && g.name != "space" && !g.is_mark() && !part && !joiner {
             problems.push(problem(
                 &g.name,
                 "zero_advance",

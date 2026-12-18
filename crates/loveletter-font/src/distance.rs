@@ -431,7 +431,11 @@ fn signature(font: &Font, from_rules: bool) -> Result<Signature> {
     // A mark takes no room on the line, so the set width counts only letters.
     let advances: Vec<f64> = font
         .ordered_glyphs()
-        .filter(|g| (!g.outline.is_empty() || g.name == "space") && !g.is_mark() && g.advance > 0.0)
+        .filter(|g| {
+            // The word space counts by its code point, not by its name: a
+            // built font read back may name the glyph otherwise.
+            (!g.outline.is_empty() || g.unicodes.contains(&' ')) && !g.is_mark() && g.advance > 0.0
+        })
         .map(|g| g.advance)
         .collect();
     let set_width = advances.iter().sum::<f64>() / advances.len().max(1) as f64;

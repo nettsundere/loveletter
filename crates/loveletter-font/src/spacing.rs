@@ -788,11 +788,15 @@ const UNIT_STEMS: [&str; 9] = ["l", "pe-cy", "en-cy", "i", "H", "En-cy", "Pe-cy"
 /// Text punctuation: what may sit next to a letter in a kern table. Symbols
 /// (math, currency) and figures are left to their spacing, as shipping fonts
 /// leave them.
-const TEXT_PUNCTUATION: &str = ".,:;'\"«»‹›()[]{}-!?¡¿‘’‚“”„…–—/";
+///
+/// The hyphens of Unicode (U+2010, U+2011) are here beside `-`, because a
+/// font draws the three with one glyph, and a glyph is kerned only when
+/// every one of its code points is in this list.
+const TEXT_PUNCTUATION: &str = ".,:;'\"«»‹›()[]{}-\u{2010}\u{2011}!?¡¿‘’‚“”„…–—/";
 /// The marks that shipping fonts actually kern against letters, all of them
 /// by tucking under or over an overhang (guillemets after Г or У, in
 /// Cyrillic fonts). Brackets, ? and ! are left to their spacing.
-const TUCKING: &str = ".,:;-…'\"‘’‚“”„–—«»‹›";
+const TUCKING: &str = ".,:;-\u{2010}\u{2011}…'\"‘’‚“”„–—«»‹›";
 /// Brackets and the two sentence marks: upright marks that stand beside a
 /// letter without tucking under or over it. They are left to their spacing,
 /// unless a model's [`KernModel::upright_marks`] kerns them by their slack,

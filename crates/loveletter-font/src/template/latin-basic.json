@@ -2647,8 +2647,7 @@
   {
    "name": "quoteright",
    "unicodes": [
-    "’",
-    "ʼ"
+    "’"
    ],
    "advance": 175,
    "strokes": [
