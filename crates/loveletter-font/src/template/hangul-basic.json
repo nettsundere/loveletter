@@ -581,18 +581,18 @@
    "strokes": [
     {
      "id": "dian1",
-     "role": "dian",
-     "skeleton": "M 500 681.6 L 500 588.8"
+     "role": "heng",
+     "skeleton": "M 395 682 L 605 682"
     },
     {
      "id": "pie1",
      "role": "pie",
-     "skeleton": "M 256.4 530.8 L 662.4 530.8 C 592.8 345.2 453.6 194.4 221.6 101.6"
+     "skeleton": "M 256.4 490 L 662.4 490 C 592.8 330 453.6 190 221.6 101.6"
     },
     {
      "id": "na1",
      "role": "na",
-     "skeleton": "M 500 351 C 569.6 246.6 650.8 159.6 778.4 101.6"
+     "skeleton": "M 500 330 C 569.6 235 650.8 155 778.4 101.6"
     }
    ]
   },
@@ -1771,6 +1771,31 @@
    ]
   },
   {
+   "name": "uni11C2",
+   "unicodes": [
+    "ᇂ"
+   ],
+   "advance": 1000,
+   "pen_scale": 0.8,
+   "strokes": [
+    {
+     "id": "dian1",
+     "role": "dian",
+     "skeleton": "M 500 682 L 500 620"
+    },
+    {
+     "id": "heng1",
+     "role": "heng",
+     "skeleton": "M 268 620 L 732 620"
+    },
+    {
+     "id": "bowl1",
+     "role": "bowl",
+     "skeleton": "M 500 410 C 602.7 410 686 340.6 686 255 C 686 169.4 602.7 100 500 100 C 397.3 100 314 169.4 314 255 C 314 340.6 397.3 410 500 410 Z"
+    }
+   ]
+  },
+  {
    "name": "uni11AD",
    "unicodes": [
     "ᆭ"
@@ -1780,26 +1805,27 @@
     {
      "base": "uni1102",
      "transform": [
-      0.5,
+      0.44,
       0,
       0,
       1,
-      45,
+      40,
       0
      ]
     },
     {
-     "base": "uni1112",
+     "base": "uni11C2",
      "transform": [
-      0.5,
+      0.56,
       0,
       0,
       1,
-      455,
+      420,
       0
      ]
     }
-   ]
+   ],
+   "pen_scale": 0.8
   },
   {
    "name": "uni11AE",
@@ -2037,26 +2063,27 @@
     {
      "base": "uni1105",
      "transform": [
-      0.5,
+      0.44,
       0,
       0,
       1,
-      45,
+      40,
       0
      ]
     },
     {
-     "base": "uni1112",
+     "base": "uni11C2",
      "transform": [
-      0.5,
+      0.56,
       0,
       0,
       1,
-      455,
+      420,
       0
      ]
     }
-   ]
+   ],
+   "pen_scale": 0.8
   },
   {
    "name": "uni11B7",
@@ -2215,17 +2242,22 @@
     "ᆾ"
    ],
    "advance": 1000,
-   "components": [
+   "pen_scale": 0.8,
+   "strokes": [
     {
-     "base": "uni110E",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0,
-      0
-     ]
+     "id": "dian1",
+     "role": "heng",
+     "skeleton": "M 390 682 L 610 682"
+    },
+    {
+     "id": "pie1",
+     "role": "pie",
+     "skeleton": "M 256.4 440 L 662.4 440 C 592.8 300 453.6 180 221.6 101.6"
+    },
+    {
+     "id": "na1",
+     "role": "na",
+     "skeleton": "M 500 300 C 569.6 215 650.8 150 778.4 101.6"
     }
    ]
   },
@@ -2278,26 +2310,6 @@
    "components": [
     {
      "base": "uni1111",
-     "transform": [
-      1.0,
-      0.0,
-      0.0,
-      1.0,
-      0,
-      0
-     ]
-    }
-   ]
-  },
-  {
-   "name": "uni11C2",
-   "unicodes": [
-    "ᇂ"
-   ],
-   "advance": 1000,
-   "components": [
-    {
-     "base": "uni1112",
      "transform": [
       1.0,
       0.0,
