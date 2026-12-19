@@ -114,7 +114,7 @@
     {
      "id": "post",
      "role": "stem",
-     "skeleton": "M 0 640 L 0 720",
+     "skeleton": "M 0 640 L 0 770",
      "start": {
       "kind": "butt"
      },
@@ -125,7 +125,7 @@
     {
      "id": "bar",
      "role": "crossbar",
-     "skeleton": "M -120 720 L 120 720",
+     "skeleton": "M -297 770 L 77 770 L 77 869",
      "start": {
       "kind": "round"
      },
